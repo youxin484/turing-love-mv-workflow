@@ -1,0 +1,148 @@
+{
+  "generated": "2026-12-07T00:18:37",
+  "outputs": {
+    "png": "out/turing_love_v2_cover_1080p.png",
+    "jpg": "out/turing_love_v2_cover_1080p.jpg",
+    "compare": "v2/compare_cover_v2_vs_orig.jpg"
+  },
+  "palette": {
+    "bg": "#FAFBFD",
+    "sapphire": "#2D6BFF",
+    "orange": "#FF7A2F",
+    "amber": "#FFB338",
+    "gold": "#FFB02E",
+    "sky": "#5BB8FF",
+    "aqua": "#7CD4E8",
+    "apricot": "#FFD0A8"
+  },
+  "layout": {
+    "frame": {
+      "x0": 54,
+      "y0": 26,
+      "x1": 1866,
+      "y1": 1054,
+      "w": 5
+    },
+    "circle": {
+      "cx": 1340.0,
+      "cy": 440.0,
+      "r": 510.0
+    },
+    "triangle": [
+      [
+        0.0,
+        120.0
+      ],
+      [
+        960.0,
+        520.0
+      ],
+      [
+        180.0,
+        1080.0
+      ]
+    ],
+    "block": {
+      "x0": 0.0,
+      "y0": 80.0,
+      "x1": 310.0,
+      "y1": 370.0,
+      "stops": [
+        [
+          0.0,
+          "#9BB8FF"
+        ],
+        [
+          1.0,
+          "#B4C8FF"
+        ]
+      ]
+    },
+    "band": {
+      "x0": 1000.0,
+      "y0": 460.0,
+      "x1": 1920.0,
+      "y1": 740.0,
+      "period": 34.0,
+      "line": 7.0
+    },
+    "title": {
+      "x": 960.0,
+      "top": 60.0,
+      "bottom": 1020.0,
+      "gap": 44.0
+    },
+    "eye_y": 418.0
+  },
+  "sprites": [
+    {
+      "tag": "CL",
+      "scale": 1.284,
+      "xc": 416.0,
+      "eye_y": 418.1,
+      "bbox": [
+        21.2,
+        52.9,
+        809.2,
+        1317.4
+      ],
+      "pink_remapped": 14070
+    },
+    {
+      "tag": "DS",
+      "scale": 1.21,
+      "xc": 1484.0,
+      "eye_y": 418.0,
+      "bbox": [
+        1106.6,
+        22.1,
+        1862.1,
+        1292.1
+      ],
+      "pink_remapped": 776
+    }
+  ],
+  "title": {
+    "glyphs": [
+      {
+        "ch": "图",
+        "fill": "#FF7A2F",
+        "y_top": 60.0,
+        "y_bot": 261.5
+      },
+      {
+        "ch": "灵",
+        "fill": "#FFB02E",
+        "y_top": 305.5,
+        "y_bot": 511.0
+      },
+      {
+        "ch": "之",
+        "fill": "#2D6BFF",
+        "y_top": 555.0,
+        "y_bot": 768.5
+      },
+      {
+        "ch": "恋",
+        "fill": "#FF7A2F",
+        "y_top": 812.5,
+        "y_bot": 1021.5
+      }
+    ],
+    "bbox": [
+      836.5,
+      42.0,
+      1083.0,
+      1038.5
+    ],
+    "white_rim": 12.0,
+    "blue_outline": 6.0
+  },
+  "gates": {
+    "pink_px_png": 0,
+    "pink_px_jpg": 0,
+    "hot_px_png": 9277,
+    "pink_touchup_px": 67,
+    "title_char_overlap_px": 0
+  }
+}

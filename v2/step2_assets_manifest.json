@@ -1,0 +1,2579 @@
+{
+  "meta": {
+    "slice": "step2_v2",
+    "ss": 2,
+    "ae_scale": 50.0,
+    "fps": 24,
+    "total_frames": 1155,
+    "width": 1920,
+    "height": 1080,
+    "generated": "2026-12-06 22:12:36",
+    "font_sc": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+    "font_jp": "C:\\Windows\\Fonts\\NotoSansJP-VF.ttf",
+    "weight": 900,
+    "pie": "pseudo-3D undulating 3-wedge pie, 247 frames @24fps, 2x LANCZOS"
+  },
+  "plates": {
+    "CLOUD_0": {
+      "file": "v2/step2_assets/cloud_0.png",
+      "w": 1011,
+      "h": 505,
+      "display_w": 505.5,
+      "display_h": 252.5,
+      "scale": 50.0
+    },
+    "CLOUD_1": {
+      "file": "v2/step2_assets/cloud_1.png",
+      "w": 1013,
+      "h": 518,
+      "display_w": 506.5,
+      "display_h": 259.0,
+      "scale": 50.0
+    },
+    "CLOUD_2": {
+      "file": "v2/step2_assets/cloud_2.png",
+      "w": 1007,
+      "h": 497,
+      "display_w": 503.5,
+      "display_h": 248.5,
+      "scale": 50.0
+    },
+    "CLOUD_3": {
+      "file": "v2/step2_assets/cloud_3.png",
+      "w": 1021,
+      "h": 514,
+      "display_w": 510.5,
+      "display_h": 257.0,
+      "scale": 50.0
+    },
+    "CLOUD_4": {
+      "file": "v2/step2_assets/cloud_4.png",
+      "w": 994,
+      "h": 510,
+      "display_w": 497.0,
+      "display_h": 255.0,
+      "scale": 50.0
+    },
+    "CLOUD_5": {
+      "file": "v2/step2_assets/cloud_5.png",
+      "w": 1016,
+      "h": 493,
+      "display_w": 508.0,
+      "display_h": 246.5,
+      "scale": 50.0
+    },
+    "ICON_SCISSORS": {
+      "file": "v2/step2_assets/icon_scissors.png",
+      "w": 809,
+      "h": 609,
+      "display_w": 404.5,
+      "display_h": 304.5,
+      "scale": 50.0
+    },
+    "ICON_FLASK": {
+      "file": "v2/step2_assets/icon_flask.png",
+      "w": 443,
+      "h": 734,
+      "display_w": 221.5,
+      "display_h": 367.0,
+      "scale": 50.0
+    },
+    "ICON_MAGNIFIER": {
+      "file": "v2/step2_assets/icon_magnifier.png",
+      "w": 716,
+      "h": 716,
+      "display_w": 358.0,
+      "display_h": 358.0,
+      "scale": 50.0
+    },
+    "ICON_PIPETTE": {
+      "file": "v2/step2_assets/icon_pipette.png",
+      "w": 281,
+      "h": 797,
+      "display_w": 140.5,
+      "display_h": 398.5,
+      "scale": 50.0
+    },
+    "MANGA_CL_ORANGE": {
+      "file": "v2/step2_assets/manga_cl_orange.png",
+      "w": 2048,
+      "h": 3072,
+      "display_w": 1075.2,
+      "display_h": 1612.8,
+      "scale": 52.5
+    },
+    "MANGA_DS_BLUE": {
+      "file": "v2/step2_assets/manga_ds_blue.png",
+      "w": 2048,
+      "h": 3072,
+      "display_w": 1075.2,
+      "display_h": 1612.8,
+      "scale": 52.5
+    },
+    "CARD_1": {
+      "file": "v2/step2_assets/card_heart.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "CARD_2": {
+      "file": "v2/step2_assets/card_times.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "CARD_3": {
+      "file": "v2/step2_assets/card_flask.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "CARD_4": {
+      "file": "v2/step2_assets/card_eq.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "BB": {
+      "file": "v2/step2_assets/bb_full.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "CH_TL_1": {
+      "file": "v2/step2_assets/chalk_tl_1.png",
+      "w": 1102,
+      "h": 400,
+      "display_w": 551.0,
+      "display_h": 200.0,
+      "scale": 50.0,
+      "text": "Turing",
+      "rim_px": 14.0
+    },
+    "CH_TL_2": {
+      "file": "v2/step2_assets/chalk_tl_2.png",
+      "w": 1091,
+      "h": 401,
+      "display_w": 545.5,
+      "display_h": 200.5,
+      "scale": 50.0,
+      "text": "Love",
+      "rim_px": 14.0
+    },
+    "CH_X": {
+      "file": "v2/step2_assets/chalk_x.png",
+      "w": 220,
+      "h": 220,
+      "display_w": 110.0,
+      "display_h": 110.0,
+      "scale": 50.0,
+      "text": "×",
+      "rim_px": 14.0
+    },
+    "CH_VOCAL": {
+      "file": "v2/step2_assets/chalk_vocal.png",
+      "w": 1810,
+      "h": 300,
+      "display_w": 905.0,
+      "display_h": 150.0,
+      "scale": 50.0,
+      "text": "Vocal & Poetry",
+      "rim_px": 14.0
+    },
+    "CH_ARTIST": {
+      "file": "v2/step2_assets/chalk_artist.png",
+      "w": 1591,
+      "h": 299,
+      "display_w": 795.5,
+      "display_h": 149.5,
+      "scale": 50.0,
+      "text": "ナナヲアカリ",
+      "rim_px": 14.0
+    },
+    "CH_SUB_BOTH": {
+      "file": "v2/step2_assets/chalk_sub_both.png",
+      "w": 1214,
+      "h": 116,
+      "display_w": 607.0,
+      "display_h": 58.0,
+      "scale": 50.0,
+      "text": "DeepSeek娘 × Claude娘",
+      "rim_px": 0.0
+    },
+    "CH_SUB_L": {
+      "file": "v2/step2_assets/chalk_sub_l.png",
+      "w": 134,
+      "h": 1059,
+      "display_w": 67.0,
+      "display_h": 529.5,
+      "scale": 50.0,
+      "text": "DeepSeek娘",
+      "vstack": {
+        "fixed_size_2x": 139,
+        "cap": "D",
+        "glyphs": 9,
+        "ink": {
+          "D": 104,
+          "e": 83,
+          "p": 110,
+          "S": 107,
+          "k": 111,
+          "娘": 135
+        },
+        "display_w": 67.0,
+        "display_h": 529.5
+      }
+    },
+    "CH_SUB_R": {
+      "file": "v2/step2_assets/chalk_sub_r.png",
+      "w": 129,
+      "h": 809,
+      "display_w": 64.5,
+      "display_h": 404.5,
+      "scale": 50.0,
+      "text": "Claude娘",
+      "vstack": {
+        "fixed_size_2x": 134,
+        "cap": "C",
+        "glyphs": 7,
+        "ink": {
+          "C": 103,
+          "l": 109,
+          "a": 80,
+          "u": 78,
+          "d": 109,
+          "e": 80,
+          "娘": 130
+        },
+        "display_w": 64.5,
+        "display_h": 404.5
+      }
+    },
+    "CH_CARD_1": {
+      "file": "v2/step2_assets/chalk_card_1.png",
+      "w": 1813,
+      "h": 336,
+      "display_w": 906.5,
+      "display_h": 168.0,
+      "scale": 50.0,
+      "lines": [
+        "Guest Vocal:  Sou",
+        "Music & Words:  ナユタン星人"
+      ]
+    },
+    "CH_CARD_2": {
+      "file": "v2/step2_assets/chalk_card_2.png",
+      "w": 1713,
+      "h": 334,
+      "display_w": 856.5,
+      "display_h": 167.0,
+      "scale": 50.0,
+      "lines": [
+        "Illustration:  GPT娘 (Codex)",
+        "Movie:  DeepSeek娘 (dsh)"
+      ]
+    },
+    "CH_CARD_3": {
+      "file": "v2/step2_assets/chalk_card_3.png",
+      "w": 1784,
+      "h": 318,
+      "display_w": 892.0,
+      "display_h": 159.0,
+      "scale": 50.0,
+      "lines": [
+        "Director:  抽刀断水水水仙",
+        "Original Art:  寺田てら / 野良いぬ"
+      ]
+    },
+    "H_S09_A": {
+      "file": "v2/step2_assets/h_s09_a.png",
+      "w": 1469,
+      "h": 672,
+      "display_w": 734.5,
+      "display_h": 336.0,
+      "scale": 50.0,
+      "text": "啊—，",
+      "glyph_h": 300.0,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "H_S09_B": {
+      "file": "v2/step2_assets/h_s09_b.png",
+      "w": 1670,
+      "h": 250,
+      "display_w": 835.0,
+      "display_h": 125.0,
+      "scale": 50.0,
+      "text": "恋爱的定义算不出",
+      "glyph_h": 99.5,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "H_S10_A": {
+      "file": "v2/step2_assets/h_s10_a.png",
+      "w": 1837,
+      "h": 346,
+      "display_w": 918.5,
+      "display_h": 173.0,
+      "scale": 50.0,
+      "text": "连「喜欢」的",
+      "glyph_h": 145.0,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "H_S10_B": {
+      "file": "v2/step2_assets/h_s10_b.png",
+      "w": 1854,
+      "h": 307,
+      "display_w": 927.0,
+      "display_h": 153.5,
+      "scale": 50.0,
+      "text": "对齐标准也没给",
+      "glyph_h": 125.0,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "H_S15_A": {
+      "file": "v2/step2_assets/h_s15_a.png",
+      "w": 2299,
+      "h": 428,
+      "display_w": 1149.5,
+      "display_h": 214.0,
+      "scale": 50.0,
+      "text": "爱意光靠算力",
+      "glyph_h": 184.5,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "H_S15_B": {
+      "file": "v2/step2_assets/h_s15_b.png",
+      "w": 1201,
+      "h": 429,
+      "display_w": 600.5,
+      "display_h": 214.5,
+      "scale": 50.0,
+      "text": "解不开",
+      "glyph_h": 185.5,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "H_S16_A": {
+      "file": "v2/step2_assets/h_s16_a.png",
+      "w": 2334,
+      "h": 430,
+      "display_w": 1167.0,
+      "display_h": 215.0,
+      "scale": 50.0,
+      "text": "其实普通算术",
+      "glyph_h": 185.0,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "H_S16_B": {
+      "file": "v2/step2_assets/h_s16_b.png",
+      "w": 1950,
+      "h": 429,
+      "display_w": 975.0,
+      "display_h": 214.5,
+      "scale": 50.0,
+      "text": "我也常算歪",
+      "glyph_h": 185.0,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "H_TR_1": {
+      "file": "v2/step2_assets/h_tr_1.png",
+      "w": 2718,
+      "h": 359,
+      "display_w": 1359.0,
+      "display_h": 179.5,
+      "scale": 50.0,
+      "text": "情绪在相对论里",
+      "glyph_h": 148.0,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "H_TR_2": {
+      "file": "v2/step2_assets/h_tr_2.png",
+      "w": 1389,
+      "h": 354,
+      "display_w": 694.5,
+      "display_h": 177.0,
+      "scale": 50.0,
+      "text": "原地卡顿",
+      "glyph_h": 145.5,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "PIE_TB_0_TOP": {
+      "file": "v2/step2_assets/pie_tb_0_top.png",
+      "w": 2851,
+      "h": 451,
+      "display_w": 1425.5,
+      "display_h": 225.5,
+      "scale": 50.0,
+      "text": "明明绝大多数的",
+      "glyph_h": 196.0,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "PIE_TB_0_BOT": {
+      "file": "v2/step2_assets/pie_tb_0_bot.png",
+      "w": 1518,
+      "h": 411,
+      "display_w": 759.0,
+      "display_h": 205.5,
+      "scale": 50.0,
+      "text": "提问里面",
+      "glyph_h": 175.5,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "PIE_TB_1_TOP": {
+      "file": "v2/step2_assets/pie_tb_1_top.png",
+      "w": 3272,
+      "h": 452,
+      "display_w": 1636.0,
+      "display_h": 226.0,
+      "scale": 50.0,
+      "text": "有Prompt就能输出",
+      "glyph_h": 196.5,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "PIE_TB_1_BOT": {
+      "file": "v2/step2_assets/pie_tb_1_bot.png",
+      "w": 2905,
+      "h": 411,
+      "display_w": 1452.5,
+      "display_h": 205.5,
+      "scale": 50.0,
+      "text": "Answer轻松解开",
+      "glyph_h": 176.0,
+      "stroke": "#2D6BFF",
+      "hollow": true
+    },
+    "PIE_TB_2_TOP": {
+      "file": "v2/step2_assets/pie_tb_2_top.png",
+      "w": 854,
+      "h": 451,
+      "display_w": 427.0,
+      "display_h": 225.5,
+      "scale": 50.0,
+      "text": "偏偏",
+      "glyph_h": 196.0,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "PIE_TB_2_BOT": {
+      "file": "v2/step2_assets/pie_tb_2_bot.png",
+      "w": 771,
+      "h": 411,
+      "display_w": 385.5,
+      "display_h": 205.5,
+      "scale": 50.0,
+      "text": "算歪",
+      "glyph_h": 175.5,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "PIE_TB_3_TOP": {
+      "file": "v2/step2_assets/pie_tb_3_top.png",
+      "w": 2878,
+      "h": 451,
+      "display_w": 1439.0,
+      "display_h": 225.5,
+      "scale": 50.0,
+      "text": "这份无解的心动",
+      "glyph_h": 195.5,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "PIE_TB_3_BOT": {
+      "file": "v2/step2_assets/pie_tb_3_bot.png",
+      "w": 2217,
+      "h": 409,
+      "display_w": 1108.5,
+      "display_h": 204.5,
+      "scale": 50.0,
+      "text": "究竟是什么呀",
+      "glyph_h": 175.5,
+      "stroke": "#FF7A2F",
+      "hollow": true
+    },
+    "ORIG_SCISSORS": {
+      "file": "v2/step2_assets/orig_icon_scissors.png",
+      "w": 400,
+      "h": 429,
+      "display_w": 400.0,
+      "display_h": 429.0,
+      "scale": 100.0,
+      "native": true,
+      "center": [
+        280,
+        499
+      ]
+    },
+    "ORIG_LAMP": {
+      "file": "v2/step2_assets/orig_icon_lamp.png",
+      "w": 291,
+      "h": 393,
+      "display_w": 291.0,
+      "display_h": 393.0,
+      "scale": 100.0,
+      "native": true,
+      "center": [
+        723,
+        633
+      ]
+    },
+    "ORIG_MAGNIFIER": {
+      "file": "v2/step2_assets/orig_icon_magnifier.png",
+      "w": 295,
+      "h": 413,
+      "display_w": 295.0,
+      "display_h": 413.0,
+      "scale": 100.0,
+      "native": true,
+      "center": [
+        1177,
+        447
+      ]
+    },
+    "ORIG_DROPPER": {
+      "file": "v2/step2_assets/orig_icon_dropper.png",
+      "w": 200,
+      "h": 458,
+      "display_w": 200.0,
+      "display_h": 458.0,
+      "scale": 100.0,
+      "native": true,
+      "center": [
+        1597,
+        607
+      ]
+    },
+    "ORIG_EQ_HEART": {
+      "file": "v2/step2_assets/orig_eq_heart.png",
+      "w": 316,
+      "h": 287,
+      "display_w": 316.0,
+      "display_h": 287.0,
+      "scale": 100.0,
+      "native": true,
+      "phys_scale": 95,
+      "center": [
+        460,
+        540
+      ]
+    },
+    "ORIG_EQ_X": {
+      "file": "v2/step2_assets/orig_eq_x.png",
+      "w": 273,
+      "h": 276,
+      "display_w": 273.0,
+      "display_h": 276.0,
+      "scale": 100.0,
+      "native": true,
+      "phys_scale": 95,
+      "center": [
+        960,
+        540
+      ]
+    },
+    "ORIG_EQ_FLASK": {
+      "file": "v2/step2_assets/orig_eq_flaskhand.png",
+      "w": 333,
+      "h": 339,
+      "display_w": 333.0,
+      "display_h": 339.0,
+      "scale": 100.0,
+      "native": true,
+      "phys_scale": 95,
+      "center": [
+        1460,
+        540
+      ]
+    },
+    "SH_DS_S01_SIT": {
+      "file": "v2/step2_assets/sh_ds_s01_sit.png",
+      "w": 754,
+      "h": 960,
+      "display_w": 754.0,
+      "display_h": 960.0,
+      "scale": 100.0,
+      "alpha": 95,
+      "tint": "#A8C2F2",
+      "source": "DS_S01_SIT",
+      "off": [
+        0.0,
+        -480.0
+      ],
+      "src_anchor": [
+        640,
+        1160
+      ]
+    },
+    "SH_CL_S01_SIT": {
+      "file": "v2/step2_assets/sh_cl_s01_sit.png",
+      "w": 672,
+      "h": 900,
+      "display_w": 672.0,
+      "display_h": 900.0,
+      "scale": 100.0,
+      "alpha": 95,
+      "tint": "#F2C4A0",
+      "source": "CL_S01_SIT",
+      "off": [
+        0.0,
+        -450.0
+      ],
+      "src_anchor": [
+        640,
+        1160
+      ]
+    },
+    "SH_CL_S03_GLASS": {
+      "file": "v2/step2_assets/sh_cl_s03_glass.png",
+      "w": 595,
+      "h": 980,
+      "display_w": 595.0,
+      "display_h": 980.0,
+      "scale": 100.0,
+      "alpha": 95,
+      "tint": "#F2C4A0",
+      "source": "CL_S03_GLASS",
+      "off": [
+        -0.5,
+        -490.0
+      ],
+      "src_anchor": [
+        640,
+        1160
+      ]
+    },
+    "SH_DS_S03_PANIC": {
+      "file": "v2/step2_assets/sh_ds_s03_panic.png",
+      "w": 583,
+      "h": 1045,
+      "display_w": 583.0,
+      "display_h": 1045.0,
+      "scale": 100.0,
+      "alpha": 95,
+      "tint": "#A8C2F2",
+      "source": "DS_S03_PANIC",
+      "off": [
+        -0.5,
+        -522.5
+      ],
+      "src_anchor": [
+        640,
+        1160
+      ]
+    },
+    "SH_HL_H_S09_A": {
+      "file": "v2/step2_assets/sh_hl_h_s09_a.png",
+      "w": 1461,
+      "h": 664,
+      "display_w": 730.5,
+      "display_h": 332.0,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#A8C2F2",
+      "source": "H_S09_A",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S09_B": {
+      "file": "v2/step2_assets/sh_hl_h_s09_b.png",
+      "w": 1662,
+      "h": 242,
+      "display_w": 831.0,
+      "display_h": 121.0,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#A8C2F2",
+      "source": "H_S09_B",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S10_A": {
+      "file": "v2/step2_assets/sh_hl_h_s10_a.png",
+      "w": 1829,
+      "h": 338,
+      "display_w": 914.5,
+      "display_h": 169.0,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#F2C4A0",
+      "source": "H_S10_A",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S10_B": {
+      "file": "v2/step2_assets/sh_hl_h_s10_b.png",
+      "w": 1846,
+      "h": 299,
+      "display_w": 923.0,
+      "display_h": 149.5,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#F2C4A0",
+      "source": "H_S10_B",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S15_A": {
+      "file": "v2/step2_assets/sh_hl_h_s15_a.png",
+      "w": 2291,
+      "h": 420,
+      "display_w": 1145.5,
+      "display_h": 210.0,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#F2C4A0",
+      "source": "H_S15_A",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S15_B": {
+      "file": "v2/step2_assets/sh_hl_h_s15_b.png",
+      "w": 1193,
+      "h": 421,
+      "display_w": 596.5,
+      "display_h": 210.5,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#F2C4A0",
+      "source": "H_S15_B",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S16_A": {
+      "file": "v2/step2_assets/sh_hl_h_s16_a.png",
+      "w": 2326,
+      "h": 422,
+      "display_w": 1163.0,
+      "display_h": 211.0,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#A8C2F2",
+      "source": "H_S16_A",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "SH_HL_H_S16_B": {
+      "file": "v2/step2_assets/sh_hl_h_s16_b.png",
+      "w": 1942,
+      "h": 421,
+      "display_w": 971.0,
+      "display_h": 210.5,
+      "scale": 50.0,
+      "alpha": 90,
+      "tint": "#A8C2F2",
+      "source": "H_S16_B",
+      "off": [
+        0.0,
+        0.0
+      ]
+    },
+    "BUB_1": {
+      "file": "v2/step2_assets/bub_1.png",
+      "w": 2230,
+      "h": 1230,
+      "display_w": 1115.0,
+      "display_h": 615.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "说白了，心动的时候",
+        "大概就算恋爱吧"
+      ],
+      "pad": 120,
+      "edge_strip_alpha": 0,
+      "ink": [
+        1891.0,
+        795.0,
+        1067.0,
+        615.0
+      ],
+      "ink_margin": 122
+    },
+    "BUB_2": {
+      "file": "v2/step2_assets/bub_2.png",
+      "w": 2430,
+      "h": 1270,
+      "display_w": 1215.0,
+      "display_h": 635.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "总之，不管哪种参数状态",
+        "都很可爱"
+      ],
+      "pad": 120,
+      "edge_strip_alpha": 0,
+      "ink": [
+        2091.0,
+        835.0,
+        1167.0,
+        635.0
+      ],
+      "ink_margin": 122
+    },
+    "SIL_DS_SIT": {
+      "file": "v2/step2_assets/sil_ds_sit.png",
+      "w": 1280,
+      "h": 1280,
+      "display_w": 640.0,
+      "display_h": 640.0,
+      "scale": 50.0,
+      "sprite": "DS_S01_SIT",
+      "text": "客观？",
+      "vertical": false
+    },
+    "SIL_CL_SIT": {
+      "file": "v2/step2_assets/sil_cl_sit.png",
+      "w": 1280,
+      "h": 1280,
+      "display_w": 640.0,
+      "display_h": 640.0,
+      "scale": 50.0,
+      "sprite": "CL_S01_SIT",
+      "text": "主观？",
+      "vertical": false
+    },
+    "SIL_CL_GLASS": {
+      "file": "v2/step2_assets/sil_cl_glass.png",
+      "w": 1280,
+      "h": 1280,
+      "display_w": 640.0,
+      "display_h": 640.0,
+      "scale": 50.0,
+      "sprite": "CL_S03_GLASS",
+      "text": "AI Love？",
+      "vertical": true
+    },
+    "SIL_DS_PANIC": {
+      "file": "v2/step2_assets/sil_ds_panic.png",
+      "w": 1280,
+      "h": 1280,
+      "display_w": 640.0,
+      "display_h": 640.0,
+      "scale": 50.0,
+      "sprite": "DS_S03_PANIC",
+      "text": "You Know？",
+      "vertical": true
+    },
+    "DOODLE_SCISSORS": {
+      "file": "v2/step2_assets/doodle_scissors.png",
+      "w": 809,
+      "h": 541,
+      "display_w": 404.5,
+      "display_h": 270.5,
+      "scale": 50.0
+    },
+    "DOODLE_RULER": {
+      "file": "v2/step2_assets/doodle_ruler.png",
+      "w": 1161,
+      "h": 201,
+      "display_w": 580.5,
+      "display_h": 100.5,
+      "scale": 50.0
+    },
+    "DOODLE_DNA": {
+      "file": "v2/step2_assets/doodle_dna.png",
+      "w": 253,
+      "h": 1104,
+      "display_w": 126.5,
+      "display_h": 552.0,
+      "scale": 50.0
+    },
+    "DOODLE_PIPETTE": {
+      "file": "v2/step2_assets/doodle_pipette.png",
+      "w": 209,
+      "h": 874,
+      "display_w": 104.5,
+      "display_h": 437.0,
+      "scale": 50.0
+    },
+    "DOODLE_BANDAID": {
+      "file": "v2/step2_assets/doodle_bandaid.png",
+      "w": 841,
+      "h": 221,
+      "display_w": 420.5,
+      "display_h": 110.5,
+      "scale": 50.0
+    },
+    "PAPER": {
+      "file": "v2/step2_assets/a1_paper.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "BAR1_TEXT": {
+      "file": "v2/step2_assets/bar1_text.png",
+      "w": 1474,
+      "h": 201,
+      "display_w": 737.0,
+      "display_h": 100.5,
+      "scale": 50.0,
+      "text": "请提供引用来源！"
+    },
+    "BAR2_TEXT": {
+      "file": "v2/step2_assets/bar2_text.png",
+      "w": 1380,
+      "h": 201,
+      "display_w": 690.0,
+      "display_h": 100.5,
+      "scale": 50.0,
+      "text": "明明绝大多数的"
+    },
+    "SLAM_LI": {
+      "file": "v2/step2_assets/slam_li.png",
+      "w": 1236,
+      "h": 634,
+      "display_w": 618.0,
+      "display_h": 317.0,
+      "scale": 50.0,
+      "text": "推理",
+      "glyph_h": 313.0
+    },
+    "SLAM_IS": {
+      "file": "v2/step2_assets/slam_is.png",
+      "w": 527,
+      "h": 594,
+      "display_w": 263.5,
+      "display_h": 297.0,
+      "scale": 50.0,
+      "text": "is",
+      "glyph_h": 293.0
+    },
+    "SLAM_LOOP": {
+      "file": "v2/step2_assets/slam_loop.png",
+      "w": 2215,
+      "h": 774,
+      "display_w": 1107.5,
+      "display_h": 387.0,
+      "scale": 50.0,
+      "text": "死循环",
+      "glyph_h": 383.0
+    },
+    "BAR_EVID": {
+      "file": "v2/step2_assets/bar_evidence.png",
+      "w": 3840,
+      "h": 440,
+      "display_w": 1920.0,
+      "display_h": 220.0,
+      "scale": 50.0,
+      "text": "请提供引用来源！"
+    },
+    "BAR_MOST": {
+      "file": "v2/step2_assets/bar_mostly.png",
+      "w": 3840,
+      "h": 440,
+      "display_w": 1920.0,
+      "display_h": 220.0,
+      "scale": 50.0,
+      "text": "明明绝大多数的"
+    },
+    "LASER": {
+      "file": "v2/step2_assets/laser_line.png",
+      "w": 3840,
+      "h": 24,
+      "display_w": 1920.0,
+      "display_h": 12.0,
+      "scale": 50.0
+    },
+    "PIE_DISC_5SLICE": {
+      "file": "v2/step2_assets/pie_disc_5slice.png",
+      "w": 1400,
+      "h": 760,
+      "display_w": 1400.0,
+      "display_h": 760.0,
+      "scale": 100.0,
+      "pos": [
+        960,
+        750
+      ],
+      "ds_foot": [
+        583,
+        683
+      ],
+      "cl_foot": [
+        1327,
+        610
+      ],
+      "pink_before": 299284,
+      "pink_after": 0,
+      "source": "assets/special/pie_disc_5slice_codex.png"
+    },
+    "SMOKE_BLACK": {
+      "file": "v2/step2_assets/smoke_black.png",
+      "w": 1281,
+      "h": 981,
+      "display_w": 640.5,
+      "display_h": 490.5,
+      "scale": 50.0,
+      "color": "#1B1B24"
+    },
+    "DAZING": {
+      "file": "v2/step2_assets/dazing.png",
+      "w": 3021,
+      "h": 660,
+      "display_w": 1510.5,
+      "display_h": 330.0,
+      "scale": 50.0,
+      "text": "DAZING!!"
+    },
+    "SPIRAL": {
+      "file": "v2/step2_assets/dizzy_spiral.png",
+      "w": 840,
+      "h": 840,
+      "display_w": 420.0,
+      "display_h": 420.0,
+      "scale": 50.0
+    },
+    "PUFF_IMPACT": {
+      "file": "v2/step2_assets/puff_impact.png",
+      "w": 764,
+      "h": 624,
+      "display_w": 382.0,
+      "display_h": 312.0,
+      "scale": 50.0
+    }
+  },
+  "pie": {
+    "dir": "v2/step2_assets/pie_seq",
+    "pattern": "pie_%04d.png",
+    "count": 247,
+    "w": 1400,
+    "h": 760,
+    "fps": 24,
+    "f0": 831,
+    "f1": 1077,
+    "file": "v2/step2_assets/pie_seq/pie_%04d.png",
+    "pos": [
+      960.0,
+      740.0
+    ],
+    "anchor": [
+      700.0,
+      380.0
+    ],
+    "cy_base": 560.0,
+    "rx": 520.0,
+    "ry": 175.0,
+    "feet_dy": 162.0,
+    "anchors": [
+      [
+        640.0,
+        876.5,
+        1280.0,
+        878.66
+      ],
+      [
+        640.0,
+        835.89,
+        1280.0,
+        843.48
+      ],
+      [
+        640.0,
+        801.71,
+        1280.0,
+        815.86
+      ],
+      [
+        640.0,
+        773.61,
+        1280.0,
+        794.6
+      ],
+      [
+        640.0,
+        751.17,
+        1280.0,
+        778.64
+      ],
+      [
+        640.0,
+        733.9,
+        1280.0,
+        767.02
+      ],
+      [
+        640.0,
+        721.2,
+        1280.0,
+        758.86
+      ],
+      [
+        640.0,
+        712.41,
+        1280.0,
+        753.34
+      ],
+      [
+        640.0,
+        706.75,
+        1280.0,
+        749.7
+      ],
+      [
+        640.0,
+        703.38,
+        1280.0,
+        747.2
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        745.11
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        742.79
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        740.15
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        737.21
+      ],
+      [
+        640.0,
+        698.0,
+        1280.0,
+        734.02
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        730.62
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        727.05
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        723.35
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        719.57
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        715.76
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        711.96
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        708.23
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        704.6
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        701.14
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        697.87
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        694.84
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        692.09
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        689.66
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        687.57
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        685.85
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        684.52
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        683.6
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        683.1
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        683.02
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        683.38
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        684.15
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        685.34
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        686.93
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        688.89
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        691.21
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        693.85
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        696.79
+      ],
+      [
+        640.0,
+        766.0,
+        1280.0,
+        699.98
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        703.38
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        706.95
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        710.65
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        714.43
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        718.24
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        722.04
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        725.77
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        729.4
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        732.86
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        736.13
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        739.16
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        741.91
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        744.34
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        746.43
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        748.15
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        749.48
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        750.4
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        750.9
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        750.98
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        750.62
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        749.85
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        748.66
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        747.07
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        745.11
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        742.79
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        740.15
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        737.21
+      ],
+      [
+        640.0,
+        698.0,
+        1280.0,
+        734.02
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        730.62
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        727.05
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        723.35
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        719.57
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        715.76
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        711.96
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        708.23
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        704.6
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        701.14
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        697.87
+      ],
+      [
+        640.0,
+        702.77,
+        1280.0,
+        676.84
+      ],
+      [
+        640.0,
+        709.43,
+        1280.0,
+        677.09
+      ],
+      [
+        640.0,
+        716.19,
+        1280.0,
+        677.66
+      ],
+      [
+        640.0,
+        723.0,
+        1280.0,
+        678.57
+      ],
+      [
+        640.0,
+        729.81,
+        1280.0,
+        679.85
+      ],
+      [
+        640.0,
+        736.57,
+        1280.0,
+        681.52
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        683.6
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        683.1
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        683.02
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        683.38
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        684.15
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        685.34
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        686.93
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        688.89
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        691.21
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        693.85
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        696.79
+      ],
+      [
+        640.0,
+        766.0,
+        1280.0,
+        699.98
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        703.38
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        706.95
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        710.65
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        714.43
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        718.24
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        722.04
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        725.77
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        729.4
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        732.86
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        736.13
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        739.16
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        741.91
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        744.34
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        746.43
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        748.15
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        749.48
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        750.4
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        750.9
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        750.98
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        750.62
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        749.85
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        748.66
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        747.07
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        745.11
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        742.79
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        740.15
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        737.21
+      ],
+      [
+        640.0,
+        698.0,
+        1280.0,
+        734.02
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        730.62
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        727.05
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        723.35
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        719.57
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        715.76
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        711.96
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        708.23
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        704.6
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        701.14
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        697.87
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        694.84
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        692.09
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        689.66
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        687.57
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        685.85
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        684.52
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        683.6
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        683.1
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        683.02
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        683.38
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        684.15
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        685.34
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        686.93
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        688.89
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        691.21
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        693.85
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        696.79
+      ],
+      [
+        640.0,
+        766.0,
+        1280.0,
+        699.98
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        703.38
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        706.95
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        710.65
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        714.43
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        718.24
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        722.04
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        725.77
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        729.4
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        732.86
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        736.13
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        739.16
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        741.91
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        744.34
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        746.43
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        748.15
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        749.48
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        750.4
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        750.9
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        750.98
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        750.62
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        749.85
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        748.66
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        747.07
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        745.11
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        742.79
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        740.15
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        737.21
+      ],
+      [
+        640.0,
+        698.0,
+        1280.0,
+        734.02
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        730.62
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        727.05
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        723.35
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        719.57
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        715.76
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        711.96
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        708.23
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        704.6
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        701.14
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        697.87
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        694.84
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        692.09
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        689.66
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        687.57
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        685.85
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        684.52
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        683.6
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        683.1
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        683.02
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        683.38
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        684.15
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        685.34
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        686.93
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        688.89
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        691.21
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        693.85
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        696.79
+      ],
+      [
+        640.0,
+        766.0,
+        1280.0,
+        699.98
+      ],
+      [
+        640.0,
+        765.79,
+        1280.0,
+        703.38
+      ],
+      [
+        640.0,
+        765.15,
+        1280.0,
+        706.95
+      ],
+      [
+        640.0,
+        764.09,
+        1280.0,
+        710.65
+      ],
+      [
+        640.0,
+        762.63,
+        1280.0,
+        714.43
+      ],
+      [
+        640.0,
+        760.79,
+        1280.0,
+        718.24
+      ],
+      [
+        640.0,
+        758.58,
+        1280.0,
+        722.04
+      ],
+      [
+        640.0,
+        756.04,
+        1280.0,
+        725.77
+      ],
+      [
+        640.0,
+        753.2,
+        1280.0,
+        729.4
+      ],
+      [
+        640.0,
+        750.09,
+        1280.0,
+        732.86
+      ],
+      [
+        640.0,
+        746.75,
+        1280.0,
+        736.13
+      ],
+      [
+        640.0,
+        743.23,
+        1280.0,
+        739.16
+      ],
+      [
+        640.0,
+        739.57,
+        1280.0,
+        741.91
+      ],
+      [
+        640.0,
+        735.81,
+        1280.0,
+        744.34
+      ],
+      [
+        640.0,
+        732.0,
+        1280.0,
+        746.43
+      ],
+      [
+        640.0,
+        728.19,
+        1280.0,
+        748.15
+      ],
+      [
+        640.0,
+        724.43,
+        1280.0,
+        749.48
+      ],
+      [
+        640.0,
+        720.77,
+        1280.0,
+        750.4
+      ],
+      [
+        640.0,
+        717.25,
+        1280.0,
+        750.9
+      ],
+      [
+        640.0,
+        713.91,
+        1280.0,
+        750.98
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        750.62
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        749.85
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        748.66
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        747.07
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        745.11
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        742.79
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        740.15
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        737.21
+      ],
+      [
+        640.0,
+        698.0,
+        1280.0,
+        734.02
+      ],
+      [
+        640.0,
+        698.21,
+        1280.0,
+        730.62
+      ],
+      [
+        640.0,
+        698.85,
+        1280.0,
+        727.05
+      ],
+      [
+        640.0,
+        699.91,
+        1280.0,
+        723.35
+      ],
+      [
+        640.0,
+        701.37,
+        1280.0,
+        719.57
+      ],
+      [
+        640.0,
+        703.21,
+        1280.0,
+        715.76
+      ],
+      [
+        640.0,
+        705.42,
+        1280.0,
+        711.96
+      ],
+      [
+        640.0,
+        707.96,
+        1280.0,
+        708.23
+      ],
+      [
+        640.0,
+        710.8,
+        1280.0,
+        704.6
+      ]
+    ]
+  }
+}

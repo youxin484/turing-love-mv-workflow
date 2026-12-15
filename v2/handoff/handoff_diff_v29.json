@@ -1,0 +1,23 @@
+{
+  "chorus1": {
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "mean_abs_diff": 0.0,
+    "max_diff": 0,
+    "pct_pixels_differ": 0.0
+  },
+  "chorus2": {
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "mean_abs_diff": 0.0,
+    "max_diff": 0,
+    "pct_pixels_differ": 0.0
+  },
+  "verdict": "pixel-identical -> Step 3A / Step 3B keep the plates already on disk (no re-render)"
+}

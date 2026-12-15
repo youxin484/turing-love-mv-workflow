@@ -1,0 +1,5290 @@
+{
+  "meta": {
+    "slice_name": "chorus1_v2_3_zero_pink_seamfix",
+    "fps": 24,
+    "bpm": 142.0,
+    "frames_per_beat": 10.140845,
+    "global_f0": 1155,
+    "global_f1": 1799,
+    "total_frames": 645,
+    "duration_sec": 26.875,
+    "audio_start_sec": 48.125,
+    "width": 1920,
+    "height": 1080,
+    "inset_rect": [
+      32,
+      32,
+      1888,
+      1048
+    ],
+    "palette_rule": "Rule #7 - Blue #2D6BFF x Orange #FF7A2F, ZERO PINK (upgraded from v2.2 pink)",
+    "ending_pose": "Q11_TURN_SHY held 627..644 (Chorus 1) / 625..644 (Chorus 2) flat at CL 385,1215@112 / DS 1535,1225@108, Rotation 0.00 deg, dx=0, dy=0 - the exact Step 3A / Step 3B lf=0 handoff pose",
+    "lyric_exit_lf": 640,
+    "cel_rule": "EXACT ORIGINAL-MV FRAME LOCK (v2.10): 104 segments / 645 frames transcribed frame by frame from source/turing_love_orig.mp4 (Chorus 1 g=1155..1799). The MV's own holds / pauses are kept verbatim (18f / 19f / 16f / 20f PAUSE HOLDS), the 1-beat-3 question/answer chest waves keep their 3f+3f+4f cuts, the 2f Q08_PALM_FLIP transitions stay 2f, and every Egypt hold is split into a 4f hand-flick impulse + a snapped hold. Translation lives ONLY in the 4 approved original-MV families (inward pointing / settle dips / U-wave / hand-flick) as explicit pos_kfs [lf,dx,dy]; ZERO hop, ZERO lean, ZERO tilt, Rotation 0.00 deg, constant Scale, motionBlur off on every character layer",
+    "choreography_rev": "v2.10_orig_framelock_motion",
+    "choreography_source": "source/turing_love_orig.mp4 - every frame lf=0..644 analysed; 104 exact pose/pause/translation segments",
+    "chorus2_shift_lf": -2,
+    "punch_frames": [
+      0,
+      82,
+      184,
+      224,
+      308,
+      317,
+      325,
+      405,
+      509,
+      549
+    ],
+    "pause_holds": 41,
+    "motion_families": {
+      "rev": "v2.10",
+      "segments": {
+        "none": 29,
+        "inward_point": 4,
+        "settle_dip": 34,
+        "u_wave": 28,
+        "flick": 8,
+        "shy_cup": 1
+      },
+      "inward_point": "DUO_POINT split into DUO_POINT_CL / DUO_POINT_DS, slide dt=0..10 then snap home on Q07_POINT_UP",
+      "settle_dip": "Q08->Q01 landing, Q01 exit dip, 16 Q08 flips, 4 Q06_SWAY, 2 BPM beat dips, shy cup",
+      "u_wave": "4 chest-wave phrases, dx -28..+28, dy 0..+28..0",
+      "flick": "4 Egypt beats: 4f +-18 flick impulse then snapped hold",
+      "shy_cup": "Q10 284..295 inward pull +48/-48 @ +22, 2f exit dip +48"
+    },
+    "callout_rule": "v2.13 - \\ Question! / rot +14.0 (clockwise) on the LEFT and \\ Answer! / rot -14.0 (counter-clockwise) on the RIGHT, 100 % parallel to the +14 / -14 inward lean of the two bottom-corner cameos; the stickers ride the cameo corner vector (dx +-135, dy -485) so they float cleanly above the heads and never clip the frame / the faces",
+    "cameo_geom": "v2.13 - slightly larger zero-gap corner cameos (PROP_Q/PROP_A scale 62, PROP_EULER/FERMAT/PYTH/RIEM scale 52) with the bottom-centre pin recomputed so the HIGHEST rotated bottom corner is >= 1092 (12 px under the 1080 edge) -> 0.0 px white gap under BOTH rotated bottom corners"
+  },
+  "framing": {
+    "cl_solo": {
+      "x": 385,
+      "y": 1215,
+      "scale": 112.0
+    },
+    "ds_solo": {
+      "x": 1535,
+      "y": 1225,
+      "scale": 108.0
+    },
+    "duo_point": {
+      "x": 960,
+      "y": 620,
+      "scale": 120.0
+    }
+  },
+  "bg_themes": [
+    {
+      "lf0": 0,
+      "lf1": 162,
+      "base": "#FFF9F4",
+      "stripe": "#FFDCC4",
+      "c1": "#BFDFFF",
+      "c2": "#FFC9A6",
+      "tri": "#A8CCFF",
+      "border": "#FF9F43"
+    },
+    {
+      "lf0": 163,
+      "lf1": 324,
+      "base": "#F5FAFF",
+      "stripe": "#CBE4FA",
+      "c1": "#FFD2AE",
+      "c2": "#A9CDFF",
+      "tri": "#FFD36A",
+      "border": "#2D6BFF"
+    },
+    {
+      "lf0": 325,
+      "lf1": 492,
+      "base": "#F7F9FF",
+      "stripe": "#CFE0FF",
+      "c1": "#BFDFFF",
+      "c2": "#FFC7A3",
+      "tri": "#B7E0FF",
+      "border": "#5B7BE8"
+    },
+    {
+      "lf0": 493,
+      "lf1": 644,
+      "base": "#FFF9F3",
+      "stripe": "#FFDCC2",
+      "c1": "#C6E4FF",
+      "c2": "#FFCBA8",
+      "tri": "#C2DBFF",
+      "border": "#FF9442"
+    }
+  ],
+  "hook_flash_bars": [
+    {
+      "lf0": 0,
+      "lf1": 32,
+      "c_a": "#FF7A2F",
+      "c_b": "#47B5FF"
+    },
+    {
+      "lf0": 84,
+      "lf1": 114,
+      "c_a": "#2D6BFF",
+      "c_b": "#FFB27A"
+    },
+    {
+      "lf0": 325,
+      "lf1": 359,
+      "c_a": "#FF9442",
+      "c_b": "#47B5FF"
+    },
+    {
+      "lf0": 407,
+      "lf1": 444,
+      "c_a": "#2D6BFF",
+      "c_b": "#FF9442"
+    }
+  ],
+  "choreography": [
+    {
+      "lf0": 0,
+      "lf1": 10,
+      "kind": "DUO",
+      "asset": "DUO_POINT",
+      "cl": "DUO_POINT_CL",
+      "ds": "DUO_POINT_DS",
+      "family": "inward_point",
+      "pos_kfs": [
+        [
+          0,
+          -138,
+          -42
+        ],
+        [
+          1,
+          -138,
+          -42
+        ],
+        [
+          2,
+          -90,
+          -42
+        ],
+        [
+          3,
+          -21,
+          -36
+        ],
+        [
+          4,
+          0,
+          -36
+        ],
+        [
+          5,
+          6,
+          -30
+        ],
+        [
+          6,
+          6,
+          -24
+        ],
+        [
+          7,
+          6,
+          -18
+        ],
+        [
+          8,
+          3,
+          -11
+        ],
+        [
+          9,
+          0,
+          -3
+        ],
+        [
+          10,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          0,
+          138,
+          -42
+        ],
+        [
+          1,
+          138,
+          -42
+        ],
+        [
+          2,
+          90,
+          -42
+        ],
+        [
+          3,
+          21,
+          -36
+        ],
+        [
+          4,
+          0,
+          -36
+        ],
+        [
+          5,
+          -6,
+          -30
+        ],
+        [
+          6,
+          -6,
+          -24
+        ],
+        [
+          7,
+          -6,
+          -18
+        ],
+        [
+          8,
+          -3,
+          -11
+        ],
+        [
+          9,
+          0,
+          -3
+        ],
+        [
+          10,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Hook 1 pointing HOLD"
+    },
+    {
+      "lf0": 11,
+      "lf1": 20,
+      "kind": "PAIR",
+      "cl": "CL_Q07_POINT_UP",
+      "ds": "DS_Q07_POINT_UP",
+      "family": "none",
+      "pos_kfs": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "arms raised HOLD"
+    },
+    {
+      "lf0": 21,
+      "lf1": 22,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          21,
+          0,
+          45
+        ],
+        [
+          22,
+          0,
+          39
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          21,
+          0,
+          45
+        ],
+        [
+          22,
+          0,
+          39
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "quick 2f hand transition"
+    },
+    {
+      "lf0": 23,
+      "lf1": 33,
+      "kind": "PAIR",
+      "cl": "CL_Q01_WINK",
+      "ds": "DS_Q01_WINK",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          23,
+          0,
+          24
+        ],
+        [
+          24,
+          0,
+          4
+        ],
+        [
+          25,
+          0,
+          0
+        ],
+        [
+          31,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          36
+        ],
+        [
+          33,
+          0,
+          48
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          23,
+          0,
+          24
+        ],
+        [
+          24,
+          0,
+          4
+        ],
+        [
+          25,
+          0,
+          0
+        ],
+        [
+          31,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          36
+        ],
+        [
+          33,
+          0,
+          48
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "cheek V-wink HOLD"
+    },
+    {
+      "lf0": 34,
+      "lf1": 42,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          34,
+          0,
+          0
+        ],
+        [
+          42,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          34,
+          0,
+          0
+        ],
+        [
+          42,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "mellow backhand V HOLD"
+    },
+    {
+      "lf0": 43,
+      "lf1": 44,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          43,
+          0,
+          18
+        ],
+        [
+          44,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          43,
+          0,
+          18
+        ],
+        [
+          44,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "crisp 2f flip"
+    },
+    {
+      "lf0": 45,
+      "lf1": 52,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          45,
+          0,
+          0
+        ],
+        [
+          52,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          45,
+          0,
+          0
+        ],
+        [
+          52,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 53,
+      "lf1": 54,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          53,
+          0,
+          18
+        ],
+        [
+          54,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          53,
+          0,
+          18
+        ],
+        [
+          54,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "crisp 2f flip"
+    },
+    {
+      "lf0": 55,
+      "lf1": 62,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          55,
+          0,
+          0
+        ],
+        [
+          62,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          55,
+          0,
+          0
+        ],
+        [
+          62,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 63,
+      "lf1": 64,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          63,
+          0,
+          18
+        ],
+        [
+          64,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          63,
+          0,
+          18
+        ],
+        [
+          64,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "crisp 2f flip"
+    },
+    {
+      "lf0": 65,
+      "lf1": 72,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          72,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          72,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 73,
+      "lf1": 74,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          73,
+          0,
+          18
+        ],
+        [
+          74,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          73,
+          0,
+          18
+        ],
+        [
+          74,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "crisp 2f flip"
+    },
+    {
+      "lf0": 75,
+      "lf1": 81,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          75,
+          0,
+          0
+        ],
+        [
+          81,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          75,
+          0,
+          0
+        ],
+        [
+          81,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 82,
+      "lf1": 92,
+      "kind": "DUO",
+      "asset": "DUO_POINT",
+      "cl": "DUO_POINT_CL",
+      "ds": "DUO_POINT_DS",
+      "family": "inward_point",
+      "pos_kfs": [
+        [
+          82,
+          -138,
+          -42
+        ],
+        [
+          83,
+          -138,
+          -42
+        ],
+        [
+          84,
+          -90,
+          -42
+        ],
+        [
+          85,
+          -21,
+          -36
+        ],
+        [
+          86,
+          0,
+          -36
+        ],
+        [
+          87,
+          6,
+          -30
+        ],
+        [
+          88,
+          6,
+          -24
+        ],
+        [
+          89,
+          6,
+          -18
+        ],
+        [
+          90,
+          3,
+          -11
+        ],
+        [
+          91,
+          0,
+          -3
+        ],
+        [
+          92,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          82,
+          138,
+          -42
+        ],
+        [
+          83,
+          138,
+          -42
+        ],
+        [
+          84,
+          90,
+          -42
+        ],
+        [
+          85,
+          21,
+          -36
+        ],
+        [
+          86,
+          0,
+          -36
+        ],
+        [
+          87,
+          -6,
+          -30
+        ],
+        [
+          88,
+          -6,
+          -24
+        ],
+        [
+          89,
+          -6,
+          -18
+        ],
+        [
+          90,
+          -3,
+          -11
+        ],
+        [
+          91,
+          0,
+          -3
+        ],
+        [
+          92,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Hook 2 pointing HOLD"
+    },
+    {
+      "lf0": 93,
+      "lf1": 101,
+      "kind": "PAIR",
+      "cl": "CL_Q07_POINT_UP",
+      "ds": "DS_Q07_POINT_UP",
+      "family": "none",
+      "pos_kfs": [
+        [
+          93,
+          0,
+          0
+        ],
+        [
+          101,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          93,
+          0,
+          0
+        ],
+        [
+          101,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "arms raised HOLD"
+    },
+    {
+      "lf0": 102,
+      "lf1": 103,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          102,
+          0,
+          45
+        ],
+        [
+          103,
+          0,
+          39
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          102,
+          0,
+          45
+        ],
+        [
+          103,
+          0,
+          39
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f transition"
+    },
+    {
+      "lf0": 104,
+      "lf1": 113,
+      "kind": "PAIR",
+      "cl": "CL_Q01_WINK",
+      "ds": "DS_Q01_WINK",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          104,
+          0,
+          24
+        ],
+        [
+          105,
+          0,
+          4
+        ],
+        [
+          106,
+          0,
+          0
+        ],
+        [
+          111,
+          0,
+          0
+        ],
+        [
+          112,
+          0,
+          36
+        ],
+        [
+          113,
+          0,
+          48
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          104,
+          0,
+          24
+        ],
+        [
+          105,
+          0,
+          4
+        ],
+        [
+          106,
+          0,
+          0
+        ],
+        [
+          111,
+          0,
+          0
+        ],
+        [
+          112,
+          0,
+          36
+        ],
+        [
+          113,
+          0,
+          48
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "cheek V-wink HOLD"
+    },
+    {
+      "lf0": 114,
+      "lf1": 121,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          114,
+          0,
+          0
+        ],
+        [
+          121,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          114,
+          0,
+          0
+        ],
+        [
+          121,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "1-2-3 backhand V HOLD"
+    },
+    {
+      "lf0": 122,
+      "lf1": 123,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          122,
+          0,
+          18
+        ],
+        [
+          123,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          122,
+          0,
+          18
+        ],
+        [
+          123,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 124,
+      "lf1": 131,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          124,
+          0,
+          0
+        ],
+        [
+          131,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          124,
+          0,
+          0
+        ],
+        [
+          131,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 132,
+      "lf1": 133,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          132,
+          0,
+          18
+        ],
+        [
+          133,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          132,
+          0,
+          18
+        ],
+        [
+          133,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 134,
+      "lf1": 141,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          134,
+          0,
+          0
+        ],
+        [
+          141,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          134,
+          0,
+          0
+        ],
+        [
+          141,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 142,
+      "lf1": 143,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          142,
+          0,
+          18
+        ],
+        [
+          143,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          142,
+          0,
+          18
+        ],
+        [
+          143,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 144,
+      "lf1": 151,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          144,
+          0,
+          0
+        ],
+        [
+          151,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          144,
+          0,
+          0
+        ],
+        [
+          151,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 152,
+      "lf1": 153,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          152,
+          0,
+          18
+        ],
+        [
+          153,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          152,
+          0,
+          18
+        ],
+        [
+          153,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 154,
+      "lf1": 161,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          154,
+          0,
+          0
+        ],
+        [
+          161,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          154,
+          0,
+          0
+        ],
+        [
+          161,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 162,
+      "lf1": 164,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          162,
+          -28.0,
+          0.0
+        ],
+        [
+          163,
+          -25.33,
+          5.08
+        ],
+        [
+          164,
+          -22.67,
+          9.65
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          162,
+          -28.0,
+          0.0
+        ],
+        [
+          163,
+          -25.33,
+          5.08
+        ],
+        [
+          164,
+          -22.67,
+          9.65
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 1"
+    },
+    {
+      "lf0": 165,
+      "lf1": 167,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          165,
+          -20.0,
+          13.71
+        ],
+        [
+          166,
+          -17.33,
+          17.27
+        ],
+        [
+          167,
+          -14.67,
+          20.32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          165,
+          -20.0,
+          13.71
+        ],
+        [
+          166,
+          -17.33,
+          17.27
+        ],
+        [
+          167,
+          -14.67,
+          20.32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 2"
+    },
+    {
+      "lf0": 168,
+      "lf1": 171,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          168,
+          -12.0,
+          22.86
+        ],
+        [
+          169,
+          -9.33,
+          24.89
+        ],
+        [
+          170,
+          -6.67,
+          26.41
+        ],
+        [
+          171,
+          -4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          168,
+          -12.0,
+          22.86
+        ],
+        [
+          169,
+          -9.33,
+          24.89
+        ],
+        [
+          170,
+          -6.67,
+          26.41
+        ],
+        [
+          171,
+          -4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 3"
+    },
+    {
+      "lf0": 172,
+      "lf1": 174,
+      "kind": "PAIR",
+      "cl": "CL_Q09B_CHEST_WAVE_R",
+      "ds": "DS_Q09B_CHEST_WAVE_R",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          172,
+          -1.33,
+          27.94
+        ],
+        [
+          173,
+          1.33,
+          27.94
+        ],
+        [
+          174,
+          4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          172,
+          -1.33,
+          27.94
+        ],
+        [
+          173,
+          1.33,
+          27.94
+        ],
+        [
+          174,
+          4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 4"
+    },
+    {
+      "lf0": 175,
+      "lf1": 177,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          175,
+          6.67,
+          26.41
+        ],
+        [
+          176,
+          9.33,
+          24.89
+        ],
+        [
+          177,
+          12.0,
+          22.86
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          175,
+          6.67,
+          26.41
+        ],
+        [
+          176,
+          9.33,
+          24.89
+        ],
+        [
+          177,
+          12.0,
+          22.86
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 5"
+    },
+    {
+      "lf0": 178,
+      "lf1": 180,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          178,
+          14.67,
+          20.32
+        ],
+        [
+          179,
+          17.33,
+          17.27
+        ],
+        [
+          180,
+          20.0,
+          13.71
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          178,
+          14.67,
+          20.32
+        ],
+        [
+          179,
+          17.33,
+          17.27
+        ],
+        [
+          180,
+          20.0,
+          13.71
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 6"
+    },
+    {
+      "lf0": 181,
+      "lf1": 183,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          181,
+          22.67,
+          9.65
+        ],
+        [
+          182,
+          25.33,
+          5.08
+        ],
+        [
+          183,
+          28.0,
+          0.0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          181,
+          22.67,
+          9.65
+        ],
+        [
+          182,
+          25.33,
+          5.08
+        ],
+        [
+          183,
+          28.0,
+          0.0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question 1-beat-3 wave 7"
+    },
+    {
+      "lf0": 184,
+      "lf1": 187,
+      "kind": "PAIR",
+      "cl": "CL_Q05_EGYPT",
+      "ds": "DS_Q05_EGYPT",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          184,
+          18,
+          0
+        ],
+        [
+          185,
+          6,
+          0
+        ],
+        [
+          186,
+          0,
+          0
+        ],
+        [
+          187,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          184,
+          18,
+          0
+        ],
+        [
+          185,
+          6,
+          0
+        ],
+        [
+          186,
+          0,
+          0
+        ],
+        [
+          187,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Question EGYPT hands-RIGHT flick 4f"
+    },
+    {
+      "lf0": 188,
+      "lf1": 201,
+      "kind": "PAIR",
+      "cl": "CL_Q05B_EGYPT_R",
+      "ds": "DS_Q05B_EGYPT_R",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          188,
+          -18,
+          0
+        ],
+        [
+          189,
+          -6,
+          0
+        ],
+        [
+          190,
+          0,
+          0
+        ],
+        [
+          201,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          188,
+          -18,
+          0
+        ],
+        [
+          189,
+          -6,
+          0
+        ],
+        [
+          190,
+          0,
+          0
+        ],
+        [
+          201,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Question FAST FLICK -> EGYPT_R 14f HOLD"
+    },
+    {
+      "lf0": 202,
+      "lf1": 204,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          202,
+          28.0,
+          0.0
+        ],
+        [
+          203,
+          25.33,
+          5.08
+        ],
+        [
+          204,
+          22.67,
+          9.65
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          202,
+          28.0,
+          0.0
+        ],
+        [
+          203,
+          25.33,
+          5.08
+        ],
+        [
+          204,
+          22.67,
+          9.65
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 1"
+    },
+    {
+      "lf0": 205,
+      "lf1": 207,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          205,
+          20.0,
+          13.71
+        ],
+        [
+          206,
+          17.33,
+          17.27
+        ],
+        [
+          207,
+          14.67,
+          20.32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          205,
+          20.0,
+          13.71
+        ],
+        [
+          206,
+          17.33,
+          17.27
+        ],
+        [
+          207,
+          14.67,
+          20.32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 2"
+    },
+    {
+      "lf0": 208,
+      "lf1": 211,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          208,
+          12.0,
+          22.86
+        ],
+        [
+          209,
+          9.33,
+          24.89
+        ],
+        [
+          210,
+          6.67,
+          26.41
+        ],
+        [
+          211,
+          4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          208,
+          12.0,
+          22.86
+        ],
+        [
+          209,
+          9.33,
+          24.89
+        ],
+        [
+          210,
+          6.67,
+          26.41
+        ],
+        [
+          211,
+          4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 3"
+    },
+    {
+      "lf0": 212,
+      "lf1": 214,
+      "kind": "PAIR",
+      "cl": "CL_Q09B_CHEST_WAVE_R",
+      "ds": "DS_Q09B_CHEST_WAVE_R",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          212,
+          1.33,
+          27.94
+        ],
+        [
+          213,
+          -1.33,
+          27.94
+        ],
+        [
+          214,
+          -4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          212,
+          1.33,
+          27.94
+        ],
+        [
+          213,
+          -1.33,
+          27.94
+        ],
+        [
+          214,
+          -4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 4"
+    },
+    {
+      "lf0": 215,
+      "lf1": 217,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          215,
+          -6.67,
+          26.41
+        ],
+        [
+          216,
+          -9.33,
+          24.89
+        ],
+        [
+          217,
+          -12.0,
+          22.86
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          215,
+          -6.67,
+          26.41
+        ],
+        [
+          216,
+          -9.33,
+          24.89
+        ],
+        [
+          217,
+          -12.0,
+          22.86
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 5"
+    },
+    {
+      "lf0": 218,
+      "lf1": 220,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          218,
+          -14.67,
+          20.32
+        ],
+        [
+          219,
+          -17.33,
+          17.27
+        ],
+        [
+          220,
+          -20.0,
+          13.71
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          218,
+          -14.67,
+          20.32
+        ],
+        [
+          219,
+          -17.33,
+          17.27
+        ],
+        [
+          220,
+          -20.0,
+          13.71
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 6"
+    },
+    {
+      "lf0": 221,
+      "lf1": 223,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          221,
+          -22.67,
+          9.65
+        ],
+        [
+          222,
+          -25.33,
+          5.08
+        ],
+        [
+          223,
+          -28.0,
+          0.0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          221,
+          -22.67,
+          9.65
+        ],
+        [
+          222,
+          -25.33,
+          5.08
+        ],
+        [
+          223,
+          -28.0,
+          0.0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer 1-beat-3 wave 7"
+    },
+    {
+      "lf0": 224,
+      "lf1": 227,
+      "kind": "PAIR",
+      "cl": "CL_Q05B_EGYPT_R",
+      "ds": "DS_Q05B_EGYPT_R",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          224,
+          -18,
+          0
+        ],
+        [
+          225,
+          -6,
+          0
+        ],
+        [
+          226,
+          0,
+          0
+        ],
+        [
+          227,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          224,
+          -18,
+          0
+        ],
+        [
+          225,
+          -6,
+          0
+        ],
+        [
+          226,
+          0,
+          0
+        ],
+        [
+          227,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Answer EGYPT_R hands-LEFT flick 4f"
+    },
+    {
+      "lf0": 228,
+      "lf1": 242,
+      "kind": "PAIR",
+      "cl": "CL_Q05_EGYPT",
+      "ds": "DS_Q05_EGYPT",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          228,
+          18,
+          0
+        ],
+        [
+          229,
+          6,
+          0
+        ],
+        [
+          230,
+          0,
+          0
+        ],
+        [
+          242,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          228,
+          18,
+          0
+        ],
+        [
+          229,
+          6,
+          0
+        ],
+        [
+          230,
+          0,
+          0
+        ],
+        [
+          242,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Answer FAST FLICK -> EGYPT 15f HOLD"
+    },
+    {
+      "lf0": 243,
+      "lf1": 245,
+      "kind": "PAIR",
+      "cl": "CL_Q06_SWAY",
+      "ds": "DS_Q06_SWAY",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          243,
+          0,
+          30
+        ],
+        [
+          244,
+          0,
+          54
+        ],
+        [
+          245,
+          0,
+          32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          243,
+          0,
+          30
+        ],
+        [
+          244,
+          0,
+          54
+        ],
+        [
+          245,
+          0,
+          32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "neutral 3f transition"
+    },
+    {
+      "lf0": 246,
+      "lf1": 261,
+      "kind": "PAIR",
+      "cl": "CL_Q06B_CROSS_L",
+      "ds": "DS_Q06B_CROSS_L",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          246,
+          0,
+          12
+        ],
+        [
+          247,
+          0,
+          0
+        ],
+        [
+          261,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          246,
+          0,
+          12
+        ],
+        [
+          247,
+          0,
+          0
+        ],
+        [
+          261,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Uncertainty LEFT 16f PAUSE HOLD"
+    },
+    {
+      "lf0": 262,
+      "lf1": 264,
+      "kind": "PAIR",
+      "cl": "CL_Q06_SWAY",
+      "ds": "DS_Q06_SWAY",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          262,
+          0,
+          30
+        ],
+        [
+          263,
+          0,
+          54
+        ],
+        [
+          264,
+          0,
+          32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          262,
+          0,
+          30
+        ],
+        [
+          263,
+          0,
+          54
+        ],
+        [
+          264,
+          0,
+          32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "neutral 3f transition"
+    },
+    {
+      "lf0": 265,
+      "lf1": 283,
+      "kind": "PAIR",
+      "cl": "CL_Q06A_CROSS_R",
+      "ds": "DS_Q06A_CROSS_R",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          265,
+          0,
+          12
+        ],
+        [
+          266,
+          0,
+          0
+        ],
+        [
+          283,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          265,
+          0,
+          12
+        ],
+        [
+          266,
+          0,
+          0
+        ],
+        [
+          283,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Uncertainty RIGHT 19f PAUSE HOLD"
+    },
+    {
+      "lf0": 284,
+      "lf1": 295,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "shy_cup",
+      "pos_kfs": [
+        [
+          284,
+          0,
+          0
+        ],
+        [
+          285,
+          24,
+          22
+        ],
+        [
+          286,
+          48,
+          22
+        ],
+        [
+          293,
+          48,
+          22
+        ],
+        [
+          294,
+          48,
+          48
+        ],
+        [
+          295,
+          48,
+          48
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          284,
+          0,
+          0
+        ],
+        [
+          285,
+          -24,
+          22
+        ],
+        [
+          286,
+          -48,
+          22
+        ],
+        [
+          293,
+          -48,
+          22
+        ],
+        [
+          294,
+          -48,
+          48
+        ],
+        [
+          295,
+          -48,
+          48
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "shy inward cup HOLD"
+    },
+    {
+      "lf0": 296,
+      "lf1": 304,
+      "kind": "PAIR",
+      "cl": "CL_Q12_BPM_CHEER",
+      "ds": "DS_Q12_BPM_CHEER",
+      "family": "none",
+      "pos_kfs": [
+        [
+          296,
+          0,
+          0
+        ],
+        [
+          304,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          296,
+          0,
+          0
+        ],
+        [
+          304,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "BPM cheer 1 HOLD"
+    },
+    {
+      "lf0": 305,
+      "lf1": 307,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          305,
+          0,
+          33
+        ],
+        [
+          306,
+          0,
+          60
+        ],
+        [
+          307,
+          0,
+          33
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          305,
+          0,
+          33
+        ],
+        [
+          306,
+          0,
+          60
+        ],
+        [
+          307,
+          0,
+          33
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "BPM beat dip 1"
+    },
+    {
+      "lf0": 308,
+      "lf1": 313,
+      "kind": "PAIR",
+      "cl": "CL_Q12_BPM_CHEER",
+      "ds": "DS_Q12_BPM_CHEER",
+      "family": "none",
+      "pos_kfs": [
+        [
+          308,
+          0,
+          0
+        ],
+        [
+          313,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          308,
+          0,
+          0
+        ],
+        [
+          313,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "BPM cheer 2 HOLD"
+    },
+    {
+      "lf0": 314,
+      "lf1": 316,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          314,
+          0,
+          33
+        ],
+        [
+          315,
+          0,
+          60
+        ],
+        [
+          316,
+          0,
+          33
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          314,
+          0,
+          33
+        ],
+        [
+          315,
+          0,
+          60
+        ],
+        [
+          316,
+          0,
+          33
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "BPM beat dip 2"
+    },
+    {
+      "lf0": 317,
+      "lf1": 324,
+      "kind": "PAIR",
+      "cl": "CL_Q12_BPM_CHEER",
+      "ds": "DS_Q12_BPM_CHEER",
+      "family": "none",
+      "pos_kfs": [
+        [
+          317,
+          0,
+          0
+        ],
+        [
+          324,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          317,
+          0,
+          0
+        ],
+        [
+          324,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "BPM cheer 3 HOLD"
+    },
+    {
+      "lf0": 325,
+      "lf1": 335,
+      "kind": "DUO",
+      "asset": "DUO_POINT",
+      "cl": "DUO_POINT_CL",
+      "ds": "DUO_POINT_DS",
+      "family": "inward_point",
+      "pos_kfs": [
+        [
+          325,
+          -138,
+          -42
+        ],
+        [
+          326,
+          -138,
+          -42
+        ],
+        [
+          327,
+          -90,
+          -42
+        ],
+        [
+          328,
+          -21,
+          -36
+        ],
+        [
+          329,
+          0,
+          -36
+        ],
+        [
+          330,
+          6,
+          -30
+        ],
+        [
+          331,
+          6,
+          -24
+        ],
+        [
+          332,
+          6,
+          -18
+        ],
+        [
+          333,
+          3,
+          -11
+        ],
+        [
+          334,
+          0,
+          -3
+        ],
+        [
+          335,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          325,
+          138,
+          -42
+        ],
+        [
+          326,
+          138,
+          -42
+        ],
+        [
+          327,
+          90,
+          -42
+        ],
+        [
+          328,
+          21,
+          -36
+        ],
+        [
+          329,
+          0,
+          -36
+        ],
+        [
+          330,
+          -6,
+          -30
+        ],
+        [
+          331,
+          -6,
+          -24
+        ],
+        [
+          332,
+          -6,
+          -18
+        ],
+        [
+          333,
+          -3,
+          -11
+        ],
+        [
+          334,
+          0,
+          -3
+        ],
+        [
+          335,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Hook 3 pointing HOLD"
+    },
+    {
+      "lf0": 336,
+      "lf1": 345,
+      "kind": "PAIR",
+      "cl": "CL_Q07_POINT_UP",
+      "ds": "DS_Q07_POINT_UP",
+      "family": "none",
+      "pos_kfs": [
+        [
+          336,
+          0,
+          0
+        ],
+        [
+          345,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          336,
+          0,
+          0
+        ],
+        [
+          345,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "arms raised HOLD"
+    },
+    {
+      "lf0": 346,
+      "lf1": 347,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          346,
+          0,
+          45
+        ],
+        [
+          347,
+          0,
+          39
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          346,
+          0,
+          45
+        ],
+        [
+          347,
+          0,
+          39
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f transition"
+    },
+    {
+      "lf0": 348,
+      "lf1": 356,
+      "kind": "PAIR",
+      "cl": "CL_Q01_WINK",
+      "ds": "DS_Q01_WINK",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          348,
+          0,
+          24
+        ],
+        [
+          349,
+          0,
+          4
+        ],
+        [
+          350,
+          0,
+          0
+        ],
+        [
+          354,
+          0,
+          0
+        ],
+        [
+          355,
+          0,
+          36
+        ],
+        [
+          356,
+          0,
+          48
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          348,
+          0,
+          24
+        ],
+        [
+          349,
+          0,
+          4
+        ],
+        [
+          350,
+          0,
+          0
+        ],
+        [
+          354,
+          0,
+          0
+        ],
+        [
+          355,
+          0,
+          36
+        ],
+        [
+          356,
+          0,
+          48
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "cheek V-wink HOLD"
+    },
+    {
+      "lf0": 357,
+      "lf1": 365,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          357,
+          0,
+          0
+        ],
+        [
+          365,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          357,
+          0,
+          0
+        ],
+        [
+          365,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 366,
+      "lf1": 367,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          366,
+          0,
+          18
+        ],
+        [
+          367,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          366,
+          0,
+          18
+        ],
+        [
+          367,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 368,
+      "lf1": 375,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          368,
+          0,
+          0
+        ],
+        [
+          375,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          368,
+          0,
+          0
+        ],
+        [
+          375,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 376,
+      "lf1": 377,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          376,
+          0,
+          18
+        ],
+        [
+          377,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          376,
+          0,
+          18
+        ],
+        [
+          377,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 378,
+      "lf1": 385,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          378,
+          0,
+          0
+        ],
+        [
+          385,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          378,
+          0,
+          0
+        ],
+        [
+          385,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 386,
+      "lf1": 387,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          386,
+          0,
+          18
+        ],
+        [
+          387,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          386,
+          0,
+          18
+        ],
+        [
+          387,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 388,
+      "lf1": 395,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          388,
+          0,
+          0
+        ],
+        [
+          395,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          388,
+          0,
+          0
+        ],
+        [
+          395,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 396,
+      "lf1": 397,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          396,
+          0,
+          18
+        ],
+        [
+          397,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          396,
+          0,
+          18
+        ],
+        [
+          397,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 398,
+      "lf1": 404,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          398,
+          0,
+          0
+        ],
+        [
+          404,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          398,
+          0,
+          0
+        ],
+        [
+          404,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 405,
+      "lf1": 415,
+      "kind": "DUO",
+      "asset": "DUO_POINT",
+      "cl": "DUO_POINT_CL",
+      "ds": "DUO_POINT_DS",
+      "family": "inward_point",
+      "pos_kfs": [
+        [
+          405,
+          -138,
+          -42
+        ],
+        [
+          406,
+          -138,
+          -42
+        ],
+        [
+          407,
+          -90,
+          -42
+        ],
+        [
+          408,
+          -21,
+          -36
+        ],
+        [
+          409,
+          0,
+          -36
+        ],
+        [
+          410,
+          6,
+          -30
+        ],
+        [
+          411,
+          6,
+          -24
+        ],
+        [
+          412,
+          6,
+          -18
+        ],
+        [
+          413,
+          3,
+          -11
+        ],
+        [
+          414,
+          0,
+          -3
+        ],
+        [
+          415,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          405,
+          138,
+          -42
+        ],
+        [
+          406,
+          138,
+          -42
+        ],
+        [
+          407,
+          90,
+          -42
+        ],
+        [
+          408,
+          21,
+          -36
+        ],
+        [
+          409,
+          0,
+          -36
+        ],
+        [
+          410,
+          -6,
+          -30
+        ],
+        [
+          411,
+          -6,
+          -24
+        ],
+        [
+          412,
+          -6,
+          -18
+        ],
+        [
+          413,
+          -3,
+          -11
+        ],
+        [
+          414,
+          0,
+          -3
+        ],
+        [
+          415,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Hook 4 pointing HOLD"
+    },
+    {
+      "lf0": 416,
+      "lf1": 424,
+      "kind": "PAIR",
+      "cl": "CL_Q07_POINT_UP",
+      "ds": "DS_Q07_POINT_UP",
+      "family": "none",
+      "pos_kfs": [
+        [
+          416,
+          0,
+          0
+        ],
+        [
+          424,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          416,
+          0,
+          0
+        ],
+        [
+          424,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "arms raised HOLD"
+    },
+    {
+      "lf0": 425,
+      "lf1": 426,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          425,
+          0,
+          45
+        ],
+        [
+          426,
+          0,
+          39
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          425,
+          0,
+          45
+        ],
+        [
+          426,
+          0,
+          39
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f transition"
+    },
+    {
+      "lf0": 427,
+      "lf1": 438,
+      "kind": "PAIR",
+      "cl": "CL_Q01_WINK",
+      "ds": "DS_Q01_WINK",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          427,
+          0,
+          24
+        ],
+        [
+          428,
+          0,
+          4
+        ],
+        [
+          429,
+          0,
+          0
+        ],
+        [
+          436,
+          0,
+          0
+        ],
+        [
+          437,
+          0,
+          36
+        ],
+        [
+          438,
+          0,
+          48
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          427,
+          0,
+          24
+        ],
+        [
+          428,
+          0,
+          4
+        ],
+        [
+          429,
+          0,
+          0
+        ],
+        [
+          436,
+          0,
+          0
+        ],
+        [
+          437,
+          0,
+          36
+        ],
+        [
+          438,
+          0,
+          48
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "cheek V-wink HOLD"
+    },
+    {
+      "lf0": 439,
+      "lf1": 446,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          439,
+          0,
+          0
+        ],
+        [
+          446,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          439,
+          0,
+          0
+        ],
+        [
+          446,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 447,
+      "lf1": 448,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          447,
+          0,
+          18
+        ],
+        [
+          448,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          447,
+          0,
+          18
+        ],
+        [
+          448,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 449,
+      "lf1": 455,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          449,
+          0,
+          0
+        ],
+        [
+          455,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          449,
+          0,
+          0
+        ],
+        [
+          455,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 456,
+      "lf1": 457,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          456,
+          0,
+          18
+        ],
+        [
+          457,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          456,
+          0,
+          18
+        ],
+        [
+          457,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 458,
+      "lf1": 465,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          458,
+          0,
+          0
+        ],
+        [
+          465,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          458,
+          0,
+          0
+        ],
+        [
+          465,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 466,
+      "lf1": 467,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          466,
+          0,
+          18
+        ],
+        [
+          467,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          466,
+          0,
+          18
+        ],
+        [
+          467,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 468,
+      "lf1": 474,
+      "kind": "PAIR",
+      "cl": "CL_Q02_OPEN_V",
+      "ds": "DS_Q02_OPEN_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          468,
+          0,
+          0
+        ],
+        [
+          474,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          468,
+          0,
+          0
+        ],
+        [
+          474,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "open fingers HOLD"
+    },
+    {
+      "lf0": 475,
+      "lf1": 476,
+      "kind": "PAIR",
+      "cl": "CL_Q08_PALM_FLIP",
+      "ds": "DS_Q08_PALM_FLIP",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          475,
+          0,
+          18
+        ],
+        [
+          476,
+          0,
+          42
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          475,
+          0,
+          18
+        ],
+        [
+          476,
+          0,
+          42
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "2f flip"
+    },
+    {
+      "lf0": 477,
+      "lf1": 486,
+      "kind": "PAIR",
+      "cl": "CL_Q03_BACK_V",
+      "ds": "DS_Q03_BACK_V",
+      "family": "none",
+      "pos_kfs": [
+        [
+          477,
+          0,
+          0
+        ],
+        [
+          486,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          477,
+          0,
+          0
+        ],
+        [
+          486,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "backhand V HOLD"
+    },
+    {
+      "lf0": 487,
+      "lf1": 489,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          487,
+          -28.0,
+          0.0
+        ],
+        [
+          488,
+          -25.33,
+          5.08
+        ],
+        [
+          489,
+          -22.67,
+          9.65
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          487,
+          -28.0,
+          0.0
+        ],
+        [
+          488,
+          -25.33,
+          5.08
+        ],
+        [
+          489,
+          -22.67,
+          9.65
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 1"
+    },
+    {
+      "lf0": 490,
+      "lf1": 492,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          490,
+          -20.0,
+          13.71
+        ],
+        [
+          491,
+          -17.33,
+          17.27
+        ],
+        [
+          492,
+          -14.67,
+          20.32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          490,
+          -20.0,
+          13.71
+        ],
+        [
+          491,
+          -17.33,
+          17.27
+        ],
+        [
+          492,
+          -14.67,
+          20.32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 2"
+    },
+    {
+      "lf0": 493,
+      "lf1": 496,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          493,
+          -12.0,
+          22.86
+        ],
+        [
+          494,
+          -9.33,
+          24.89
+        ],
+        [
+          495,
+          -6.67,
+          26.41
+        ],
+        [
+          496,
+          -4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          493,
+          -12.0,
+          22.86
+        ],
+        [
+          494,
+          -9.33,
+          24.89
+        ],
+        [
+          495,
+          -6.67,
+          26.41
+        ],
+        [
+          496,
+          -4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 3"
+    },
+    {
+      "lf0": 497,
+      "lf1": 499,
+      "kind": "PAIR",
+      "cl": "CL_Q09B_CHEST_WAVE_R",
+      "ds": "DS_Q09B_CHEST_WAVE_R",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          497,
+          -1.33,
+          27.94
+        ],
+        [
+          498,
+          1.33,
+          27.94
+        ],
+        [
+          499,
+          4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          497,
+          -1.33,
+          27.94
+        ],
+        [
+          498,
+          1.33,
+          27.94
+        ],
+        [
+          499,
+          4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 4"
+    },
+    {
+      "lf0": 500,
+      "lf1": 502,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          500,
+          6.67,
+          26.41
+        ],
+        [
+          501,
+          9.33,
+          24.89
+        ],
+        [
+          502,
+          12.0,
+          22.86
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          500,
+          6.67,
+          26.41
+        ],
+        [
+          501,
+          9.33,
+          24.89
+        ],
+        [
+          502,
+          12.0,
+          22.86
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 5"
+    },
+    {
+      "lf0": 503,
+      "lf1": 505,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          503,
+          14.67,
+          20.32
+        ],
+        [
+          504,
+          17.33,
+          17.27
+        ],
+        [
+          505,
+          20.0,
+          13.71
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          503,
+          14.67,
+          20.32
+        ],
+        [
+          504,
+          17.33,
+          17.27
+        ],
+        [
+          505,
+          20.0,
+          13.71
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 6"
+    },
+    {
+      "lf0": 506,
+      "lf1": 508,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          506,
+          22.67,
+          9.65
+        ],
+        [
+          507,
+          25.33,
+          5.08
+        ],
+        [
+          508,
+          28.0,
+          0.0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          506,
+          22.67,
+          9.65
+        ],
+        [
+          507,
+          25.33,
+          5.08
+        ],
+        [
+          508,
+          28.0,
+          0.0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth 1-beat-3 wave 7"
+    },
+    {
+      "lf0": 509,
+      "lf1": 512,
+      "kind": "PAIR",
+      "cl": "CL_Q05_EGYPT",
+      "ds": "DS_Q05_EGYPT",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          509,
+          18,
+          0
+        ],
+        [
+          510,
+          0,
+          0
+        ],
+        [
+          512,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          509,
+          18,
+          0
+        ],
+        [
+          510,
+          0,
+          0
+        ],
+        [
+          512,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Euler/Pyth EGYPT hands-RIGHT flick 4f"
+    },
+    {
+      "lf0": 513,
+      "lf1": 526,
+      "kind": "PAIR",
+      "cl": "CL_Q05B_EGYPT_R",
+      "ds": "DS_Q05B_EGYPT_R",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          513,
+          -18,
+          0
+        ],
+        [
+          514,
+          0,
+          0
+        ],
+        [
+          526,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          513,
+          -18,
+          0
+        ],
+        [
+          514,
+          0,
+          0
+        ],
+        [
+          526,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Euler/Pyth FAST FLICK -> EGYPT_R 14f HOLD"
+    },
+    {
+      "lf0": 527,
+      "lf1": 529,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          527,
+          28.0,
+          0.0
+        ],
+        [
+          528,
+          25.33,
+          5.08
+        ],
+        [
+          529,
+          22.67,
+          9.65
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          527,
+          28.0,
+          0.0
+        ],
+        [
+          528,
+          25.33,
+          5.08
+        ],
+        [
+          529,
+          22.67,
+          9.65
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 1"
+    },
+    {
+      "lf0": 530,
+      "lf1": 532,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          530,
+          20.0,
+          13.71
+        ],
+        [
+          531,
+          17.33,
+          17.27
+        ],
+        [
+          532,
+          14.67,
+          20.32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          530,
+          20.0,
+          13.71
+        ],
+        [
+          531,
+          17.33,
+          17.27
+        ],
+        [
+          532,
+          14.67,
+          20.32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 2"
+    },
+    {
+      "lf0": 533,
+      "lf1": 536,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          533,
+          12.0,
+          22.86
+        ],
+        [
+          534,
+          9.33,
+          24.89
+        ],
+        [
+          535,
+          6.67,
+          26.41
+        ],
+        [
+          536,
+          4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          533,
+          12.0,
+          22.86
+        ],
+        [
+          534,
+          9.33,
+          24.89
+        ],
+        [
+          535,
+          6.67,
+          26.41
+        ],
+        [
+          536,
+          4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 3"
+    },
+    {
+      "lf0": 537,
+      "lf1": 539,
+      "kind": "PAIR",
+      "cl": "CL_Q09B_CHEST_WAVE_R",
+      "ds": "DS_Q09B_CHEST_WAVE_R",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          537,
+          1.33,
+          27.94
+        ],
+        [
+          538,
+          -1.33,
+          27.94
+        ],
+        [
+          539,
+          -4.0,
+          27.43
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          537,
+          1.33,
+          27.94
+        ],
+        [
+          538,
+          -1.33,
+          27.94
+        ],
+        [
+          539,
+          -4.0,
+          27.43
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 4"
+    },
+    {
+      "lf0": 540,
+      "lf1": 542,
+      "kind": "PAIR",
+      "cl": "CL_Q04_CROSS",
+      "ds": "DS_Q04_CROSS",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          540,
+          -6.67,
+          26.41
+        ],
+        [
+          541,
+          -9.33,
+          24.89
+        ],
+        [
+          542,
+          -12.0,
+          22.86
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          540,
+          -6.67,
+          26.41
+        ],
+        [
+          541,
+          -9.33,
+          24.89
+        ],
+        [
+          542,
+          -12.0,
+          22.86
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 5"
+    },
+    {
+      "lf0": 543,
+      "lf1": 545,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          543,
+          -14.67,
+          20.32
+        ],
+        [
+          544,
+          -17.33,
+          17.27
+        ],
+        [
+          545,
+          -20.0,
+          13.71
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          543,
+          -14.67,
+          20.32
+        ],
+        [
+          544,
+          -17.33,
+          17.27
+        ],
+        [
+          545,
+          -20.0,
+          13.71
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 6"
+    },
+    {
+      "lf0": 546,
+      "lf1": 548,
+      "kind": "PAIR",
+      "cl": "CL_Q09_CHEST_WAVE",
+      "ds": "DS_Q09_CHEST_WAVE",
+      "family": "u_wave",
+      "pos_kfs": [
+        [
+          546,
+          -22.67,
+          9.65
+        ],
+        [
+          547,
+          -25.33,
+          5.08
+        ],
+        [
+          548,
+          -28.0,
+          0.0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          546,
+          -22.67,
+          9.65
+        ],
+        [
+          547,
+          -25.33,
+          5.08
+        ],
+        [
+          548,
+          -28.0,
+          0.0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann 1-beat-3 wave 7"
+    },
+    {
+      "lf0": 549,
+      "lf1": 552,
+      "kind": "PAIR",
+      "cl": "CL_Q05B_EGYPT_R",
+      "ds": "DS_Q05B_EGYPT_R",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          549,
+          -18,
+          0
+        ],
+        [
+          550,
+          0,
+          0
+        ],
+        [
+          552,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          549,
+          -18,
+          0
+        ],
+        [
+          550,
+          0,
+          0
+        ],
+        [
+          552,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": true,
+      "note": "Fermat/Riemann EGYPT_R hands-LEFT flick 4f"
+    },
+    {
+      "lf0": 553,
+      "lf1": 567,
+      "kind": "PAIR",
+      "cl": "CL_Q05_EGYPT",
+      "ds": "DS_Q05_EGYPT",
+      "family": "flick",
+      "pos_kfs": [
+        [
+          553,
+          18,
+          0
+        ],
+        [
+          554,
+          0,
+          0
+        ],
+        [
+          567,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          553,
+          18,
+          0
+        ],
+        [
+          554,
+          0,
+          0
+        ],
+        [
+          567,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Fermat/Riemann FAST FLICK -> EGYPT 15f HOLD"
+    },
+    {
+      "lf0": 568,
+      "lf1": 570,
+      "kind": "PAIR",
+      "cl": "CL_Q06_SWAY",
+      "ds": "DS_Q06_SWAY",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          568,
+          0,
+          30
+        ],
+        [
+          569,
+          0,
+          54
+        ],
+        [
+          570,
+          0,
+          32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          568,
+          0,
+          30
+        ],
+        [
+          569,
+          0,
+          54
+        ],
+        [
+          570,
+          0,
+          32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "neutral 3f transition"
+    },
+    {
+      "lf0": 571,
+      "lf1": 585,
+      "kind": "PAIR",
+      "cl": "CL_Q06B_CROSS_L",
+      "ds": "DS_Q06B_CROSS_L",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          571,
+          0,
+          12
+        ],
+        [
+          572,
+          0,
+          0
+        ],
+        [
+          585,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          571,
+          0,
+          12
+        ],
+        [
+          572,
+          0,
+          0
+        ],
+        [
+          585,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Variable LEFT 15f PAUSE HOLD"
+    },
+    {
+      "lf0": 586,
+      "lf1": 588,
+      "kind": "PAIR",
+      "cl": "CL_Q06_SWAY",
+      "ds": "DS_Q06_SWAY",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          586,
+          0,
+          30
+        ],
+        [
+          587,
+          0,
+          54
+        ],
+        [
+          588,
+          0,
+          32
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          586,
+          0,
+          30
+        ],
+        [
+          587,
+          0,
+          54
+        ],
+        [
+          588,
+          0,
+          32
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "neutral 3f transition"
+    },
+    {
+      "lf0": 589,
+      "lf1": 606,
+      "kind": "PAIR",
+      "cl": "CL_Q06A_CROSS_R",
+      "ds": "DS_Q06A_CROSS_R",
+      "family": "settle_dip",
+      "pos_kfs": [
+        [
+          589,
+          0,
+          12
+        ],
+        [
+          590,
+          0,
+          0
+        ],
+        [
+          606,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          589,
+          0,
+          12
+        ],
+        [
+          590,
+          0,
+          0
+        ],
+        [
+          606,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "Variable RIGHT 18f PAUSE HOLD"
+    },
+    {
+      "lf0": 607,
+      "lf1": 626,
+      "kind": "PAIR",
+      "cl": "CL_Q10_CHEST_CUP",
+      "ds": "DS_Q10_CHEST_CUP",
+      "family": "none",
+      "pos_kfs": [
+        [
+          607,
+          0,
+          0
+        ],
+        [
+          626,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          607,
+          0,
+          0
+        ],
+        [
+          626,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "inward shy cup 20f PAUSE HOLD"
+    },
+    {
+      "lf0": 627,
+      "lf1": 644,
+      "kind": "PAIR",
+      "cl": "CL_Q11_TURN_SHY",
+      "ds": "DS_Q11_TURN_SHY",
+      "family": "none",
+      "pos_kfs": [
+        [
+          627,
+          0,
+          0
+        ],
+        [
+          644,
+          0,
+          0
+        ]
+      ],
+      "pos_kfs_ds": [
+        [
+          627,
+          0,
+          0
+        ],
+        [
+          644,
+          0,
+          0
+        ]
+      ],
+      "flip": false,
+      "inbetween": true,
+      "punch": false,
+      "note": "cheek shy smile 18f HOLD into the seam"
+    }
+  ],
+  "lyrics": [
+    {
+      "id": "L01_HOOK_TL1",
+      "kind": "HOOK_VERT_SCATTER",
+      "lf0": 4,
+      "lf1": 32,
+      "snap_lf": 20,
+      "chunks": [
+        "T",
+        "u",
+        "r",
+        "i",
+        "n",
+        "g",
+        "L",
+        "o",
+        "v",
+        "e"
+      ],
+      "palette": "orange_blue"
+    },
+    {
+      "id": "L02_TB_1",
+      "kind": "BACK_TB",
+      "lf0": 33,
+      "lf1": 83,
+      "top": "就算四目相对",
+      "top_lf": 33,
+      "bot": "也解不开的温柔",
+      "bot_lf": 61,
+      "stroke": "#2D6BFF",
+      "fill_top": "#E3ECFF",
+      "fill_bot": "#F6F9FF"
+    },
+    {
+      "id": "L03_HOOK_WIL",
+      "kind": "HOOK_VERT_SCATTER",
+      "lf0": 87,
+      "lf1": 114,
+      "snap_lf": 103,
+      "chunks": [
+        "W",
+        "h",
+        "a",
+        "t",
+        "i",
+        "s",
+        "L",
+        "o",
+        "v",
+        "e"
+      ],
+      "palette": "blue_orange"
+    },
+    {
+      "id": "L04_TB_2",
+      "kind": "BACK_TB",
+      "lf0": 115,
+      "lf1": 162,
+      "top": "现在 1 2 3 一起",
+      "top_lf": 115,
+      "bot": "验证给你看",
+      "bot_lf": 144,
+      "stroke": "#FF7A2F",
+      "fill_top": "#FFE7D8",
+      "fill_bot": "#FFF6EF"
+    },
+    {
+      "id": "L05_TB_Q",
+      "kind": "BACK_TB",
+      "lf0": 163,
+      "lf1": 204,
+      "top": "用Token编织出的",
+      "top_lf": 163,
+      "bot": "Question",
+      "bot_lf": 187,
+      "stroke": "#2D6BFF",
+      "fill_top": "#E4EDFF",
+      "fill_bot": "#F7FAFF"
+    },
+    {
+      "id": "L06_TB_A",
+      "kind": "BACK_TB",
+      "lf0": 205,
+      "lf1": 245,
+      "top": "用心跳拉满输出的",
+      "top_lf": 205,
+      "bot": "Answer",
+      "bot_lf": 225,
+      "stroke": "#FF7A2F",
+      "fill_top": "#FFE9DC",
+      "fill_bot": "#FFF7F1"
+    },
+    {
+      "id": "L07_TB_UNC",
+      "kind": "BACK_TB",
+      "lf0": 246,
+      "lf1": 287,
+      "top": "怎么采样都是",
+      "top_lf": 246,
+      "bot": "不确定性",
+      "bot_lf": 250,
+      "stroke": "#2D6BFF",
+      "fill_top": "#FFEADC",
+      "fill_bot": "#FFFDF9"
+    },
+    {
+      "id": "L08_BPM",
+      "kind": "CENTER_BPM_SPLIT",
+      "lf0": 288,
+      "lf1": 324,
+      "split_lf": 308,
+      "mid_text": "只属于我们的",
+      "bpm_letters": [
+        "B",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "L09_HOOK_TL2",
+      "kind": "HOOK_VERT_SCATTER",
+      "lf0": 329,
+      "lf1": 359,
+      "snap_lf": 345,
+      "chunks": [
+        "T",
+        "u",
+        "r",
+        "i",
+        "n",
+        "g",
+        "L",
+        "o",
+        "v",
+        "e"
+      ],
+      "palette": "orange_blue"
+    },
+    {
+      "id": "L10_TB_CLOUD",
+      "kind": "BACK_TB",
+      "lf0": 360,
+      "lf1": 406,
+      "top": "飘到云端之上",
+      "top_lf": 360,
+      "bot": "虽说不太敢信",
+      "bot_lf": 386,
+      "stroke": "#FF7A2F",
+      "fill_top": "#FFE7D8",
+      "fill_bot": "#FFF6EF"
+    },
+    {
+      "id": "L11_HOOK_FL",
+      "kind": "HOOK_VERT_SCATTER",
+      "lf0": 410,
+      "lf1": 444,
+      "snap_lf": 426,
+      "chunks": [
+        "F",
+        "a",
+        "l",
+        "l",
+        "i",
+        "n",
+        "g",
+        "L",
+        "o",
+        "v",
+        "e"
+      ],
+      "palette": "blue_orange2"
+    },
+    {
+      "id": "L12_TB_BUG",
+      "kind": "BACK_TB",
+      "lf0": 445,
+      "lf1": 492,
+      "top": "现在连基础代码",
+      "top_lf": 445,
+      "bot": "都快要出Bug了",
+      "bot_lf": 474,
+      "stroke": "#2D6BFF",
+      "fill_top": "#E3ECFF",
+      "fill_bot": "#F6F9FF"
+    },
+    {
+      "id": "L13_TB_EULER",
+      "kind": "BACK_TB",
+      "lf0": 493,
+      "lf1": 536,
+      "top": "快告诉我为什么吧",
+      "top_lf": 493,
+      "bot": "欧拉！",
+      "bot_lf": 517,
+      "stroke": "#FF7A2F",
+      "fill_top": "#FFE8DA",
+      "fill_bot": "#FFF6F0"
+    },
+    {
+      "id": "L14_TB_FERM",
+      "kind": "BACK_TB",
+      "lf0": 537,
+      "lf1": 575,
+      "top": "聊聊你的感想吧",
+      "top_lf": 537,
+      "bot": "费马！",
+      "bot_lf": 559,
+      "stroke": "#2D6BFF",
+      "fill_top": "#E3ECFF",
+      "fill_bot": "#F6F9FF"
+    },
+    {
+      "id": "L15_TB_TOUCH",
+      "kind": "BACK_TB",
+      "lf0": 576,
+      "lf1": 639,
+      "top": "这份不可预测性",
+      "top_lf": 576,
+      "bot": "此刻试着去触碰",
+      "bot_lf": 580,
+      "stroke": "#FF7A2F",
+      "fill_top": "#FFE7D5",
+      "fill_bot": "#FFF4EC"
+    }
+  ],
+  "props": [
+    {
+      "id": "PROP_Q",
+      "kind": "CAMEO_IMG",
+      "file": "assets/special/cheer_gemini_a.png",
+      "lf0": 194,
+      "lf1": 218,
+      "x": 240,
+      "yb": 1147,
+      "scale": 62.0,
+      "side": "left",
+      "name": "Gemini",
+      "shout": {
+        "text": "\\ Question! /",
+        "accent": "#2D6BFF",
+        "dx": 135,
+        "dy": -485,
+        "rot": 14.0
+      }
+    },
+    {
+      "id": "PROP_A",
+      "kind": "CAMEO_IMG",
+      "file": "assets/special/cheer_chatgpt_a.png",
+      "lf0": 236,
+      "lf1": 260,
+      "x": 1680,
+      "yb": 1142,
+      "scale": 62.0,
+      "side": "right",
+      "name": "ChatGPT",
+      "shout": {
+        "text": "\\ Answer! /",
+        "accent": "#FF7A2F",
+        "dx": -135,
+        "dy": -485,
+        "rot": -14.0
+      }
+    },
+    {
+      "id": "PROP_EULER",
+      "kind": "CAMEO_IMG",
+      "file": "assets/special/cameo_euler.png",
+      "lf0": 519,
+      "lf1": 543,
+      "x": 245,
+      "yb": 1145,
+      "scale": 52.0,
+      "side": "left",
+      "name": "Euler"
+    },
+    {
+      "id": "PROP_FERMAT",
+      "kind": "CAMEO_IMG",
+      "file": "assets/special/cameo_fermat.png",
+      "lf0": 561,
+      "lf1": 585,
+      "x": 1675,
+      "yb": 1146,
+      "scale": 52.0,
+      "side": "right",
+      "name": "Fermat"
+    },
+    {
+      "id": "PROP_HEARTS",
+      "kind": "FLOATING_HEARTS",
+      "lf0": 588,
+      "lf1": 644
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "chorus1": {
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "mean_abs_diff": 0.0,
+    "max_diff": 0,
+    "pct_pixels_differ": 0.0,
+    "comp": "CH1_HANDOFF_BG",
+    "plate": "chorus1_bg_lf644.png"
+  },
+  "chorus2": {
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "mean_abs_diff": 0.0,
+    "max_diff": 0,
+    "pct_pixels_differ": 0.0,
+    "comp": "CH2_HANDOFF_BG",
+    "plate": "chorus2_bg_lf644.png"
+  },
+  "gate_mean_abs_diff": 0.5,
+  "verdict": "pixel-identical -> Step 3A / Step 3B keep the plates already on disk (no re-render)"
+}

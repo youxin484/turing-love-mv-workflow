@@ -1,0 +1,161 @@
+{
+  "generated": "2026-12-07T00:25:04",
+  "outputs": {
+    "png": "out/turing_love_v2_cover_4x3.png",
+    "jpg": "out/turing_love_v2_cover_4x3.jpg",
+    "audit": "v2/_cover_4x3_audit.jpg"
+  },
+  "canvas": {
+    "w": 1440,
+    "h": 1080,
+    "ss": 2,
+    "forge": [
+      2880,
+      2160
+    ]
+  },
+  "palette": {
+    "bg": "#FAFBFD",
+    "sapphire": "#2D6BFF",
+    "orange": "#FF7A2F",
+    "amber": "#FFB338",
+    "gold": "#FFB02E",
+    "sky": "#5BB8FF",
+    "aqua": "#7CD4E8",
+    "apricot": "#FFD0A8"
+  },
+  "layout": {
+    "frame": {
+      "x0": 40,
+      "y0": 26,
+      "x1": 1400,
+      "y1": 1054,
+      "w": 5
+    },
+    "circle": {
+      "cx": 1020.0,
+      "cy": 440.0,
+      "r": 450.0
+    },
+    "triangle": [
+      [
+        0.0,
+        120.0
+      ],
+      [
+        742.0,
+        520.0
+      ],
+      [
+        140.0,
+        1080.0
+      ]
+    ],
+    "block": {
+      "x0": 0.0,
+      "y0": 80.0,
+      "x1": 238.0,
+      "y1": 370.0,
+      "stops": [
+        [
+          0.0,
+          "#9BB8FF"
+        ],
+        [
+          1.0,
+          "#B4C8FF"
+        ]
+      ]
+    },
+    "band": {
+      "x0": 764.0,
+      "y0": 96.0,
+      "x1": 1440.0,
+      "y1": 436.0,
+      "period": 34.0,
+      "line": 7.0
+    },
+    "title": {
+      "x": 720.0,
+      "top": 64.0,
+      "bottom": 1016.0
+    },
+    "eye_y": 442.0,
+    "title_gap": 65.5
+  },
+  "sprites": [
+    {
+      "tag": "CL",
+      "scale": 0.958,
+      "xc": 299.7,
+      "eye_y": 442.0,
+      "bbox": [
+        5.1,
+        169.4,
+        593.1,
+        1112.4
+      ],
+      "pink_remapped": 7771
+    },
+    {
+      "tag": "DS",
+      "scale": 0.942,
+      "xc": 1140.0,
+      "eye_y": 442.0,
+      "bbox": [
+        846.1,
+        134.0,
+        1434.1,
+        1122.5
+      ],
+      "pink_remapped": 485
+    }
+  ],
+  "title": {
+    "glyphs": [
+      {
+        "ch": "图",
+        "fill": "#FF7A2F",
+        "y_top": 64.0,
+        "y_bot": 247.5
+      },
+      {
+        "ch": "灵",
+        "fill": "#FFB02E",
+        "y_top": 313.0,
+        "y_bot": 500.0
+      },
+      {
+        "ch": "之",
+        "fill": "#2D6BFF",
+        "y_top": 565.5,
+        "y_bot": 760.5
+      },
+      {
+        "ch": "恋",
+        "fill": "#FF7A2F",
+        "y_top": 826.0,
+        "y_bot": 1016.0
+      }
+    ],
+    "bbox": [
+      609.0,
+      49.0,
+      830.5,
+      1030.5
+    ],
+    "white_rim": 10.0,
+    "blue_outline": 5.0,
+    "center_x": 719.75
+  },
+  "gates": {
+    "pink_px_png": 0,
+    "pink_px_jpg": 0,
+    "hot_px_png": 6653,
+    "pink_touchup_px": 20,
+    "title_char_overlap_px": 0,
+    "clearance_left": 15.9,
+    "clearance_right": 15.6,
+    "eye_delta": 0.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "slice_name": "step2_intro_a1_b1_v2",
+    "fps": 24,
+    "bpm": 142.0,
+    "global_f0": 0,
+    "global_f1": 1154,
+    "total_frames": 1155,
+    "duration_sec": 48.125,
+    "audio_start_sec": 0.0,
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {"id": "S01_INTRO_FLASH",  "f0": 0,    "f1": 23,   "desc": "Black (0..6) -> Sapphire Blue #2D6BFF flash (7..16) -> Puffy white cloud burst (17..23); cinema bars 0..183 on top"},
+    {"id": "S02_INTRO_ICONS",  "f0": 24,   "f1": 107,  "desc": "White canvas + 4 AUTHENTIC pre-extracted RGBA science icons (orig_icon_scissors/lamp/magnifier/dropper) at 100% native 1080p scale, popped in at their original centres [280,499] [723,633] [1177,447] [1597,607] with rhythmic wiggle, still visible behind the S03/S04 diagonal slashes; DS_S01_SIT (x=440) & CL_S01_SIT (x=1480) peek up from BELOW BAR_BOT_150 at f=65..107 with only heads/shoulders above y=930 (105%, foot y=1490)"},
+    {"id": "S03_SLASH_BLUE",   "f0": 108,  "f1": 126,  "desc": "45-deg diagonal slash window revealing warm-orange duotone CL_MANGA_01 (#FF7A2F) sliding sharply with a sapphire #2D6BFF accent border (orig icons show through)"},
+    {"id": "S04_SLASH_PINK",   "f0": 127,  "f1": 145,  "desc": "Reverse 45-deg diagonal slash window revealing sapphire duotone DS_MANGA_01 (#2D6BFF) sliding sharply with a warm-orange #FF7A2F accent border (orig icons show through)"},
+    {"id": "S05_HEART_EQ",     "f0": 146,  "f1": 183,  "desc": "Authentic orig RGBA equation art at ~95% on one baseline y=540, zero overlap: orig_eq_heart [460] (146..) / orig_eq_x [960] (154..) / orig_eq_flaskhand [1460] (164..) over a crisp Sapphire Blue #2D6BFF backdrop f=146..173 (no lavender / violet, zero purple-pink) -> Warm-Orange =? card slams 174..183; bars disappear cleanly at f=184"},
+    {"id": "S06_BB_TITLE",     "f0": 184,  "f1": 263,  "desc": "Green classroom blackboard with wooden tray, chalk doodles, glass sheen, sparkles; 3-phase upper-body peek (fast enter -> slow drift toward the head -> fast retract with motionBlur) DS_S01_SIT bottom-left (x=285, 96%, foot 2050->1465->1390) + CL_S04_HANG upside-down top-right (x=1635, 96%, top -1050->-430->-355), NO legs/boots on screen; vertical Turing Love writes top-to-bottom (190..235) + chalk subtitle DeepSeek娘 × Claude娘 at f=236"},
+    {"id": "S07_BB_STAFF1",    "f0": 264,  "f1": 395,  "desc": "Blackboard + CL_S03_GLASS bottom-left (x=295, 2050->1510->1435->2050) + DS_S02_HANG upside-down top-right (x=1635, -1050->-450->-375->-1050), same 3-phase peek; chalk text: Vocal & Poetry / ナナヲアカリ"},
+    {"id": "S08_BB_STAFF234",  "f0": 396,  "f1": 500,  "desc": "Clean blackboard + twinkling yellow stars cycling 3 chalk credit cards: (396..434) Guest Vocal: Sou / Music & Words: ナユタン星人; (435..467) Illustration: GPT娘 (Codex) / Movie: DeepSeek娘 (dsh); (468..500) Director & Script: Gemini娘 / Original Art: 寺田てら / 野良いぬ"},
+    {"id": "S09_A1_DS_SIT",    "f0": 501,  "f1": 545,  "desc": "White dot-grid bg + DS_S01_SIT full body left (x=440, 88%, foot y=1040) + SAPPHIRE #2D6BFF hollow-outline '啊—，' / '恋爱的定义算不出' right (DeepSeek / female) + authentic scissors doodle top-left; drifting pastel shadow plate behind every sprite & lyric (offset -10,+6 -> +26,+16)"},
+    {"id": "S10_A1_CL_SIT",    "f0": 546,  "f1": 583,  "desc": "White dot-grid bg + CL_S01_SIT full body right (x=1470, 88%, foot y=1040) + blue hollow-outline '连「喜欢」的' / '对齐标准也没给' left + lantern/dropper doodles + drifting shadows"},
+    {"id": "S11_A1_DUO_BUB1",  "f0": 584,  "f1": 626,  "desc": "CL_S01_SIT seated right (x=1470, y=1040, 88%) + DS_S01_SIT rockets up from below f=584..591 (x=440, foot 1850->1015->1040 overshoot, motionBlur) + SAPPHIRE #2D6BFF speech bubble pops ONLY at f=592..626 @[980,345] (scale 0%->54%->50% over 4 frames, unbroken closed stroke, +80 px clean canvas pad)"},
+    {"id": "S12_A1_SIL_1",     "f0": 627,  "f1": 636,  "desc": "DS_S01_SIT turns solid #222228 black silhouette with bold white '客观？' inside at the SAME 88% / foot y=1040 lock; CL_S01_SIT normal right"},
+    {"id": "S13_A1_SIL_2",     "f0": 637,  "f1": 649,  "desc": "CL_S01_SIT turns solid #222228 black silhouette with bold white '主观？' inside at the same 88% / y=1040 lock"},
+    {"id": "S14_A1_BAR1",      "f0": 650,  "f1": 672,  "desc": "Neon horizontal laser zip (650..655) -> half-SAPPHIRE-#2D6BFF/half-WARM-ORANGE-#FF7A2F horizontal banner slam (656..672) over duo: '请提供引用来源！' (Evidence Please!)"},
+    {"id": "S15_A1_CL_GLASS",  "f0": 673,  "f1": 703,  "desc": "CL_S03_GLASS full body left (x=420, 86%, foot y=1045) + blue hollow-outline '爱意光靠算力' / '解不开' right + pipette doodle + drifting shadows"},
+    {"id": "S16_A1_DS_PANIC",  "f0": 704,  "f1": 740,  "desc": "DS_S03_PANIC full body right (x=1500, 86%, foot y=1045) + SAPPHIRE #2D6BFF hollow-outline '其实普通算术' / '我也常算歪' left (DeepSeek / female) + band-aid doodle + drifting shadows"},
+    {"id": "S17_A1_DUO_BUB2",  "f0": 741,  "f1": 786,  "desc": "ONLY CL_S03_GLASS left (x=450, foot y=1045, 88%, drifting shadow) + crisp WARM-ORANGE #FF7A2F speech bubble right @[1290,440] ~840 px wide (Claude / male) with tail pointing LEFT; NO DeepSeek in this range"},
+    {"id": "S18_A1_SIL_3",     "f0": 787,  "f1": 798,  "desc": "CL_S03_GLASS turns solid #222228 silhouette with vertical white 'AI Love？' (held under the banner to 830)"},
+    {"id": "S19_A1_SIL_4",     "f0": 799,  "f1": 807,  "desc": "DS_S03_PANIC turns solid #222228 silhouette with vertical white 'You Know？' (held under the banner to 830)"},
+    {"id": "S20_A1_BAR2",      "f0": 808,  "f1": 830,  "desc": "Neon laser zip (808..813) -> half-SAPPHIRE-#2D6BFF/half-WARM-ORANGE-#FF7A2F horizontal banner slam (814..830): '明明绝大多数的'; both black silhouettes stay behind the centered banner"},
+    {"id": "S21_B1_PIE",       "f0": 831,  "f1": 1072, "desc": "Regenerated 247-frame / 24 fps pseudo-3D pastel pie (1400x760, 2x supersampled, NO 360-degree turntable spin): 3 wedges undulating on a 56-frame sine cycle, left Warm Orange #FF7A2F, front Warm Cream-Gold #FFE08A, right Sapphire Blue #2D6BFF, back-to-front with neutral ink outlines (zero pink / red / purple); DS_S01_SIT + CL_S01_SIT sitting at 48% (831..911) then DS_S03_PANIC + CL_S03_GLASS standing (912..) with feet locked per frame to wedge surfaces via pie.anchors; big lyrics framing the pie + 3-stage slam '推理' / 'is' / '死循环'; whole stack on PIE_FALL_NULL: steady y=740 until 1057, then straight drop to y=1520 with rotation 0->+14 deg and motionBlur by f=1069"},
+    {"id": "S22_B1_DAZE",      "f0": 1073, "f1": 1154, "desc": "(1066..1073) two PUFF_IMPACT dust bursts at y=980 x=520/1400 as the pie hits; (1073..1094) neon lime #D8FF2A floor band y=865..1080 + SP_DAZE_DUO face-down + dizzy spirals + comic 3D-shadow 'DAZING!!' (Warm Orange #FF7A2F -> Sapphire Blue #2D6BFF gradient) zoom 10%->58%->50% (1073..1078), shake 1079..1090, zip out 50%->0% (1091..1094); (1095..1154) White bg + neon lime-yellow band (y=864..1080) + SP_DAZE_DUO 112% + SAPPHIRE #2D6BFF-outlined '情绪在相对论里' (top) & WARM-ORANGE #FF7A2F-outlined '原地卡顿' (@[960,965], bottom with the orange rim)"}
+  ],
+  "pie_beats": [
+    {"f0": 831,  "f1": 850,  "cl": "CL_S01_SIT",  "ds": "DS_S01_SIT",  "top": "明明绝大多数的",   "bot": "提问里面",           "color": "#2D6BFF", "mode": "UNFOLD"},
+    {"f0": 851,  "f1": 911,  "cl": "CL_S01_SIT",  "ds": "DS_S01_SIT",  "top": "有Prompt就能输出", "bot": "Answer轻松解开",     "color": "#2D6BFF", "mode": "UNDULATE_HAPPY"},
+    {"f0": 912,  "f1": 947,  "cl": "CL_S03_GLASS", "ds": "DS_S03_PANIC", "top": "偏偏",             "bot": "算歪",               "color": "#FF7A2F", "mode": "UNDULATE_JOLT"},
+    {"f0": 948,  "f1": 1014, "cl": "CL_S03_GLASS", "ds": "DS_S03_PANIC", "top": "这份无解的心动",   "bot": "究竟是什么呀",       "color": "#FF7A2F", "mode": "UNDULATE_CURIOUS"},
+    {"f0": 1015, "f1": 1072, "cl": "CL_S03_GLASS", "ds": "DS_S03_PANIC", "slam_words": [
+      {"text": "推理",   "f0": 1015, "x": 540,  "y": 260, "size": 310},
+      {"text": "is",     "f0": 1039, "x": 1380, "y": 260, "size": 290},
+      {"text": "死循环", "f0": 1054, "x": 960,  "y": 770, "size": 380}
+    ], "color": "#2D6BFF", "mode": "SLAM_BUILD_FALL"}
+  ],
+  "compare_frames": [45, 80, 118, 168, 220, 310, 520, 588, 605, 632, 665, 765, 880, 930, 1062, 1078, 1086, 1125]
+}

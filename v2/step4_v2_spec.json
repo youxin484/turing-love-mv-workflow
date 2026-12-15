@@ -1,0 +1,1215 @@
+{
+  "meta": {
+    "slice_name": "step4_a2_b2_v2",
+    "version": "2.4",
+    "fps": 24,
+    "bpm": 142.0,
+    "frames_per_beat": 10.140845,
+    "global_f0": 2531,
+    "global_f1": 3590,
+    "total_frames": 1060,
+    "duration_sec": 44.166667,
+    "audio_start_sec": 105.458333,
+    "audio_duration_sec": 44.166667,
+    "width": 1920,
+    "height": 1080,
+    "comp": "STEP4_V2_MASTER",
+    "note": "Step 4 (A2 + B2) of the Turing Love v2 MV, v2.4. Local frame lf = global frame g - 2531. Palette is STRICTLY sapphire blue x warm orange (zero pink). Vocal-to-colour lock: female DeepSeek = #2D6BFF, male Claude = #FF7A2F, duet = half orange + half blue. v2.4 = 6 precision polish fixes: (1) orange/blue corner wedges + topmost white `q.` for the whole 0..4 s blackboard shot, (2) upside-down CL_S03_GLASS top-right peek + tall spiky comic shout bubble with two-colour vertical duet text, (3) DS_B2_PEEK_TOP pixel-flush bite into the graph top border + CL_S03_GLASS at the graph bottom-right, (4) the two black comic smoke clouds deleted, (5) S37 shake replaced by one gentle linear drift, (6) S38 rebuilt as ONE image (SP_DUO_PULL_LEFT) with camera zoom/pan close-ups over an AE-native expanding yellow light fan."
+  },
+  "palette": {
+    "blue": "#2D6BFF",
+    "blue2": "#47A8FF",
+    "blue_text": "#17378A",
+    "orange": "#FF7A2F",
+    "orange2": "#FF9442",
+    "orange_text": "#B84208",
+    "ink": "#1E1A2E",
+    "board": "#2B6B56",
+    "board_edge": "#1E4A3B",
+    "wood": "#C98A52",
+    "wood_dark": "#7A4A26",
+    "dark_floor": "#1A1A1E",
+    "dark_bg": "#141418",
+    "yellow": "#FFF066",
+    "light_blue": "#A8DCFF",
+    "star_gold": "#FFD34A",
+    "white": "#FFFFFF"
+  },
+  "sections": [
+    {
+      "id": "S30_BOARD_FORMULA",
+      "f0": 0,
+      "f1": 94,
+      "desc": "lf0..9 green chalkboard (#2B6B56, wood frame + tray) sweeps UP y1580->540 over a bright white stage (lf0 is a lit white frame: seamless head, no black flash); 5 white chalk lines pop in one by one lf8..28; bottom-anchored duo lf14..94: DeepSeek DS_A2_DEADPAN (x250, y1140, 108%, half-lidded deadpan stare) with a blue ? mark, Claude CL_A2_EXPLAIN (x1670, y1140, 108%, calm one-finger explain, NO lab coat); centre x480..1440 stays clear for the chalk text; duo drops out lf90..94. v2.4 Fix 1: the warm-orange #FF7A2F top-left wedge [220,150] and the sapphire #2D6BFF bottom-right wedge [1700,930] (440x300 display each, same geometry as Step 3A) are IN FRONT of the board / chalk / both characters from lf=0, with the white `q.` badge [96,74] on the VERY TOP layer; all three slide out to their corners lf94..97 while the blackboard moves out into S31"
+    },
+    {
+      "id": "S31_BOARD_PROBLEM",
+      "f0": 95,
+      "f1": 173,
+      "desc": "white #FFFFFF stage; board eases to 72% at [760,620], rotation -5->-3 deg (lf95..102); chalk formula lines fade out, problem text pops lf100..108: 求三维空间（立体）中 (blue underline) / 两点 A、B 之间的距离。 (orange underline); Claude CL_A2_EXPLAIN full body right of the board [1390,960] 76% (no lab coat) bouncing on the 142 BPM beat"
+    },
+    {
+      "id": "S32_DS_CLOSEUP_BUBBLE",
+      "f0": 174,
+      "f1": 205,
+      "desc": "board + Claude stay behind on the right; DeepSeek DS_A2_DEADPAN GIANT close-up rockets up bottom-left x340 @145% (foot anchor y1530 -> ahoge at y~15, Locked Rule 3) lf174..180, the half-lidded stare matching ORIG g=2720; white speech bubble, sapphire #2D6BFF outline + #17378A text, tail LEFT, pops at [1260,290] lf180..205: 我本来以为就是 / 这种普通理科题呢"
+    },
+    {
+      "id": "S33_ORANGE_CL_FLASK",
+      "f0": 206,
+      "f1": 245,
+      "desc": "male vocal -> the solid warm orange #FF7A2F stage arrives as an IN-PLACE diagonal ADBE Venetian Blinds wipe (Direction 30 deg, Width 100 px, Feather 0, Transition Completion 100 -> 0 over lf206..214) over the outgoing white stage; the orange solid stays alive under the S34 blue until lf256 so the next blinds have a real plate to reveal. Claude CL_S01_SIT (Erlenmeyer flask) sits right [1270,1020] 84% with beat bounce; white bubble with #FF7A2F outline + #B84208 text, tail RIGHT, at [560,410] lf212..245: 结果既查不到坐标 / 也没有现成公式"
+    },
+    {
+      "id": "S34_BLUE_DS_HEADHOLD",
+      "f0": 246,
+      "f1": 335,
+      "desc": "female vocal -> sapphire #2D6BFF stage arrives as the second IN-PLACE diagonal Venetian Blinds wipe (lf246..254) over the extended orange plate; DeepSeek DS_A2_HEADHOLD (redrawn v2.3 kneeling head-hold, FRONT-FACING at camera) at [720,1035] 86% with anxious shudder; part 1 lf254..286 white bubble blue outline tail LEFT [1340,520]: 连训练语料库里 / 都完全没写过啊; part 2 lf287..335 (v2.4 Fix 2) tall VERTICAL SPIKY COMIC SHOUT bubble [1160,510] (crisp white fill, bold ink outline, jagged spikes all around + bottom tail tip) carrying the DUET vertical split: RIGHT column 那不如干脆和你 = warm orange #FF7A2F (Claude/male vocal), LEFT column 一起创造出来嘛！ = sapphire #2D6BFF (DeepSeek/female vocal); Claude hangs UPSIDE-DOWN from the top-right edge as assets_norm/CL_S03_GLASS (spiral glasses, NO lab coat) rotated 176 deg about her feet anchor, snappy 4-frame pop-down lf287..291 then DEAD STEADY (zero sway) + a small yellow 4-point sparkle beside her head (matching the user reference screenshot); a third Venetian Blinds wipe lf328..336 hands over to the white S35 stage"
+    },
+    {
+      "id": "S35_LIQUID_HEART",
+      "f0": 336,
+      "f1": 415,
+      "desc": "white stage arrives via the third diagonal Venetian Blinds wipe lf336..344; giant liquid-level heart [960,550] 680x620: warm orange top / sapphire blue bottom with an undulating scrolling sine boundary inside the heart alpha (80-frame 24 fps pre-rendered sequence); DeepSeek DS_S35_STARE left x340 (calm forward gaze) / Claude CL_A2_EXPLAIN right x1580 (calm one-finger explain, no lab coat), both y1140 108% with a soft beat bob; golden STAR4 sparkles; top blue banner 在三维世界（现实）中 y88 lf336..415; bottom orange banner 求解这份心动的方法 y965 slides in from the left lf368..376 (in front of the lower bodies)"
+    },
+    {
+      "id": "S36_GRAPH_STEPPIN",
+      "f0": 416,
+      "f1": 735,
+      "desc": "white stage; hand-drawn line-graph notebook sheet 828x828 display (plate 1789x1777 @2x, graph mul 0.95) on null B2_GRAPH_RIG [960,606] with the active character pair parented to it (rigid assembly). The rig sways a SLOW +-2.5 deg with 28 frames per half-swing (lf416..648, EasyEase, no beat jitter); the margin doodles DOODLE_DNA / DOODLE_FLASK drift +-6 px / +-3 deg over ~2.5 s. Pixel-flush border geometry (measured inside GRAPH_SHEET.png, stored in the manifest): the peeking sprites are bottom-anchored exactly on the drawn top border line (y_top_border) and the drag duo hooks the drawn top-left corner (x_left_border, y_top_border). Sub-beat 1 lf416..498 male: Claude CL_S03_GLASS in the BOTTOM-RIGHT corner of the sheet (dx+315, dy+420, 42.5% - spiral glasses, NO lab coat, ZERO vertical bob), DeepSeek DS_B2_PEEK_TOP grips the TOP-LEFT border PIXEL-FLUSH (bottom-centre anchor, dx-265, dy = y_top_border + 3.46 px so her hands BITE 2-4 px into the drawn border ink, 290 px wide, ZERO bobbing); vertical outlined ORANGE lyrics: R 是对是错 / L 打勾打叉 (416..456), R 在不安面前 / L 全都画上等号 (457..498). Sub-beat 2 lf499..604 female: pure 8-frame linear cross-dissolve 499..506 (zero shake) to DeepSeek DS_B2_GRAPH_STAND (shy clasped-hands stand looking up-right) BOTTOM-LEFT (dx-315, dy+420, 42%) + Claude CL_B2_PEEK_TOP gripping the TOP-RIGHT border PIXEL-FLUSH (same bite offset, dx+265, ZERO bobbing); vertical outlined BLUE lyrics (glyph_h 78..117, 786..1062 px tall stacks): R 忽远忽近 / L 忽高忽低 (504..544), R 连这根摇摆不定的 / L 温度指针也是 (545..604). Sub-beat 3 lf605..656 slam (1.55x): 条件 (605, top-left, glyph 341) / is (625, top-right, glyph 310) / 明朗 (637, giant lower row, glyph 465) in warm orange; the 4 corner characters leave at lf=655. Sub-beat 4 lf656..712 drag: Steppin'!! half blue + half orange (glyph 278, ~1410 px wide) slams centre [960,560] with ZERO comic smoke clouds (v2.4 Fix 4: both black clouds deleted), while SP_B2_DRAG_HANDS_BACK (Claude grabbing DeepSeek's HANDS, DeepSeek back view looking up, no lab coat) hooks the sheet's TOP-LEFT CORNER: Claude's chest/arms exactly over (x_left_border, y_top_border), DeepSeek hanging straight down along the left border line; rig at -15 deg lf656..706. Sub-beat 5 lf706..735 WHIP-FLING (ORIG g=3187..3266): anticipation -15 -> -22 (lf706..708), then the graph violently whips -22 -> +12 (lf708..712) -> +52 (lf716..735) while shifting up-right (960,606)->(1010,500), giving real centrifugal throw momentum; at exactly lf=712 the drag plate cuts and DS_B2_FALL_UPSIDEDOWN (44.6%) and CL_B2_FALL_HEADFIRST (44.6%) launch from the EXACT world-space handoff points of their heads with a 1:1 head size (stroke-matched art scale), flying accelerating parabolic + outward-centrifugal arcs with tumbling rotation, both gone off the bottom / bottom-left by lf=729..730; duet hollow lyrics 情绪是 (top y175, orange|blue, glyph 218) and 两情相悦的小故障 (bottom y930, blue|orange, glyph 174)"
+    },
+    {
+      "id": "S37_DARK_CRY_FLOOR",
+      "f0": 736,
+      "f1": 984,
+      "desc": "deep charcoal #1A1A1E stage. Phase 1 lf736..815: orange + blue comic smoke puffs erupt lf736..745; wide shot Claude CL_CRY_CROUCH kneeling worriedly left [478,930] (redrawn v2.3, NO lab coat, bottom-center anchor, 680 px) with a spiral-worry doodle, DeepSeek DS_S04_CRYFL face-down on the floor right [1288,768] 108% (ink bottom flush at y1087). v2.4 Fix 5: ALL shake / wiggle / jitter / vertical bob is gone - both characters ride ONE very gentle STRAIGHT LINEAR horizontal drift of exactly +22 px (Claude x 478 -> 500, DeepSeek x 1288 -> 1310) over lf736..815, zero oscillation, zero vertical movement, matching ORIG g=3295/3330; lyrics top Turing Love (duet orange|blue outline, white fill, y170, 1.6x bold) and bottom 思考越深胸口反而越躁动 (blue outline, y935, lf766..815). Phase 2 lf816..898: 12-frame linear cross-dissolve 816..828 into DS_CRY_CLOSED close-up [1140,615] @94 (1.18x v2.0); top 这份证明此刻 (orange, y160), bottom 置信度似乎正不断拉满 (orange, y935, lf856..898). Phase 3 lf899..984: 10-frame cross-dissolve 899..909 DS_CRY_CLOSED -> DS_CRY_LOOKUP at the identical position and 94 % scale (pure blink, zero jump); CL_HAND_REACH 1.15x (~884 px) slides in from the top-left edge [-260,270] -> [340,480] lf936..946; top 排除掉所有模糊与幻觉 (blue, y160), bottom 把最大的猜想 (orange, y935, lf938..984)"
+    },
+    {
+      "id": "S38_YELLOW_SPOTLIGHT",
+      "f0": 985,
+      "f1": 1059,
+      "desc": "deep black #141418 with an AE-NATIVE ANIMATED yellow light fan (vector shape layer #FFE85C with an inner #FFF07A core, path keyframes) that VISIBLY OPENS from a narrow 290 px diagonal beam cutting top-left -> bottom-right at lf985 to a broad 880 px fan at lf1036, leaving crisp black triangular corners at bottom-left and top-right. v2.4 Fix 6: ONE image only - assets/special/step4/sp_duo_pull_left.png across the whole of S38 lf985..1059 (NO CL_S38_CHEER_CU / DS_S38_WIPETEAR_CU cutaways), driven as crisp camera moves: beat 1 lf985..1005 Claude head close-up (2.2x the full-shot scale, her face filling the centre, a sliver of DeepSeek at the far right edge, +12 px drift); beat 2 lf1006..1026 DeepSeek head close-up (same zoom, 2-frame whip-pan across, a sliver of Claude at the far left edge, +12 px drift); beat 3 lf1029..1059 snappy 3-frame ease-out pull-back to the full-body hand-holding duo panorama (full-shot scale 0.53, +6 px drift); duet lyrics 1.6x half blue + half orange outlined white-core: top 现在，如果是我们俩 (y140), bottom 一定能实证吧！ (y940); exit lf1056..1059: three horizontal full-width bands sapphire #2D6BFF / light blue #A8DCFF / warm orange #FF7A2F snap across the frame into Chorus 2"
+    }
+  ],
+  "board": {
+    "lines": [
+      {
+        "text": "不可思议的",
+        "f0": 8
+      },
+      {
+        "text": "这份「异常波动」",
+        "f0": 13
+      },
+      {
+        "text": "连解开它的",
+        "f0": 18
+      },
+      {
+        "text": "过程本身",
+        "f0": 23
+      },
+      {
+        "text": "都是必要条件。",
+        "f0": 28
+      }
+    ],
+    "problem": [
+      {
+        "text": "求三维空间（立体）中",
+        "underline": "#2D6BFF"
+      },
+      {
+        "text": "两点 A、B 之间的距离。",
+        "underline": "#FF7A2F"
+      }
+    ],
+    "w": 1440,
+    "h": 880
+  },
+  "bubbles": [
+    {
+      "key": "BUB_S32",
+      "lines": [
+        "我本来以为就是",
+        "这种普通理科题呢"
+      ],
+      "stroke": "#2D6BFF",
+      "text": "#17378A",
+      "tail": "left",
+      "size": [
+        880,
+        340
+      ],
+      "vocal": "female"
+    },
+    {
+      "key": "BUB_S33",
+      "lines": [
+        "结果既查不到坐标",
+        "也没有现成公式"
+      ],
+      "stroke": "#FF7A2F",
+      "text": "#B84208",
+      "tail": "right",
+      "size": [
+        880,
+        340
+      ],
+      "vocal": "male"
+    },
+    {
+      "key": "BUB_S34A",
+      "lines": [
+        "连训练语料库里",
+        "都完全没写过啊"
+      ],
+      "stroke": "#2D6BFF",
+      "text": "#17378A",
+      "tail": "left",
+      "size": [
+        840,
+        330
+      ],
+      "vocal": "female"
+    },
+    {
+      "key": "BUB_S34B",
+      "spiky": true,
+      "columns": [
+        {
+          "text": "那不如干脆和你",
+          "side": "R",
+          "color": "#FF7A2F",
+          "vocal": "male"
+        },
+        {
+          "text": "一起创造出来嘛！",
+          "side": "L",
+          "color": "#2D6BFF",
+          "vocal": "female"
+        }
+      ],
+      "size": [
+        520,
+        820
+      ],
+      "spike_points": 22,
+      "spike_out": 1.16,
+      "spike_in": 0.96,
+      "outline_px": 11.0,
+      "fill": "#FFFFFF",
+      "ink": "#1E1A2E",
+      "tail": {
+        "tip": [
+          -0.3,
+          1.26
+        ],
+        "half": 0.3
+      },
+      "vocal": "duet",
+      "pos": [
+        1150,
+        520
+      ],
+      "pad": 150
+    }
+  ],
+  "banners": [
+    {
+      "key": "BAN_S35_TOP",
+      "text": "在三维世界（现实）中",
+      "color": "#2D6BFF",
+      "vocal": "female",
+      "height": 125,
+      "glyph_h": 84
+    },
+    {
+      "key": "BAN_S35_BOT",
+      "text": "求解这份心动的方法",
+      "color": "#FF7A2F",
+      "vocal": "male",
+      "height": 125,
+      "glyph_h": 84
+    }
+  ],
+  "graph": {
+    "w": 860,
+    "h": 860,
+    "y_max": 45,
+    "x_max": 7,
+    "rig": [
+      960,
+      606
+    ],
+    "mul": 0.95,
+    "sway": {
+      "amp": 2.5,
+      "half": 28,
+      "f0": 416,
+      "f1": 648
+    },
+    "doodle_drift": {
+      "px": 6,
+      "period_s": 2.4,
+      "rot": 3.0
+    },
+    "vertical_lyrics": [
+      {
+        "key": "VL_R1",
+        "side": "R",
+        "text": "是对是错",
+        "color": "#FF7A2F",
+        "f0": 416,
+        "f1": 456
+      },
+      {
+        "key": "VL_L1",
+        "side": "L",
+        "text": "打勾打叉",
+        "color": "#FF7A2F",
+        "f0": 416,
+        "f1": 456
+      },
+      {
+        "key": "VL_R2",
+        "side": "R",
+        "text": "在不安面前",
+        "color": "#FF7A2F",
+        "f0": 457,
+        "f1": 498
+      },
+      {
+        "key": "VL_L2",
+        "side": "L",
+        "text": "全都画上等号",
+        "color": "#FF7A2F",
+        "f0": 457,
+        "f1": 498
+      },
+      {
+        "key": "VL_R3",
+        "side": "R",
+        "text": "忽远忽近",
+        "color": "#2D6BFF",
+        "f0": 504,
+        "f1": 544
+      },
+      {
+        "key": "VL_L3",
+        "side": "L",
+        "text": "忽高忽低",
+        "color": "#2D6BFF",
+        "f0": 504,
+        "f1": 544
+      },
+      {
+        "key": "VL_R4",
+        "side": "R",
+        "text": "连这根摇摆不定的",
+        "color": "#2D6BFF",
+        "f0": 545,
+        "f1": 604
+      },
+      {
+        "key": "VL_L4",
+        "side": "L",
+        "text": "温度指针也是",
+        "color": "#2D6BFF",
+        "f0": 545,
+        "f1": 604
+      }
+    ],
+    "slam": [
+      {
+        "key": "SLAM_TJ",
+        "text": "条件",
+        "f0": 605,
+        "pos": [
+          620,
+          255
+        ],
+        "glyph_h": 341,
+        "color": "#FF7A2F"
+      },
+      {
+        "key": "SLAM_IS4",
+        "text": "is",
+        "f0": 625,
+        "pos": [
+          1370,
+          240
+        ],
+        "glyph_h": 310,
+        "color": "#FF7A2F"
+      },
+      {
+        "key": "SLAM_ML",
+        "text": "明朗",
+        "f0": 637,
+        "pos": [
+          960,
+          790
+        ],
+        "glyph_h": 465,
+        "color": "#FF7A2F"
+      }
+    ],
+    "steppin": {
+      "key": "STEPPIN",
+      "text": "Steppin'!!",
+      "pos": [
+        960,
+        560
+      ],
+      "rot": -12,
+      "f0": 657,
+      "f1": 677,
+      "glyph_h": 278
+    },
+    "duet_hollow": [
+      {
+        "key": "H_S36_TOP",
+        "text": "情绪是",
+        "pos": [
+          960,
+          175
+        ],
+        "left": "#FF7A2F",
+        "right": "#2D6BFF",
+        "glyph_h": 218,
+        "f0": 678,
+        "f1": 735
+      },
+      {
+        "key": "H_S36_BOT",
+        "text": "两情相悦的小故障",
+        "pos": [
+          960,
+          930
+        ],
+        "left": "#2D6BFF",
+        "right": "#FF7A2F",
+        "glyph_h": 174,
+        "f0": 678,
+        "f1": 735
+      }
+    ],
+    "cl_glass": {
+      "note": "v2.4 Fix 3: the 17s-20s graph shot puts CL_S03_GLASS (spiral glasses, NO lab coat, ZERO vertical bob) in the sheet bottom-right corner instead of CL_A2_EXPLAIN.",
+      "sprite": "CL_S03_GLASS",
+      "dx": 315,
+      "dy": 420,
+      "scale": 42.5,
+      "f0": 416,
+      "f1": 506
+    },
+    "peek_bite_px": 3.0,
+    "peek_bite_note": "v2.4 Fix 3: the peek sprites bite this many display px INTO the drawn top border stroke (dy = y_top_border + bite) so the hands visually weld onto the black line with zero gap."
+  },
+  "venetian": {
+    "dir": 30,
+    "width": 36,
+    "feather": 0,
+    "frames": 8,
+    "cuts": [
+      {
+        "id": "S33_IN",
+        "f0": 206,
+        "layer": "S33_BG_ORANGE",
+        "colour": "#FF7A2F",
+        "under": "white stage"
+      },
+      {
+        "id": "S34_IN",
+        "f0": 246,
+        "layer": "S34_BG_BLUE",
+        "colour": "#2D6BFF",
+        "under": "extended S33 orange plate"
+      },
+      {
+        "id": "S35_IN",
+        "f0": 336,
+        "layer": "S35_BG_WHITE",
+        "colour": "#FFFFFF",
+        "under": "extended S34 blue plate"
+      }
+    ],
+    "note": "AE-native ADBE Venetian Blinds. Width 36 px matches the ORIGINAL MV hatch pitch (measured ~30-40 px at 1920 on the g=2732/2776/2789 transition frames); a 100 px slat read as candy stripes, not as the reference hatch."
+  },
+  "whip": {
+    "note": "ORIG g=3187..3266 graph whip-fling. The rig keys are written so that lf=712 is an EXACT keyframe (rot +12 deg, position [990,556]) - the world-space handoff is therefore computed from a true, unambiguous transform matrix.",
+    "rot": [
+      [
+        656,
+        -15
+      ],
+      [
+        706,
+        -15
+      ],
+      [
+        708,
+        -22
+      ],
+      [
+        712,
+        12
+      ],
+      [
+        716,
+        52
+      ],
+      [
+        735,
+        52
+      ]
+    ],
+    "pos": [
+      [
+        656,
+        [
+          960,
+          606
+        ]
+      ],
+      [
+        706,
+        [
+          960,
+          606
+        ]
+      ],
+      [
+        708,
+        [
+          960,
+          606
+        ]
+      ],
+      [
+        712,
+        [
+          990,
+          556
+        ]
+      ],
+      [
+        716,
+        [
+          1010,
+          500
+        ]
+      ],
+      [
+        735,
+        [
+          1010,
+          500
+        ]
+      ]
+    ],
+    "detach": {
+      "lf": 712,
+      "rot": 12,
+      "pos": [
+        990,
+        556
+      ]
+    },
+    "fall": {
+      "cl": {
+        "key": "CL_B2_FALL_HEADFIRST",
+        "f0": 712,
+        "x0": 695.3,
+        "y0": -76.2,
+        "vx": -7.5,
+        "ax": -0.4,
+        "vy": 4.0,
+        "g": 7.2,
+        "rot0": 0,
+        "rot1": 95,
+        "frames": 19
+      },
+      "ds": {
+        "key": "DS_B2_FALL_UPSIDEDOWN",
+        "f0": 712,
+        "x0": 627.8,
+        "y0": 217.5,
+        "vx": -6.2,
+        "ax": -0.3,
+        "vy": 2.5,
+        "g": 6.8,
+        "rot0": 0,
+        "rot1": -70,
+        "frames": 18
+      }
+    }
+  },
+  "b2_align": {
+    "note": "Hand-measured from 1:1 100 px-grid renders. The DRAG slot is in cleaned-SOURCE canvas px (1254x1254); the two FALL slots are already in their final trimmed 2x plate px, which is what After Effects parents. build_step4_assets.py converts the drag slot into plate px, validates every anchor against the plate ink + the objective hair-mass centroids, and enforces the 1:1 head-size match.",
+    "drag": {
+      "key": "SP_B2_DRAG_HANDS_BACK",
+      "scale": 28.0,
+      "unit": "src",
+      "cl_hook": [
+        630,
+        468
+      ],
+      "cl_head": [
+        620,
+        237
+      ],
+      "cl_head_h": 265,
+      "ds_center_x": 600,
+      "ds_head": [
+        612,
+        727
+      ],
+      "ds_head_h": 314
+    },
+    "fall_cl": {
+      "key": "CL_B2_FALL_HEADFIRST",
+      "scale": 28.0,
+      "unit": "plate",
+      "head": [
+        600,
+        1160
+      ],
+      "head_h": 526
+    },
+    "fall_ds": {
+      "key": "DS_B2_FALL_UPSIDEDOWN",
+      "scale": 28.0,
+      "unit": "plate",
+      "head": [
+        615,
+        1475
+      ],
+      "head_h": 585
+    },
+    "head_match_pct": {
+      "cl": 3.0,
+      "ds": 8.0
+    }
+  },
+  "cry_lyrics": [
+    {
+      "key": "LY_S37_T1",
+      "text": "Turing Love",
+      "pos": [
+        960,
+        170
+      ],
+      "left": "#FF7A2F",
+      "right": "#2D6BFF",
+      "glyph_h": 192,
+      "f0": 736,
+      "f1": 815
+    },
+    {
+      "key": "LY_S37_B1",
+      "text": "思考越深胸口反而越躁动",
+      "pos": [
+        960,
+        935
+      ],
+      "left": "#2D6BFF",
+      "right": "#2D6BFF",
+      "glyph_h": 147,
+      "f0": 766,
+      "f1": 815
+    },
+    {
+      "key": "LY_S37_T2",
+      "text": "这份证明此刻",
+      "pos": [
+        960,
+        160
+      ],
+      "left": "#FF7A2F",
+      "right": "#FF7A2F",
+      "glyph_h": 166,
+      "f0": 816,
+      "f1": 898
+    },
+    {
+      "key": "LY_S37_B2",
+      "text": "置信度似乎正不断拉满",
+      "pos": [
+        960,
+        935
+      ],
+      "left": "#FF7A2F",
+      "right": "#FF7A2F",
+      "glyph_h": 147,
+      "f0": 856,
+      "f1": 898
+    },
+    {
+      "key": "LY_S37_T3",
+      "text": "排除掉所有模糊与幻觉",
+      "pos": [
+        960,
+        160
+      ],
+      "left": "#2D6BFF",
+      "right": "#2D6BFF",
+      "glyph_h": 147,
+      "f0": 899,
+      "f1": 984
+    },
+    {
+      "key": "LY_S37_B3",
+      "text": "把最大的猜想",
+      "pos": [
+        960,
+        935
+      ],
+      "left": "#FF7A2F",
+      "right": "#FF7A2F",
+      "glyph_h": 147,
+      "f0": 938,
+      "f1": 984
+    }
+  ],
+  "spotlight_lyrics": [
+    {
+      "key": "LY_S38_T",
+      "text": "现在，如果是我们俩",
+      "pos": [
+        960,
+        140
+      ],
+      "left": "#2D6BFF",
+      "right": "#FF7A2F",
+      "glyph_h": 154,
+      "f0": 985,
+      "f1": 1055
+    },
+    {
+      "key": "LY_S38_B",
+      "text": "一定能实证吧！",
+      "pos": [
+        960,
+        940
+      ],
+      "left": "#2D6BFF",
+      "right": "#FF7A2F",
+      "glyph_h": 154,
+      "f0": 985,
+      "f1": 1055
+    }
+  ],
+  "exit_bands": [
+    "#2D6BFF",
+    "#A8DCFF",
+    "#FF7A2F"
+  ],
+  "keyframes": {
+    "DS_A2_HEADHOLD": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245c4-ebec-7222-a70d-6384711afaf4\\exec-801c06e8-cdfb-43df-b3d0-e6c578e54f91.png",
+      "dst": "assets_norm/DS_A2_HEADHOLD.png",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "anchor": [
+        640,
+        1160
+      ],
+      "ink_h": 1000,
+      "halo": 16
+    },
+    "CL_A2_EXPLAIN": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245d1-39df-72b2-b1b6-1a8057259fa7\\exec-5b937fe2-872b-41b7-a88c-deb679d88b8e.png",
+      "dst": "assets_norm/CL_A2_EXPLAIN.png",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "anchor": [
+        640,
+        1160
+      ],
+      "ink_h": 1002,
+      "halo": 16
+    },
+    "DS_S35_STARE": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245c4-ebec-7222-a70d-6384711afaf4\\exec-287dc513-bed6-4f55-ae8a-5e146946f010.png",
+      "dst": "assets_norm/DS_S35_STARE.png",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "anchor": [
+        640,
+        1160
+      ],
+      "ink_h": 1045,
+      "halo": 16
+    },
+    "DS_B2_GRAPH_STAND": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245c4-ef82-7780-81a7-ed45945463f7\\exec-207ad1e1-f94d-4761-9045-dc80b5b0c23d.png",
+      "dst": "assets_norm/DS_B2_GRAPH_STAND.png",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "anchor": [
+        640,
+        1160
+      ],
+      "ink_h": 1045,
+      "halo": 16
+    },
+    "DS_CRY_CLOSED": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a241c8-4411-7210-87fb-4fa3baa8df29\\exec-e0f67259-5961-45d7-8aa1-edbf836b18e1.png",
+      "dst": "assets/special/step4/ds_cry_closed.png"
+    },
+    "DS_CRY_LOOKUP": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a241b9-fd8e-7a40-9c27-2921a233f338\\exec-8f142f4e-42fe-402d-a8c3-462305374b90.png",
+      "dst": "assets/special/step4/ds_cry_lookup.png"
+    },
+    "CL_HAND_REACH": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a241b9-fd8e-7a40-9c27-2921a233f338\\exec-a6c55282-3a3a-4e0d-ae32-4375cbf882ad.png",
+      "dst": "assets/special/step4/cl_hand_reach.png"
+    },
+    "SP_DUO_PULL_LEFT": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a241c8-4411-7210-87fb-4fa3baa8df29\\exec-529ac8ff-f140-4a9f-a1ca-0dbb032041e6.png",
+      "dst": "assets/special/step4/sp_duo_pull_left.png"
+    },
+    "DS_A2_DEADPAN": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a24582-5daa-76e3-b08c-8c3538c085e8\\exec-065fde65-9d2a-44af-ad11-618380600e96.png",
+      "dst": "assets_norm/DS_A2_DEADPAN.png",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "anchor": [
+        640,
+        1160
+      ],
+      "ink_h": 1045,
+      "halo": 16
+    },
+    "DS_B2_PEEK_TOP": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a24582-5daa-76e3-b08c-8c3538c085e8\\exec-28ba1ae7-7c6e-4f7d-9755-224ab1f3911c.png",
+      "dst": "assets/special/step4/ds_b2_peek_top.png",
+      "target_w": 290,
+      "anchor_mode": "bottom",
+      "halo": 16,
+      "pad": 0
+    },
+    "CL_B2_PEEK_TOP": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a24582-5daa-76e3-b08c-8c3538c085e8\\exec-73fbd9a1-0893-44a3-906a-3e7aba13f33c.png",
+      "dst": "assets/special/step4/cl_b2_peek_top.png",
+      "target_w": 290,
+      "anchor_mode": "bottom",
+      "halo": 16,
+      "pad": 0
+    },
+    "SP_B2_DRAG_HANDS_BACK": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245d1-39df-72b2-b1b6-1a8057259fa7\\exec-c17d7fa5-dcfe-4349-b8dc-1dd80591cb56.png",
+      "dst": "assets/special/step4/sp_b2_drag_hands_back.png",
+      "scale_abs": 28.0,
+      "anchor_mode": "center",
+      "halo": 18,
+      "pad": 10
+    },
+    "CL_B2_FALL_HEADFIRST": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245d1-39df-72b2-b1b6-1a8057259fa7\\exec-f8ff6571-aa3b-41a6-8858-b114fb1c8a11.png",
+      "dst": "assets/special/step4/cl_b2_fall_headfirst.png",
+      "scale_abs": 28.0,
+      "anchor_mode": "center",
+      "halo": 16,
+      "pad": 12
+    },
+    "DS_B2_FALL_UPSIDEDOWN": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a2458e-849d-7463-98a8-11109d89256f\\exec-2cbdabca-a584-4147-9b77-40dea990b396.png",
+      "dst": "assets/special/step4/ds_b2_fall_upsidedown.png",
+      "scale_abs": 28.0,
+      "anchor_mode": "center",
+      "halo": 16,
+      "pad": 12
+    },
+    "CL_CRY_CROUCH": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245d1-3ea0-7991-bb04-67d5b89f90f6\\exec-d7b21e96-7fe9-4267-b49c-8ada1d610b8b.png",
+      "dst": "assets/special/step4/cl_cry_crouch.png",
+      "target_h": 680,
+      "anchor_mode": "bottom",
+      "halo": 16,
+      "pad": 8
+    },
+    "CL_S38_CHEER_CU": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a245d1-3ea0-7991-bb04-67d5b89f90f6\\exec-2084d66b-1c14-48b1-b577-48f2c7b4f36f.png",
+      "dst": "assets/special/step4/cl_s38_cheer_cu.png",
+      "target_h": 980,
+      "anchor_mode": "bottom",
+      "halo": 16,
+      "pad": 0
+    },
+    "DS_S38_WIPETEAR_CU": {
+      "src": "<USER_HOME>\\.codex\\generated_images\\01a24582-614e-7e32-aff5-ad8108686103\\exec-c6984242-42ca-48ed-9bb7-f6b7b853f18f.png",
+      "dst": "assets/special/step4/ds_s38_wipetear_cu.png",
+      "target_h": 980,
+      "anchor_mode": "bottom",
+      "halo": 16,
+      "pad": 0
+    }
+  },
+  "blink": {
+    "f0": 899,
+    "f1": 909,
+    "pos": [
+      1120,
+      595
+    ],
+    "scale": 160,
+    "max_centre_px": 8,
+    "max_scale_pct": 4
+  },
+  "heart": {
+    "pos": [
+      960,
+      550
+    ],
+    "w": 680,
+    "h": 620,
+    "f0": 336,
+    "f1": 415,
+    "frames": 80
+  },
+  "compare_frames": [
+    2541,
+    2560,
+    2580,
+    2620,
+    2640,
+    2680,
+    2700,
+    2741,
+    2781,
+    2799,
+    2839,
+    2861,
+    2903,
+    2981,
+    3040,
+    3091,
+    3150,
+    3185,
+    3211,
+    3245,
+    3252,
+    3281,
+    3321,
+    3380,
+    3445,
+    3485,
+    3526,
+    3545,
+    3565,
+    3581
+  ],
+  "corners": {
+    "note": "v2.11 Seam 3 fix. The 1:44-1:45 seam is a hard cut: g2530 = Step 3A lf730, g2531 = Step 4 lf0. Step 4 now reuses the EXACT Step 3A plates (blue TL wedge + blue BR wedge + ORANGE Q. with a white halo) at the EXACT Step 3A screen position/scale, so crossing the seam is 0 px and 0 colour flip. The `q.` badge is emitted last, i.e. the very top layer of STEP4_STAGE_CAM, above the blue TL wedge.",
+    "f0": 0,
+    "f1": 96,
+    "out0": 94,
+    "out1": 97,
+    "plate_w": 440,
+    "plate_h": 300,
+    "tl": {
+      "key": "TRI_TL_BLUE",
+      "pos": [
+        220,
+        150
+      ],
+      "out": [
+        -260,
+        -190
+      ],
+      "color": "#2D6BFF",
+      "accent": "#A8DCFF"
+    },
+    "br": {
+      "key": "TRI_BR_BLUE",
+      "pos": [
+        1700,
+        930
+      ],
+      "out": [
+        2180,
+        1270
+      ],
+      "color": "#2D6BFF",
+      "accent": "#A8DCFF"
+    },
+    "q": {
+      "key": "L_QDOT",
+      "text": "Q.",
+      "pos": [
+        110,
+        82
+      ],
+      "out": [
+        -240,
+        -170
+      ],
+      "glyph_h": 760.0,
+      "halo": 18.0,
+      "fill": "#FF7A2F",
+      "scale_k": 0.22
+    },
+    "seam3": {
+      "step3a_slice": "out/slice_step3a_v2.mp4",
+      "step3a_lf": 730,
+      "step4_slice": "out/slice_step4_v2.mp4",
+      "step4_lf": 0,
+      "min_iou": 0.99,
+      "max_colour_delta": 3.0,
+      "max_mean_diff": 4.0,
+      "max_pct_gt8": 12.0
+    }
+  },
+  "s34_peek": {
+    "note": "v2.4 Fix 2. CL_S03_GLASS (spiral glasses, NO lab coat) hangs UPSIDE-DOWN into the top-right of the frame: rotated 176 deg about her own FEET anchor, so her head points down and her body is cut by the top edge. Position is computed by build_step4_assets.py from the measured face centroid (feet anchor -> face target) and stored in the manifest as s34_peek.pos.",
+    "sprite": "CL_S03_GLASS",
+    "rot": 176.0,
+    "scale": 98.0,
+    "face_target": [
+      1668,
+      320
+    ],
+    "pop": [
+      287,
+      291
+    ],
+    "drop": 470.0,
+    "sparkle": {
+      "pos": [
+        1424,
+        470
+      ],
+      "size": 42.0,
+      "color": "#FFD34A",
+      "f0": 291,
+      "f1": 335
+    }
+  },
+  "cry_drift": {
+    "note": "v2.4 Fix 5: ONE straight linear horizontal drift, zero oscillation / jitter / bob.",
+    "f0": 736,
+    "f1": 815,
+    "cl": {
+      "from": [
+        478,
+        930
+      ],
+      "to": [
+        500,
+        930
+      ]
+    },
+    "ds": {
+      "from": [
+        1288,
+        768
+      ],
+      "to": [
+        1310,
+        768
+      ]
+    }
+  },
+  "s38": {
+    "sprite": "SP_DUO_PULL_LEFT",
+    "full_scale": 0.495,
+    "cu_mul": 2.35,
+    "ink_center": [
+      960,
+      560
+    ],
+    "head_hint": [
+      960,
+      520
+    ],
+    "beats": [
+      {
+        "id": "B1_CL_CU",
+        "f0": 985,
+        "f1": 1005,
+        "head": "cl",
+        "drift": [
+          12,
+          0
+        ]
+      },
+      {
+        "id": "B2_DS_CU",
+        "f0": 1006,
+        "f1": 1026,
+        "head": "ds",
+        "drift": [
+          12,
+          0
+        ]
+      },
+      {
+        "id": "B3_DUO",
+        "f0": 1029,
+        "f1": 1059,
+        "head": null,
+        "drift": [
+          6,
+          -2
+        ]
+      }
+    ],
+    "fan": {
+      "color": "#FFE85C",
+      "color2": "#FFF07A",
+      "inner_mul": 0.7,
+      "slope": 0.354,
+      "b": 200.0,
+      "x0": -280.0,
+      "x1": 2200.0,
+      "keys": [
+        [
+          985,
+          290.0
+        ],
+        [
+          988,
+          316.0
+        ],
+        [
+          991,
+          342.0
+        ],
+        [
+          994,
+          368.0
+        ],
+        [
+          997,
+          394.0
+        ],
+        [
+          1000,
+          420.0
+        ],
+        [
+          1003,
+          441.4
+        ],
+        [
+          1006,
+          462.9
+        ],
+        [
+          1009,
+          484.3
+        ],
+        [
+          1012,
+          505.7
+        ],
+        [
+          1015,
+          527.5
+        ],
+        [
+          1018,
+          550.0
+        ],
+        [
+          1021,
+          572.5
+        ],
+        [
+          1024,
+          595.0
+        ],
+        [
+          1027,
+          670.0
+        ],
+        [
+          1030,
+          800.7
+        ],
+        [
+          1033,
+          832.9
+        ],
+        [
+          1036,
+          865.0
+        ],
+        [
+          1039,
+          867.0
+        ],
+        [
+          1042,
+          868.9
+        ],
+        [
+          1045,
+          870.9
+        ],
+        [
+          1048,
+          872.8
+        ],
+        [
+          1051,
+          874.8
+        ],
+        [
+          1054,
+          876.7
+        ],
+        [
+          1057,
+          878.7
+        ],
+        [
+          1059,
+          880
+        ]
+      ]
+    }
+  },
+  "audit_lf": {
+    "corners_in": [
+      10,
+      49,
+      89
+    ],
+    "corners_out": [
+      149
+    ],
+    "glass_peek": [
+      308
+    ],
+    "graph_flush": [
+      450
+    ],
+    "no_smoke": [
+      680
+    ],
+    "calm_drift": [
+      750,
+      790
+    ],
+    "s38": [
+      995,
+      1014,
+      1034,
+      1050
+    ]
+  }
+}

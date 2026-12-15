@@ -1,0 +1,1126 @@
+{
+  "meta": {
+    "slice": "chorus2_v2",
+    "ss": 2,
+    "ae_scale": 50.0,
+    "fps": 24,
+    "total_frames": 645,
+    "width": 1920,
+    "height": 1080,
+    "inset_rect": [
+      32,
+      32,
+      1888,
+      1048
+    ],
+    "bpm": 142.0,
+    "generated": "2026-12-06 21:56:36",
+    "font_sc": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+    "font_jp": "C:\\Windows\\Fonts\\NotoSansJP-VF.ttf",
+    "weight": 900,
+    "tb_style": "norainu hollow-outline (translucent interior + opaque ring + white halo)",
+    "hollow_check": [
+      {
+        "file": "tb_L02_TB_1_top.png",
+        "interior_alpha": 38,
+        "ring_px_at_2x": 17,
+        "ring_rgb": [
+          45,
+          107,
+          255
+        ],
+        "interior_median": 38.0,
+        "halo_peak_alpha": 249,
+        "opaque_px": 207669,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "file": "tb_L15_TB_TOUCH_bot.png",
+        "interior_alpha": 38,
+        "ring_px_at_2x": 17,
+        "ring_rgb": [
+          255,
+          122,
+          47
+        ],
+        "interior_median": 38.0,
+        "halo_peak_alpha": 249,
+        "opaque_px": 245910,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "png_count": 74,
+    "png_bytes": 6301187,
+    "pink_gate": {
+      "plates": 74,
+      "pink_px": 0,
+      "exempt_files": [
+        "cameo_cheer_gemini_a.png"
+      ],
+      "exempt_pink_px": 86945
+    }
+  },
+  "back_tb": {
+    "L02_TB_1": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L02_TB_1_top.png",
+        "w": 2031,
+        "h": 378,
+        "display_w": 1015.5,
+        "display_h": 189.0,
+        "scale": 50.0,
+        "text": "就算四目相对",
+        "ss_size": 331.3,
+        "glyph_h": 160.0,
+        "glyph_w": 986.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L02_TB_1_bot.png",
+        "w": 2369,
+        "h": 379,
+        "display_w": 1184.5,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "还是不够的温柔",
+        "ss_size": 331.3,
+        "glyph_h": 160.0,
+        "glyph_w": 1155.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      }
+    },
+    "L04_TB_2": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L04_TB_2_top.png",
+        "w": 2369,
+        "h": 378,
+        "display_w": 1184.5,
+        "display_h": 189.0,
+        "scale": 50.0,
+        "text": "现在 1 2 3 一起",
+        "ss_size": 330.5,
+        "glyph_h": 160.0,
+        "glyph_w": 1155.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L04_TB_2_bot.png",
+        "w": 1688,
+        "h": 379,
+        "display_w": 844.0,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "验证给你看",
+        "ss_size": 330.5,
+        "glyph_h": 160.5,
+        "glyph_w": 814.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      }
+    },
+    "L05_TB_Q": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L05_TB_Q_top.png",
+        "w": 2741,
+        "h": 379,
+        "display_w": 1370.5,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "用Token编织出的",
+        "ss_size": 331.3,
+        "glyph_h": 160.0,
+        "glyph_w": 1341.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L05_TB_Q_bot.png",
+        "w": 1439,
+        "h": 379,
+        "display_w": 719.5,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "Question",
+        "ss_size": 307.2,
+        "glyph_h": 159.5,
+        "glyph_w": 689.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      }
+    },
+    "L06_TB_A": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L06_TB_A_top.png",
+        "w": 2663,
+        "h": 379,
+        "display_w": 1331.5,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "用心跳拉满输出的",
+        "ss_size": 328.1,
+        "glyph_h": 160.5,
+        "glyph_w": 1301.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L06_TB_A_bot.png",
+        "w": 1659,
+        "h": 380,
+        "display_w": 829.5,
+        "display_h": 190.0,
+        "scale": 50.0,
+        "text": "Answer",
+        "ss_size": 422.4,
+        "glyph_h": 160.0,
+        "glyph_w": 800.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      }
+    },
+    "L07_TB_UNC": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L07_TB_UNC_top.png",
+        "w": 2039,
+        "h": 378,
+        "display_w": 1019.5,
+        "display_h": 189.0,
+        "scale": 50.0,
+        "text": "怎么采样都是",
+        "ss_size": 332.9,
+        "glyph_h": 160.0,
+        "glyph_w": 990.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L07_TB_UNC_bot.png",
+        "w": 1366,
+        "h": 379,
+        "display_w": 683.0,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "不确定性",
+        "ss_size": 331.3,
+        "glyph_h": 160.0,
+        "glyph_w": 654.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      }
+    },
+    "L10_TB_CLOUD": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L10_TB_CLOUD_top.png",
+        "w": 1999,
+        "h": 378,
+        "display_w": 999.5,
+        "display_h": 189.0,
+        "scale": 50.0,
+        "text": "就算飘到云端",
+        "ss_size": 326.5,
+        "glyph_h": 159.5,
+        "glyph_w": 970.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L10_TB_CLOUD_bot.png",
+        "w": 2680,
+        "h": 380,
+        "display_w": 1340.0,
+        "display_h": 190.0,
+        "scale": 50.0,
+        "text": "连那份因果关系也",
+        "ss_size": 328.9,
+        "glyph_h": 160.5,
+        "glyph_w": 1311.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      }
+    },
+    "L12_TB_BUG": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L12_TB_BUG_top.png",
+        "w": 3067,
+        "h": 379,
+        "display_w": 1533.5,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "现在连隐藏维度 XYZ",
+        "ss_size": 328.9,
+        "glyph_h": 160.0,
+        "glyph_w": 1504.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L12_TB_BUG_bot.png",
+        "w": 2019,
+        "h": 378,
+        "display_w": 1009.5,
+        "display_h": 189.0,
+        "scale": 50.0,
+        "text": "都好像算懂了",
+        "ss_size": 331.3,
+        "glyph_h": 160.0,
+        "glyph_w": 979.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      }
+    },
+    "L13_TB_EULER": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L13_TB_EULER_top.png",
+        "w": 2388,
+        "h": 380,
+        "display_w": 1194.0,
+        "display_h": 190.0,
+        "scale": 50.0,
+        "text": "让我确认一下吧",
+        "ss_size": 335.4,
+        "glyph_h": 160.0,
+        "glyph_w": 1164.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L13_TB_EULER_bot.png",
+        "w": 1765,
+        "h": 378,
+        "display_w": 882.5,
+        "display_h": 189.0,
+        "scale": 50.0,
+        "text": "毕达哥拉斯！",
+        "ss_size": 321.1,
+        "glyph_h": 160.0,
+        "glyph_w": 852.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      }
+    },
+    "L14_TB_FERM": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L14_TB_FERM_top.png",
+        "w": 2361,
+        "h": 379,
+        "display_w": 1180.5,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "让答案更确切吧",
+        "ss_size": 331.3,
+        "glyph_h": 160.5,
+        "glyph_w": 1150.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L14_TB_FERM_bot.png",
+        "w": 844,
+        "h": 379,
+        "display_w": 422.0,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "黎曼！",
+        "ss_size": 336.2,
+        "glyph_h": 160.5,
+        "glyph_w": 392.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#2D6BFF"
+        }
+      }
+    },
+    "L15_TB_TOUCH": {
+      "top": {
+        "file": "v2/chorus2_assets/tb_L15_TB_TOUCH_top.png",
+        "w": 3336,
+        "h": 379,
+        "display_w": 1668.0,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "这份早已预见的可变性",
+        "ss_size": 328.9,
+        "glyph_h": 160.0,
+        "glyph_w": 1639.0,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      },
+      "bot": {
+        "file": "v2/chorus2_assets/tb_L15_TB_TOUCH_bot.png",
+        "w": 2366,
+        "h": 379,
+        "display_w": 1183.0,
+        "display_h": 189.5,
+        "scale": 50.0,
+        "text": "此刻试着去触碰",
+        "ss_size": 332.1,
+        "glyph_h": 160.5,
+        "glyph_w": 1153.5,
+        "hollow": {
+          "ring_px": 18,
+          "halo_px": 26,
+          "fill_alpha": 38,
+          "halo_alpha": 215,
+          "stroke": "#FF7A2F"
+        }
+      }
+    }
+  },
+  "hooks": {
+    "L01_HOOK_TL1": {
+      "letters": [
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_00_u0054.png",
+          "w": 176,
+          "h": 210,
+          "display_w": 88.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "T",
+          "idx": 0,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_01_u0075.png",
+          "w": 193,
+          "h": 210,
+          "display_w": 96.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "u",
+          "idx": 1,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_02_u0072.png",
+          "w": 160,
+          "h": 210,
+          "display_w": 80.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "r",
+          "idx": 2,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_03_u0069.png",
+          "w": 91,
+          "h": 211,
+          "display_w": 45.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "i",
+          "idx": 3,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_04_u006e.png",
+          "w": 193,
+          "h": 210,
+          "display_w": 96.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "n",
+          "idx": 4,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_05_u0067.png",
+          "w": 161,
+          "h": 211,
+          "display_w": 80.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "g",
+          "idx": 5,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_06_u004c.png",
+          "w": 152,
+          "h": 210,
+          "display_w": 76.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "L",
+          "idx": 6,
+          "gap_before": true
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_07_u006f.png",
+          "w": 200,
+          "h": 210,
+          "display_w": 100.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "o",
+          "idx": 7,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_08_u0076.png",
+          "w": 215,
+          "h": 210,
+          "display_w": 107.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "v",
+          "idx": 8,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L01_HOOK_TL1_09_u0065.png",
+          "w": 188,
+          "h": 209,
+          "display_w": 94.0,
+          "display_h": 104.5,
+          "scale": 50.0,
+          "char": "e",
+          "idx": 9,
+          "gap_before": false
+        }
+      ],
+      "palette": "orange_blue",
+      "stroke": "#FF7A2F",
+      "lf0": 4,
+      "lf1": 32,
+      "snap_lf": 20
+    },
+    "L03_HOOK_WIL": {
+      "letters": [
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_00_u0057.png",
+          "w": 245,
+          "h": 211,
+          "display_w": 122.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "W",
+          "idx": 0,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_01_u0068.png",
+          "w": 156,
+          "h": 210,
+          "display_w": 78.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "h",
+          "idx": 1,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_02_u0061.png",
+          "w": 183,
+          "h": 210,
+          "display_w": 91.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "a",
+          "idx": 2,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_03_u0074.png",
+          "w": 141,
+          "h": 210,
+          "display_w": 70.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "t",
+          "idx": 3,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_04_u0069.png",
+          "w": 91,
+          "h": 211,
+          "display_w": 45.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "i",
+          "idx": 4,
+          "gap_before": true
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_05_u0073.png",
+          "w": 173,
+          "h": 210,
+          "display_w": 86.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "s",
+          "idx": 5,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_06_u004c.png",
+          "w": 152,
+          "h": 210,
+          "display_w": 76.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "L",
+          "idx": 6,
+          "gap_before": true
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_07_u006f.png",
+          "w": 200,
+          "h": 210,
+          "display_w": 100.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "o",
+          "idx": 7,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_08_u0076.png",
+          "w": 215,
+          "h": 210,
+          "display_w": 107.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "v",
+          "idx": 8,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L03_HOOK_WIL_09_u0065.png",
+          "w": 188,
+          "h": 209,
+          "display_w": 94.0,
+          "display_h": 104.5,
+          "scale": 50.0,
+          "char": "e",
+          "idx": 9,
+          "gap_before": false
+        }
+      ],
+      "palette": "blue_orange",
+      "stroke": "#2D6BFF",
+      "lf0": 87,
+      "lf1": 114,
+      "snap_lf": 103
+    },
+    "L09_HOOK_TL2": {
+      "letters": [
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_00_u0054.png",
+          "w": 176,
+          "h": 210,
+          "display_w": 88.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "T",
+          "idx": 0,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_01_u0075.png",
+          "w": 193,
+          "h": 210,
+          "display_w": 96.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "u",
+          "idx": 1,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_02_u0072.png",
+          "w": 160,
+          "h": 210,
+          "display_w": 80.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "r",
+          "idx": 2,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_03_u0069.png",
+          "w": 91,
+          "h": 211,
+          "display_w": 45.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "i",
+          "idx": 3,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_04_u006e.png",
+          "w": 193,
+          "h": 210,
+          "display_w": 96.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "n",
+          "idx": 4,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_05_u0067.png",
+          "w": 161,
+          "h": 211,
+          "display_w": 80.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "g",
+          "idx": 5,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_06_u004c.png",
+          "w": 152,
+          "h": 210,
+          "display_w": 76.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "L",
+          "idx": 6,
+          "gap_before": true
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_07_u006f.png",
+          "w": 200,
+          "h": 210,
+          "display_w": 100.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "o",
+          "idx": 7,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_08_u0076.png",
+          "w": 215,
+          "h": 210,
+          "display_w": 107.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "v",
+          "idx": 8,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L09_HOOK_TL2_09_u0065.png",
+          "w": 188,
+          "h": 209,
+          "display_w": 94.0,
+          "display_h": 104.5,
+          "scale": 50.0,
+          "char": "e",
+          "idx": 9,
+          "gap_before": false
+        }
+      ],
+      "palette": "orange_blue",
+      "stroke": "#FF7A2F",
+      "lf0": 329,
+      "lf1": 359,
+      "snap_lf": 345
+    },
+    "L11_HOOK_FL": {
+      "letters": [
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_00_u0046.png",
+          "w": 154,
+          "h": 210,
+          "display_w": 77.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "F",
+          "idx": 0,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_01_u0061.png",
+          "w": 183,
+          "h": 210,
+          "display_w": 91.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "a",
+          "idx": 1,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_02_u006c.png",
+          "w": 102,
+          "h": 210,
+          "display_w": 51.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "l",
+          "idx": 2,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_03_u006c.png",
+          "w": 102,
+          "h": 210,
+          "display_w": 51.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "l",
+          "idx": 3,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_04_u0069.png",
+          "w": 91,
+          "h": 211,
+          "display_w": 45.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "i",
+          "idx": 4,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_05_u006e.png",
+          "w": 193,
+          "h": 210,
+          "display_w": 96.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "n",
+          "idx": 5,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_06_u0067.png",
+          "w": 161,
+          "h": 211,
+          "display_w": 80.5,
+          "display_h": 105.5,
+          "scale": 50.0,
+          "char": "g",
+          "idx": 6,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_07_u004c.png",
+          "w": 152,
+          "h": 210,
+          "display_w": 76.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "L",
+          "idx": 7,
+          "gap_before": true
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_08_u006f.png",
+          "w": 200,
+          "h": 210,
+          "display_w": 100.0,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "o",
+          "idx": 8,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_09_u0076.png",
+          "w": 215,
+          "h": 210,
+          "display_w": 107.5,
+          "display_h": 105.0,
+          "scale": 50.0,
+          "char": "v",
+          "idx": 9,
+          "gap_before": false
+        },
+        {
+          "file": "v2/chorus2_assets/hook_L11_HOOK_FL_10_u0065.png",
+          "w": 188,
+          "h": 209,
+          "display_w": 94.0,
+          "display_h": 104.5,
+          "scale": 50.0,
+          "char": "e",
+          "idx": 10,
+          "gap_before": false
+        }
+      ],
+      "palette": "blue_orange2",
+      "stroke": "#2D6BFF",
+      "lf0": 410,
+      "lf1": 431,
+      "snap_lf": 426
+    }
+  },
+  "bpm": {
+    "mid_h": {
+      "file": "v2/chorus2_assets/bpm_mid_h.png",
+      "w": 1566,
+      "h": 349,
+      "display_w": 783.0,
+      "display_h": 174.5,
+      "scale": 50.0
+    },
+    "mid_v": {
+      "file": "v2/chorus2_assets/bpm_mid_v.png",
+      "w": 207,
+      "h": 1303,
+      "display_w": 103.5,
+      "display_h": 651.5,
+      "scale": 50.0
+    },
+    "letters": [
+      {
+        "file": "v2/chorus2_assets/bpm_B.png",
+        "w": 369,
+        "h": 447,
+        "display_w": 184.5,
+        "display_h": 223.5,
+        "scale": 50.0,
+        "char": "B"
+      },
+      {
+        "file": "v2/chorus2_assets/bpm_P.png",
+        "w": 364,
+        "h": 447,
+        "display_w": 182.0,
+        "display_h": 223.5,
+        "scale": 50.0,
+        "char": "P"
+      },
+      {
+        "file": "v2/chorus2_assets/bpm_M.png",
+        "w": 430,
+        "h": 447,
+        "display_w": 215.0,
+        "display_h": 223.5,
+        "scale": 50.0,
+        "char": "M"
+      }
+    ]
+  },
+  "props": {
+    "PROP_Q": {
+      "file": "v2/chorus2_assets/cameo_cheer_gemini_a.png",
+      "w": 722,
+      "h": 726,
+      "display_w": 361.0,
+      "display_h": 363.0,
+      "scale": 62.0,
+      "side": "left",
+      "yb": 1147,
+      "x": 240,
+      "lf0": 192,
+      "lf1": 216,
+      "pink_before": 86945,
+      "pink_after": 86945,
+      "pink_exempt": "canonical Gemini chibi art (eyes / hair magenta) - same exemption as the Outro"
+    },
+    "PROP_Q_SHOUT": {
+      "file": "v2/chorus2_assets/shout_cheer_gemini_a.png",
+      "w": 855,
+      "h": 192,
+      "display_w": 427.5,
+      "display_h": 96.0,
+      "scale": 50.0,
+      "shout": true,
+      "text": "\\ Question! /",
+      "accent": "#2D6BFF",
+      "dx": 135,
+      "dy": -485,
+      "rot": 14.0,
+      "glyph_h": 66.0,
+      "glyph_w": 397.5,
+      "max_w": 720.0,
+      "style": "Outro \\ 证明吧！ / callout: #FFFFFF fill + #2D6BFF stroke 7 px + #FFFFFF rim 6 px"
+    },
+    "PROP_A": {
+      "file": "v2/chorus2_assets/cameo_cheer_chatgpt_a.png",
+      "w": 659,
+      "h": 711,
+      "display_w": 329.5,
+      "display_h": 355.5,
+      "scale": 62.0,
+      "side": "right",
+      "yb": 1142,
+      "x": 1680,
+      "lf0": 234,
+      "lf1": 258,
+      "pink_before": 4515,
+      "pink_after": 0
+    },
+    "PROP_A_SHOUT": {
+      "file": "v2/chorus2_assets/shout_cheer_chatgpt_a.png",
+      "w": 779,
+      "h": 192,
+      "display_w": 389.5,
+      "display_h": 96.0,
+      "scale": 50.0,
+      "shout": true,
+      "text": "\\ Answer! /",
+      "accent": "#FF7A2F",
+      "dx": -135,
+      "dy": -485,
+      "rot": -14.0,
+      "glyph_h": 66.0,
+      "glyph_w": 359.5,
+      "max_w": 720.0,
+      "style": "Outro \\ 证明吧！ / callout: #FFFFFF fill + #FF7A2F stroke 7 px + #FFFFFF rim 6 px"
+    },
+    "PROP_PYTH": {
+      "file": "v2/chorus2_assets/cameo_pythagoras.png",
+      "w": 1164,
+      "h": 1165,
+      "display_w": 582.0,
+      "display_h": 582.5,
+      "scale": 52.0,
+      "side": "left",
+      "yb": 1166,
+      "x": 245,
+      "lf0": 517,
+      "lf1": 541,
+      "pink_before": 0,
+      "pink_after": 0
+    },
+    "PROP_RIEM": {
+      "file": "v2/chorus2_assets/cameo_riemann.png",
+      "w": 1122,
+      "h": 1130,
+      "display_w": 561.0,
+      "display_h": 565.0,
+      "scale": 52.0,
+      "side": "right",
+      "yb": 1163,
+      "x": 1675,
+      "lf0": 559,
+      "lf1": 583,
+      "pink_before": 0,
+      "pink_after": 0
+    },
+    "HEART_BLUE": {
+      "file": "v2/chorus2_assets/heart_blue.png",
+      "w": 305,
+      "h": 276,
+      "display_w": 152.5,
+      "display_h": 138.0,
+      "scale": 50.0
+    },
+    "HEART_ORANGE": {
+      "file": "v2/chorus2_assets/heart_orange.png",
+      "w": 305,
+      "h": 276,
+      "display_w": 152.5,
+      "display_h": 138.0,
+      "scale": 50.0
+    }
+  }
+}

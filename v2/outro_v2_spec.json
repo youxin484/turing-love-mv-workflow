@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "slice_name": "outro_v2_1",
+    "fps": 24,
+    "bpm": 142.0,
+    "global_f0": 4566,
+    "global_f1": 5298,
+    "total_frames": 733,
+    "duration": 30.541667,
+    "audio_start": 190.25,
+    "width": 1920,
+    "height": 1080,
+    "source": "source/turing_love_orig.mp4 g=4566..5298 + source/audio.wav ss=190.25",
+    "palette_rule": "Rule #7 - Blue #2D6BFF x Orange #FF7A2F, ZERO PINK",
+    "costume_rule": "Rule #8 - ZERO white lab coat on any chibi Claude sprite",
+    "cameo_rule": "v2.12 - ONE engine for all 10 cameos: bottom-centre anchor [w/2, h] pinned 24 px under the 1080 edge, tilt 26 -> 12 -> 14 (hold) -> 28, 7f pop-out + 13f solid hold + 4f fast tilted retract, motionBlur OFF (100 % solid, never a blurry streak)",
+    "cameo_solid_rule": "v2.12 - ZERO hollow Q / A: every cameo plate is a SOLID full-colour Gemini / ChatGPT / Euler / Fermat / Pythagoras / Riemann sprite (center_transparent_pct == 0.0 %)",
+    "callout_rule": "v2.13 - CALLOUT_O / CALLOUT_B lifted to y 615 (clear above the enlarged cameos), rank 75 (ABOVE CAMEO 70, below BOOM 80), left rot +14.0 (clockwise) / right rot -14.0 (counter-clockwise) = 100 % parallel to the two bottom-corner cameo lean angles, pop lf0+1..lf0+7 and 4f retract synced to the cameos",
+    "chalk_rule": "v2.13 - vertical credits DeepSeek娘 (sapphire) / Claude娘 (orange) built from ONE FIXED font size per column (capital S/D/C ink == 42 / 46 px display, S/e ink ratio 1.29 >= 1.25) so the capitals read UNAMBIGUOUSLY uppercase; 图灵之爱 title untouched; wider ♥ × 🧪 symbols (312 / 316 px centre to centre)"
+  },
+  "palette": {
+    "blue": "#2D6BFF",
+    "blue_light": "#47B5FF",
+    "orange": "#FF7A2F",
+    "orange_deep": "#D94E00",
+    "orange_light": "#FF9F43",
+    "white": "#FFFFFF",
+    "ink": "#1E1A2E",
+    "gold": "#FFD34A"
+  },
+  "board": {
+    "pos": [
+      960,
+      512
+    ],
+    "scale": 58.0,
+    "lf0": 330,
+    "lf1": 732,
+    "w": 1440,
+    "h": 880
+  },
+  "giant": {
+    "text": "证明吧！",
+    "glyph_h": 420
+  },
+  "giant_keys": [
+    {
+      "plate": "PROOF_O",
+      "lf0": 0,
+      "lf1": 45,
+      "pos": [
+        960,
+        600
+      ],
+      "scale": 50.0
+    },
+    {
+      "plate": "PROOF_B",
+      "lf0": 84,
+      "lf1": 129,
+      "pos": [
+        960,
+        600
+      ],
+      "scale": 50.0
+    },
+    {
+      "plate": "PROOF_BO",
+      "lf0": 170,
+      "lf1": 205,
+      "pos": [
+        960,
+        600
+      ],
+      "scale": 50.0
+    },
+    {
+      "plate": "PROOF_OB",
+      "lf0": 250,
+      "lf1": 279,
+      "pos": [
+        960,
+        600
+      ],
+      "scale": 48.0
+    }
+  ],
+  "lyrics": [
+    {
+      "key": "LY_B1",
+      "text": "为了绝不出现幻觉",
+      "glyph_h": 150,
+      "stroke": "#FF7A2F",
+      "fill": "#FFE7D8",
+      "lf0": 46,
+      "lf1": 83,
+      "pos": [
+        960,
+        152
+      ],
+      "voice": "Claude"
+    },
+    {
+      "key": "LY_B2",
+      "text": "把这份感情全量载入",
+      "glyph_h": 150,
+      "stroke": "#2D6BFF",
+      "fill": "#D6E4FF",
+      "lf0": 126,
+      "lf1": 169,
+      "pos": [
+        960,
+        152
+      ],
+      "voice": "DeepSeek"
+    },
+    {
+      "key": "LY_B3",
+      "text": "如果存在标准答案",
+      "glyph_h": 150,
+      "stroke": [
+        "#2D6BFF",
+        "#FF7A2F"
+      ],
+      "fill": [
+        "#D6E4FF",
+        "#FFD9BE"
+      ],
+      "lf0": 206,
+      "lf1": 249,
+      "pos": [
+        960,
+        152
+      ],
+      "voice": "duet"
+    },
+    {
+      "key": "LY_B4",
+      "text": "简单的 Q.E.D.",
+      "glyph_h": 150,
+      "stroke": [
+        "#FF7A2F",
+        "#2D6BFF"
+      ],
+      "fill": [
+        "#FFD9BE",
+        "#D6E4FF"
+      ],
+      "lf0": 290,
+      "lf1": 329,
+      "pos": [
+        960,
+        152
+      ],
+      "voice": "duet"
+    }
+  ],
+  "callouts": [
+    {
+      "plate": "CALLOUT_O",
+      "lf0": 8,
+      "lf1": 44,
+      "left": [
+        285,
+        615,
+        14.0
+      ],
+      "right": [
+        1635,
+        615,
+        -14.0
+      ]
+    },
+    {
+      "plate": "CALLOUT_B",
+      "lf0": 92,
+      "lf1": 128,
+      "left": [
+        285,
+        615,
+        14.0
+      ],
+      "right": [
+        1635,
+        615,
+        -14.0
+      ]
+    },
+    {
+      "plate": "CALLOUT_B",
+      "lf0": 174,
+      "lf1": 205,
+      "left": [
+        285,
+        615,
+        14.0
+      ],
+      "right": [
+        1635,
+        615,
+        -14.0
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "key": "B1_CL",
+      "sprite": "CL_A2_EXPLAIN",
+      "pos": [
+        972,
+        1521
+      ],
+      "scale": 150.0,
+      "lf0": 0,
+      "lf1": 83,
+      "bounce": true
+    },
+    {
+      "key": "B2_DS",
+      "sprite": "DS_Q01_WINK",
+      "pos": [
+        963,
+        1640
+      ],
+      "scale": 154.0,
+      "lf0": 84,
+      "lf1": 169,
+      "bounce": true
+    },
+    {
+      "key": "B3_DS",
+      "sprite": "DS_Q01_WINK",
+      "pos": [
+        660,
+        1371
+      ],
+      "scale": 108.0,
+      "lf0": 170,
+      "lf1": 249,
+      "bounce": true
+    },
+    {
+      "key": "B3_CL",
+      "sprite": "CL_A2_EXPLAIN",
+      "pos": [
+        1330,
+        1331
+      ],
+      "scale": 108.0,
+      "lf0": 170,
+      "lf1": 249,
+      "bounce": true
+    },
+    {
+      "key": "B4_DS",
+      "sprite": "DS_Q01_WINK",
+      "pos": [
+        660,
+        1371
+      ],
+      "scale": 108.0,
+      "lf0": 250,
+      "lf1": 289,
+      "bounce": true
+    },
+    {
+      "key": "B4_CL",
+      "sprite": "CL_A2_EXPLAIN",
+      "pos": [
+        1330,
+        1331
+      ],
+      "scale": 108.0,
+      "lf0": 250,
+      "lf1": 289,
+      "bounce": true
+    },
+    {
+      "key": "B4_DS_OPEN",
+      "sprite": "DS_Q02_OPEN_V",
+      "pos": [
+        660,
+        1371
+      ],
+      "scale": 108.0,
+      "lf0": 290,
+      "lf1": 329,
+      "bounce": true
+    },
+    {
+      "key": "B4_CL_OPEN",
+      "sprite": "CL_Q02_OPEN_V",
+      "pos": [
+        1330,
+        1331
+      ],
+      "scale": 108.0,
+      "lf0": 290,
+      "lf1": 329,
+      "bounce": true
+    },
+    {
+      "key": "B2A_DS",
+      "sprite": "DS_A2_DEADPAN",
+      "pos": [
+        438,
+        1300
+      ],
+      "scale": 102.0,
+      "lf0": 350,
+      "lf1": 409,
+      "bounce": true
+    },
+    {
+      "key": "B2A_CL",
+      "sprite": "CL_A2_EXPLAIN",
+      "pos": [
+        1392,
+        1254
+      ],
+      "scale": 105.0,
+      "lf0": 350,
+      "lf1": 409,
+      "bounce": true
+    },
+    {
+      "key": "B2B_DS",
+      "sprite": "DS_S01_SIT",
+      "pos": [
+        180,
+        1646
+      ],
+      "scale": 136.0,
+      "lf0": 416,
+      "lf1": 489,
+      "bounce": true
+    },
+    {
+      "key": "B2B_CL",
+      "sprite": "CL_S04_HANG",
+      "pos": [
+        1465,
+        -700
+      ],
+      "scale": 145.0,
+      "lf0": 416,
+      "lf1": 489,
+      "bounce": true
+    },
+    {
+      "key": "B2D_DS",
+      "sprite": "DS_Q01_WINK",
+      "pos": [
+        570,
+        1293
+      ],
+      "scale": 104.0,
+      "lf0": 530,
+      "lf1": 627,
+      "bounce": true
+    },
+    {
+      "key": "B2D_CL",
+      "sprite": "CL_A2_EXPLAIN",
+      "pos": [
+        1300,
+        1247
+      ],
+      "scale": 104.0,
+      "lf0": 530,
+      "lf1": 627,
+      "bounce": true
+    },
+    {
+      "key": "B2D_DS_OPEN",
+      "sprite": "DS_Q02_OPEN_V",
+      "pos": [
+        570,
+        1293
+      ],
+      "scale": 104.0,
+      "lf0": 628,
+      "lf1": 732,
+      "bounce": true
+    },
+    {
+      "key": "B2D_CL_OPEN",
+      "sprite": "CL_Q02_OPEN_V",
+      "pos": [
+        1300,
+        1247
+      ],
+      "scale": 104.0,
+      "lf0": 628,
+      "lf1": 732,
+      "bounce": true
+    }
+  ],
+  "iris": {
+    "sprites": [
+      "B2D_DS_OPEN",
+      "B2D_CL_OPEN"
+    ],
+    "face_sprite_keys": {
+      "ds": "DS_Q02_OPEN_V",
+      "cl": "CL_Q02_OPEN_V"
+    },
+    "r_keys": [
+      [
+        0,
+        1350
+      ],
+      [
+        662,
+        1350
+      ],
+      [
+        670,
+        460
+      ],
+      [
+        680,
+        195
+      ],
+      [
+        692,
+        195
+      ],
+      [
+        700,
+        125
+      ],
+      [
+        708,
+        0
+      ],
+      [
+        732,
+        0
+      ]
+    ],
+    "hold_black": [
+      708,
+      732
+    ],
+    "orig_sync_g": {
+      "5228": 1350,
+      "5236": 460,
+      "5246": 195,
+      "5256": 195,
+      "5266": 125,
+      "5274": 0
+    },
+    "note": "native AE vector ALPHA_INVERTED track matte: white shape layer, 2 ellipse groups at the two measured face centres, Size animated [2r,2r]; radius curve matched frame-for-frame to source/turing_love_orig.mp4 f=5236/5246/5256/5266/5274"
+  },
+  "hero_hearts": [
+    {
+      "plate": "HERO_HEART",
+      "f0": 296,
+      "f1": 322,
+      "peak": [
+        306,
+        314
+      ],
+      "pos": [
+        960,
+        588
+      ],
+      "scale": 50.0,
+      "burst": 140.0,
+      "orig_g": [
+        4862,
+        4888
+      ]
+    },
+    {
+      "plate": "HERO_HEART",
+      "f0": 630,
+      "f1": 656,
+      "peak": [
+        638,
+        646
+      ],
+      "pos": [
+        935,
+        556
+      ],
+      "scale": 50.0,
+      "burst": 140.0,
+      "orig_g": [
+        5196,
+        5222
+      ]
+    }
+  ],
+  "cameos": [
+    {
+      "plate": "CHEER_GEMINI",
+      "x": 240,
+      "tilt": 14,
+      "scale": 64.0,
+      "lf0": 8,
+      "lf1": 44
+    },
+    {
+      "plate": "CHEER_CHATGPT",
+      "x": 1680,
+      "tilt": -14,
+      "scale": 64.0,
+      "lf0": 8,
+      "lf1": 44
+    },
+    {
+      "plate": "CAMEO_EULER",
+      "x": 250,
+      "tilt": 14,
+      "scale": 52.0,
+      "lf0": 92,
+      "lf1": 128
+    },
+    {
+      "plate": "CAMEO_FERMAT",
+      "x": 1670,
+      "tilt": -14,
+      "scale": 52.0,
+      "lf0": 92,
+      "lf1": 128
+    },
+    {
+      "plate": "CHEER_GEMINI",
+      "x": 240,
+      "tilt": 14,
+      "scale": 64.0,
+      "lf0": 174,
+      "lf1": 205
+    },
+    {
+      "plate": "CHEER_CHATGPT",
+      "x": 1680,
+      "tilt": -14,
+      "scale": 64.0,
+      "lf0": 174,
+      "lf1": 205
+    },
+    {
+      "plate": "CAMEO_PYTH",
+      "x": 475,
+      "tilt": 14,
+      "scale": 44.0,
+      "lf0": 254,
+      "lf1": 279
+    },
+    {
+      "plate": "CAMEO_RIEM",
+      "x": 1445,
+      "tilt": -14,
+      "scale": 44.0,
+      "lf0": 254,
+      "lf1": 279
+    },
+    {
+      "plate": "CHEER_GEMINI",
+      "x": 195,
+      "tilt": 14,
+      "scale": 62.0,
+      "lf0": 252,
+      "lf1": 279
+    },
+    {
+      "plate": "CHEER_CHATGPT",
+      "x": 1725,
+      "tilt": -14,
+      "scale": 62.0,
+      "lf0": 252,
+      "lf1": 279
+    }
+  ],
+  "cameo_geom": {
+    "edge_over": 14.0,
+    "pop_frames": 7,
+    "pop_out": 4,
+    "anchor": "bottom-centre [a.w/2, a.h]",
+    "note": "v2.13 - ONE engine for all 10 Outro corner cameos: cy = ceil(1080 + (w*scale/2)*sin(14) + 14) is computed PER CAMEO, so the highest (uplifted) rotated bottom corner always lands at 1094 -> 0.0 px white gap above y = 1080 on BOTH rotated bottom corners; 7f pop -> 13f solid hold -> 4f fast tilted retract, motionBlur OFF"
+  },
+  "booms": [
+    {
+      "f0": 280,
+      "f1": 295,
+      "spots": [
+        [
+          713,
+          469,
+          100.0,
+          "ds"
+        ],
+        [
+          1238,
+          432,
+          100.0,
+          "cl"
+        ]
+      ]
+    },
+    {
+      "f0": 440,
+      "f1": 468,
+      "spots": [
+        [
+          330,
+          640,
+          118.0,
+          "ds"
+        ],
+        [
+          1350,
+          300,
+          118.0,
+          "cl"
+        ]
+      ]
+    },
+    {
+      "f0": 610,
+      "f1": 628,
+      "spots": [
+        [
+          596,
+          568,
+          100.0,
+          "ds"
+        ],
+        [
+          1219,
+          540,
+          100.0,
+          "cl"
+        ]
+      ]
+    }
+  ],
+  "bursts": [
+    {
+      "f0": 298,
+      "f1": 322,
+      "cx": 960,
+      "cy": 610,
+      "n": 11,
+      "r0": 150,
+      "r1": 430,
+      "s0": 22.0,
+      "s1": 44.0,
+      "spin": 120,
+      "spark": 8,
+      "fan": [
+        -168,
+        -12
+      ]
+    },
+    {
+      "f0": 628,
+      "f1": 669,
+      "cx": 960,
+      "cy": 600,
+      "n": 13,
+      "r0": 160,
+      "r1": 470,
+      "s0": 22.0,
+      "s1": 46.0,
+      "spin": 140,
+      "spark": 10,
+      "fan": [
+        -172,
+        -8
+      ]
+    }
+  ],
+  "chalk": {
+    "title": [
+      {
+        "plate": "CHALK_TITLE",
+        "pos": [
+          992,
+          482
+        ],
+        "scale": 50.0,
+        "lf0": 330,
+        "lf1": 489,
+        "reveal": [
+          330,
+          362
+        ],
+        "text": "图灵之爱",
+        "note": "ONE bold vertical Chinese column, geometry measured off the original MV's チューリングラブ (f=4950: x 920..1063, y 86..879)"
+      }
+    ],
+    "credits": [
+      {
+        "plate": "CHALK_V_L",
+        "pos": [
+          825,
+          315
+        ],
+        "scale": 50.0,
+        "lf0": 336,
+        "lf1": 489,
+        "text": "DeepSeek娘"
+      },
+      {
+        "plate": "CHALK_V_R",
+        "pos": [
+          1150,
+          645
+        ],
+        "scale": 50.0,
+        "lf0": 342,
+        "lf1": 489,
+        "text": "Claude娘"
+      }
+    ],
+    "symbols": [
+      {
+        "plate": "CHALK_HEART",
+        "lf": 486,
+        "pos": [
+          648,
+          470
+        ],
+        "scale": 34.0
+      },
+      {
+        "plate": "CHALK_X",
+        "lf": 496,
+        "pos": [
+          960,
+          470
+        ],
+        "scale": 30.0
+      },
+      {
+        "plate": "CHALK_FLASK",
+        "lf": 506,
+        "pos": [
+          1276,
+          470
+        ],
+        "scale": 38.0
+      }
+    ]
+  },
+  "compare_frames": [
+    4586,
+    4626,
+    4666,
+    4706,
+    4756,
+    4786,
+    4826,
+    4846,
+    4866,
+    4876,
+    4916,
+    4986,
+    5016,
+    5056,
+    5076,
+    5116,
+    5176,
+    5206,
+    5236,
+    5246,
+    5256,
+    5266,
+    5276
+  ],
+  "compare_extra_lf": [
+    8,
+    20,
+    46,
+    92,
+    126,
+    170,
+    206,
+    250,
+    280,
+    296,
+    298,
+    330,
+    350,
+    360,
+    416,
+    420,
+    440,
+    486,
+    490,
+    496,
+    500,
+    506,
+    510,
+    530,
+    610,
+    628,
+    630,
+    668,
+    670,
+    680,
+    692,
+    706,
+    732
+  ]
+}

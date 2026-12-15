@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "slice_name": "step3_v2_manga_interlude",
+    "fps": 24,
+    "bpm": 142.0,
+    "frames_per_beat": 10.140845,
+    "width": 1920,
+    "height": 1080,
+    "generated": "2026-12-04",
+    "note": "Step 3 of the Turing Love v2 MV. TWO contiguous slices out of ONE asset pipeline and ONE After Effects 2022 project (v2/step3_v2.aep) that carries both master comps. Local frame lf = global frame g - global_f0 for each slice; the audio offset is exactly global_f0 / 24."
+  },
+  "stage": {
+    "paper": "#FFFDFE",
+    "sparkle": "#FFD59E",
+    "sparkle2": "#A8DCFF",
+    "frame_pink": "#FF7A2F",
+    "frame_blue": "#47A8FF",
+    "frame_inset": 14,
+    "frame_inset2": 22,
+    "sil_left": "#FF7A2F",
+    "sil_right": "#2D6BFF",
+    "sil_left_x": 250,
+    "sil_right_x": 1670,
+    "hdr": "#2C2240",
+    "hdr_halo": 2,
+    "shout_fill": "#222238",
+    "shout_rotation": 16,
+    "edge_fill": "#FF7A2F",
+    "edge_text": "#FFFFFF",
+    "ribbon_a": "#FF7A2F",
+    "ribbon_b": "#2D6BFF",
+    "ink": "#2C2240",
+    "panel_border": 5,
+    "desc": "Full-height shojo-manga stage: square #FFFDFE paper, apricot/sky-blue sparkle dots, thin warm-orange + sapphire-blue square page frame, solid Claude-orange CL silhouette left / solid DeepSeek-blue DS silhouette right at ~89 percent frame height, golden-orange 4-point diamond star + cyan-blue heart, persistent top-left magazine header, bottom-popping cheer squad, flat interlude typography with no black outlines."
+  },
+  "slices": {
+    "3a": {
+      "comp": "STEP3A_V2_MASTER",
+      "stage_comp": "STEP3A_STAGE",
+      "cam_comp": "STEP3A_STAGE_CAM",
+      "global_f0": 1800,
+      "global_f1": 2530,
+      "total_frames": 731,
+      "duration_sec": 30.458333,
+      "audio_start_sec": 75.0,
+      "sections": [
+        {
+          "id": "S22_M1_DS",
+          "f0": 0,
+          "f1": 94,
+          "desc": "sharp sky-blue manga panel 660x1040 slides up to [1195,540] lf2..10 carrying DS_MANGA_01_NOMOUTH with its five exclusive mouth layers; Gemini/GPT cheer pair pops from the bottom lf22..50; tall blue vertical bubble at [735,515] tail right lf46..94; panel zips out lf86..94"
+        },
+        {
+          "id": "S23_M1_CL",
+          "f0": 95,
+          "f1": 179,
+          "desc": "sharp apricot panel at [725,540] carrying CL_MANGA_01_NOMOUTH + five exclusive mouths; cheer pair lf102..132; orange vertical bubble at [1205,515] pointer left lf128..179"
+        },
+        {
+          "id": "S24_M1_FLASK",
+          "f0": 180,
+          "f1": 250,
+          "desc": "sharp white-to-apricot panel 580x920 at [1045,540] carrying manga_dropper_flask.png with a tick SFX; flat orange top-left editorial tab and cheer pair lf186..214; bubble at [700,535] lf208..250"
+        },
+        {
+          "id": "S25_M1_PROVE",
+          "f0": 251,
+          "f1": 312,
+          "desc": "full-bleed sky panel at [960,620] cropping DS_Q11_TURN_SHY + CL_S05_PIPE while both characters break out above the blue border; bubble at [960,470]; cheer pair lf266..290; panel zips up lf288..295; the chorus CL/DS stay put and the Q.E.D. column unrolls over them lf296..312"
+        },
+        {
+          "id": "S26_M1_QED",
+          "f0": 313,
+          "f1": 371,
+          "desc": "lf313..313 chorus bodies last frame, then in-place CL_Q02_OPEN_V / DS_Q02_OPEN_V swap at the same [385,1215]/[1535,1225] positions lf314..335; lf326..342 four-frame cel explosions BOOM_CL_1..4 / BOOM_DS_1..4 at [385,430]/[1535,430] 125 percent with white flash and expanding smoke rings; lf334..366 CL_AFRO_BOOM / DS_AFRO_BOOM swap in place behind the clouds at 88 percent with +-4 px tremor; lf366..371 final cel sweep-out"
+        },
+        {
+          "id": "S27_INT_RUN",
+          "f0": 372,
+          "f1": 476,
+          "desc": "paper fades out, flat interlude white stage with orange/blue diagonal corner plates, doodles scissors/lamp/magnifier/magnet; SP_DS_RUN drops y=-280->660->1480; CL_S05_PIPE drops lf423..476 with a bobbing scissors + DS_S03_PANIC bottom-left"
+        },
+        {
+          "id": "S28_INT_WORDS",
+          "f0": 477,
+          "f1": 670,
+          "desc": "giant blue Q. at 760 px tall slams 135->100 percent then exits up-left lf477..496; DS_S02_HANG upside down top-left; orange TX_ROCKET R->L locks at y=155 lf527..552; CL_S05_PIPE bottom-right + angled TX_PROVE lf528..545; orange TX_DEEP lf540..577 and blue TX_HARD lf544..577 both 88 percent height and R->L motion-blur lf556..577; chunky 340 px letters A S A P ! at y=540+-55 lf578..607; TX_WANT1 + TX_WANT2 lf607..648; full-bleed flat BOX_RACE at y=460 lf648..671 with DS_S03_PANIC at [440,1320] and CL_S03_GLASS at [1480,1320] peeking at 96 percent"
+        },
+        {
+          "id": "S29_INT_BUMP",
+          "f0": 671,
+          "f1": 730,
+          "desc": "big DS_S03_PANIC at [520,1060] at 122 percent wobbling behind flat orange TX_BUMP1A/TX_BUMP1B lf671..709; CL_S03_GLASS + orange/blue shock lines behind TX_BUMP2A/TX_BUMP2B lf705..730"
+        }
+      ],
+      "compare_frames": [
+        1800,
+        1810,
+        1835,
+        1855,
+        1970,
+        2020,
+        2070,
+        2098,
+        2106,
+        2118,
+        2132,
+        2139,
+        2150,
+        2200,
+        2285,
+        2320,
+        2395,
+        2460,
+        2495
+      ]
+    },
+    "3b": {
+      "comp": "STEP3B_V2_MASTER",
+      "stage_comp": "STEP3B_STAGE",
+      "cam_comp": "STEP3B_STAGE_CAM",
+      "global_f0": 4236,
+      "global_f1": 4565,
+      "total_frames": 330,
+      "duration_sec": 13.75,
+      "audio_start_sec": 176.5,
+      "sections": [
+        {
+          "id": "S43_M2_DS",
+          "f0": 0,
+          "f1": 88,
+          "desc": "sharp blue-to-cyan mint panel 660x1040 slides to [745,540] lf0..8 carrying DS_MANGA_02_NOMOUTH with its five exclusive mouth layers; cheer pair lf14..46; orange vertical bubble at [1205,515] tail left lf44..88"
+        },
+        {
+          "id": "S44_M2_CL",
+          "f0": 89,
+          "f1": 168,
+          "desc": "sharp apricot lavender panel at [1175,540] carrying CL_MANGA_02_NOMOUTH + five exclusive mouths; cheer pair lf96..126; blue vertical bubble at [715,515] pointer right lf122..168"
+        },
+        {
+          "id": "S45_M2_MAGNET_A",
+          "f0": 169,
+          "f1": 251,
+          "desc": "diagonal polygon manga panel at [1060,445] carrying manga_hair_magnet.png; bubble at [640,340], SFX around the magnet, blue magnet sticker, bubble at [1330,560] lf212..251; cheer pair lf180..212"
+        },
+        {
+          "id": "S45_M2_MAGNET_B",
+          "f0": 252,
+          "f1": 329,
+          "desc": "tall hero polygon panel at [855,540] carrying SP_DS_MAGNET_NOMOUTH with an independent five-mouth rig; flat orange KARO star, SFX KA, polygon slice inset at [1300,215], cheeky CL_Q11_TURN_SHY sub panel at [1515,780] with orange blush hearts; cheer pair lf258..288; flat orange-blue ribbon at [315,122] lf266..329 and top-left commentary line lf258..329"
+        }
+      ],
+      "compare_frames": [
+        4265,
+        4275,
+        4300,
+        4385,
+        4430,
+        4460,
+        4500,
+        4518,
+        4530,
+        4540,
+        4555,
+        4562
+      ]
+    }
+  },
+  "handoff": {
+    "3a": {
+      "bg": "v2/handoff/chorus1_bg_lf644.png",
+      "cl_x": 385,
+      "cl_y": 1215,
+      "cl_scale": 112.0,
+      "cl_rot": 0.0,
+      "ds_x": 1535,
+      "ds_y": 1225,
+      "ds_scale": 108.0,
+      "ds_rot": 0.0,
+      "bg_fade_end": 4,
+      "sil_fade_end": 6,
+      "note": "v2.8: exact chorus lf=644 tail pose (Q11_TURN_SHY, lean=0, rot=0) - zero snap"
+    },
+    "3b": {
+      "bg": "v2/handoff/chorus2_bg_lf644.png",
+      "cl_x": 385,
+      "cl_y": 1215,
+      "cl_scale": 112.0,
+      "cl_rot": 0.0,
+      "ds_x": 1535,
+      "ds_y": 1225,
+      "ds_scale": 108.0,
+      "ds_rot": 0.0,
+      "bg_fade_end": 4,
+      "sil_fade_end": 6,
+      "note": "v2.8: exact chorus lf=644 tail pose (Q11_TURN_SHY, lean=0, rot=0) - zero snap"
+    }
+  }
+}

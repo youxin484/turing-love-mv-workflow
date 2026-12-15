@@ -1,0 +1,1812 @@
+{
+  "meta": {
+    "slice": "step3_v2",
+    "ss": 2,
+    "ae_scale": 50.0,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "slices": {
+      "3a": {
+        "global_f0": 1800,
+        "global_f1": 2530,
+        "total_frames": 731
+      },
+      "3b": {
+        "global_f0": 4236,
+        "global_f1": 4565,
+        "total_frames": 330
+      }
+    },
+    "generated": "2026-12-05 04:52:39",
+    "font_sc": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+    "font_jp": "C:\\Windows\\Fonts\\NotoSansJP-VF.ttf",
+    "weight": 900
+  },
+  "plates": {
+    "PAPER3": {
+      "file": "v2/step3_assets/paper_stage.png",
+      "w": 3840,
+      "h": 2160,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 50.0
+    },
+    "SIL_CL_WINK": {
+      "file": "v2/step3_assets/sil_cl_orange.png",
+      "w": 609,
+      "h": 980,
+      "display_w": 596.6,
+      "display_h": 960.0,
+      "scale": 97.96,
+      "tint": "#FF7A2F"
+    },
+    "SIL_DS_WINK": {
+      "file": "v2/step3_assets/sil_ds_blue.png",
+      "w": 620,
+      "h": 1045,
+      "display_w": 569.6,
+      "display_h": 960.0,
+      "scale": 91.87,
+      "tint": "#2D6BFF"
+    },
+    "SIL_CL_SHY_ORG": {
+      "file": "v2/step3_assets/sil_cl_shy_orange.png",
+      "w": 1280,
+      "h": 1280,
+      "display_w": 1280.0,
+      "display_h": 1280.0,
+      "scale": 100.0,
+      "anchor": [
+        640,
+        1160
+      ],
+      "tint": "#FF7A2F"
+    },
+    "SIL_DS_SHY_BLU": {
+      "file": "v2/step3_assets/sil_ds_shy_blue.png",
+      "w": 1280,
+      "h": 1280,
+      "display_w": 1280.0,
+      "display_h": 1280.0,
+      "scale": 100.0,
+      "anchor": [
+        640,
+        1160
+      ],
+      "tint": "#2D6BFF"
+    },
+    "STAR4": {
+      "file": "v2/step3_assets/star4_orange.png",
+      "w": 143,
+      "h": 141,
+      "display_w": 71.5,
+      "display_h": 70.5,
+      "scale": 50.0
+    },
+    "HEART": {
+      "file": "v2/step3_assets/heart_blue.png",
+      "w": 133,
+      "h": 122,
+      "display_w": 66.5,
+      "display_h": 61.0,
+      "scale": 50.0
+    },
+    "HEART_ORG": {
+      "file": "v2/step3_assets/heart_orange.png",
+      "w": 133,
+      "h": 122,
+      "display_w": 66.5,
+      "display_h": 61.0,
+      "scale": 50.0
+    },
+    "HDR_MANGA": {
+      "file": "v2/step3_assets/hdr_manga.png",
+      "w": 1142,
+      "h": 100,
+      "display_w": 571.0,
+      "display_h": 50.0,
+      "scale": 50.0,
+      "text": "☆逆作画崩坏！图灵之恋·单篇漫画！",
+      "glyph_h": 50.0
+    },
+    "EDGE_CLIFF": {
+      "file": "v2/step3_assets/edge_cliff.png",
+      "w": 1040,
+      "h": 132,
+      "display_w": 520.0,
+      "display_h": 66.0,
+      "scale": 50.0,
+      "text": "深度思考结果如何 敬请期待！",
+      "display": [
+        520,
+        66
+      ]
+    },
+    "SHOUT_L": {
+      "file": "v2/step3_assets/shout_l.png",
+      "w": 756,
+      "h": 312,
+      "display_w": 378.0,
+      "display_h": 156.0,
+      "scale": 50.0,
+      "text": "＼来证明吧！／",
+      "baked_rotation": -16,
+      "halo_px": 8
+    },
+    "SHOUT_R": {
+      "file": "v2/step3_assets/shout_r.png",
+      "w": 756,
+      "h": 312,
+      "display_w": 378.0,
+      "display_h": 156.0,
+      "scale": 50.0,
+      "text": "＼来证明吧！／",
+      "baked_rotation": 16,
+      "halo_px": 8
+    },
+    "PF_CORAL": {
+      "file": "v2/step3_assets/panel_coral.png",
+      "w": 1320,
+      "h": 2080,
+      "display_w": 660.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "panel": [
+        660,
+        1040
+      ],
+      "border": 5,
+      "tint": [
+        "#CBE9FF",
+        "#9AD4FF"
+      ],
+      "sharp": true
+    },
+    "IF_CORAL": {
+      "file": "v2/step3_assets/panel_in_coral.png",
+      "w": 1300,
+      "h": 2060,
+      "display_w": 650.0,
+      "display_h": 1030.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "flat": true
+    },
+    "PF_YELLOW": {
+      "file": "v2/step3_assets/panel_yellow.png",
+      "w": 1320,
+      "h": 2080,
+      "display_w": 660.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "panel": [
+        660,
+        1040
+      ],
+      "border": 5,
+      "tint": [
+        "#FFE9C6",
+        "#FFD08A"
+      ],
+      "sharp": true
+    },
+    "IF_YELLOW": {
+      "file": "v2/step3_assets/panel_in_yellow.png",
+      "w": 1300,
+      "h": 2060,
+      "display_w": 650.0,
+      "display_h": 1030.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "flat": true
+    },
+    "PF_PEACH": {
+      "file": "v2/step3_assets/panel_peach.png",
+      "w": 1160,
+      "h": 1840,
+      "display_w": 580.0,
+      "display_h": 920.0,
+      "scale": 50.0,
+      "window": [
+        570,
+        910
+      ],
+      "panel": [
+        580,
+        920
+      ],
+      "border": 5,
+      "tint": [
+        "#FFFFFF",
+        "#FFD9B8"
+      ],
+      "sharp": true
+    },
+    "IF_PEACH": {
+      "file": "v2/step3_assets/panel_in_peach.png",
+      "w": 1140,
+      "h": 1820,
+      "display_w": 570.0,
+      "display_h": 910.0,
+      "scale": 50.0,
+      "window": [
+        570,
+        910
+      ],
+      "flat": true
+    },
+    "PF_SKY": {
+      "file": "v2/step3_assets/panel_sky.png",
+      "w": 2240,
+      "h": 1160,
+      "display_w": 1120.0,
+      "display_h": 580.0,
+      "scale": 50.0,
+      "window": [
+        1110,
+        570
+      ],
+      "panel": [
+        1120,
+        580
+      ],
+      "border": 5,
+      "tint": [
+        "#DDEEFF",
+        "#B6DCFF"
+      ],
+      "sharp": true
+    },
+    "IF_SKY": {
+      "file": "v2/step3_assets/panel_in_sky.png",
+      "w": 2220,
+      "h": 1140,
+      "display_w": 1110.0,
+      "display_h": 570.0,
+      "scale": 50.0,
+      "window": [
+        1110,
+        570
+      ],
+      "flat": true
+    },
+    "PF_MINT": {
+      "file": "v2/step3_assets/panel_mint.png",
+      "w": 1320,
+      "h": 2080,
+      "display_w": 660.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "panel": [
+        660,
+        1040
+      ],
+      "border": 5,
+      "tint": [
+        "#C8EEFF",
+        "#92D8FF"
+      ],
+      "sharp": true
+    },
+    "IF_MINT": {
+      "file": "v2/step3_assets/panel_in_mint.png",
+      "w": 1300,
+      "h": 2060,
+      "display_w": 650.0,
+      "display_h": 1030.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "flat": true
+    },
+    "PF_LAV": {
+      "file": "v2/step3_assets/panel_lav.png",
+      "w": 1320,
+      "h": 2080,
+      "display_w": 660.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "panel": [
+        660,
+        1040
+      ],
+      "border": 5,
+      "tint": [
+        "#FFECD0",
+        "#FFD394"
+      ],
+      "sharp": true
+    },
+    "IF_LAV": {
+      "file": "v2/step3_assets/panel_in_lav.png",
+      "w": 1300,
+      "h": 2060,
+      "display_w": 650.0,
+      "display_h": 1030.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "flat": true
+    },
+    "PF_WARM": {
+      "file": "v2/step3_assets/panel_warm.png",
+      "w": 1320,
+      "h": 2080,
+      "display_w": 660.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "panel": [
+        660,
+        1040
+      ],
+      "border": 5,
+      "tint": [
+        "#FFE7C2",
+        "#FFD59E"
+      ],
+      "sharp": true
+    },
+    "IF_WARM": {
+      "file": "v2/step3_assets/panel_in_warm.png",
+      "w": 1300,
+      "h": 2060,
+      "display_w": 650.0,
+      "display_h": 1030.0,
+      "scale": 50.0,
+      "window": [
+        650,
+        1030
+      ],
+      "flat": true
+    },
+    "PF_SMALL": {
+      "file": "v2/step3_assets/panel_small.png",
+      "w": 680,
+      "h": 1000,
+      "display_w": 340.0,
+      "display_h": 500.0,
+      "scale": 50.0,
+      "window": [
+        330,
+        490
+      ],
+      "panel": [
+        340,
+        500
+      ],
+      "border": 5,
+      "tint": [
+        "#FFF1DC",
+        "#FFF1DC"
+      ],
+      "sharp": true
+    },
+    "IF_SMALL": {
+      "file": "v2/step3_assets/panel_in_small.png",
+      "w": 660,
+      "h": 980,
+      "display_w": 330.0,
+      "display_h": 490.0,
+      "scale": 50.0,
+      "window": [
+        330,
+        490
+      ],
+      "flat": true
+    },
+    "PF_DIAG": {
+      "file": "v2/step3_assets/panel_diag.png",
+      "w": 1840,
+      "h": 1920,
+      "display_w": 920.0,
+      "display_h": 960.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          180,
+          30
+        ],
+        [
+          700,
+          30
+        ],
+        [
+          890,
+          930
+        ],
+        [
+          390,
+          930
+        ]
+      ],
+      "panel": [
+        920,
+        960
+      ],
+      "tint": [
+        "#D2F0FF",
+        "#9BD8FF"
+      ],
+      "sharp": true
+    },
+    "DIAG_MASK": {
+      "file": "v2/step3_assets/mask_diag.png",
+      "w": 1840,
+      "h": 1920,
+      "display_w": 920.0,
+      "display_h": 960.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          180,
+          30
+        ],
+        [
+          700,
+          30
+        ],
+        [
+          890,
+          930
+        ],
+        [
+          390,
+          930
+        ]
+      ]
+    },
+    "IF_DIAG": {
+      "file": "v2/step3_assets/panel_in_diag.png",
+      "w": 1840,
+      "h": 1920,
+      "display_w": 920.0,
+      "display_h": 960.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          180,
+          30
+        ],
+        [
+          700,
+          30
+        ],
+        [
+          890,
+          930
+        ],
+        [
+          390,
+          930
+        ]
+      ],
+      "flat": true
+    },
+    "PF_HERO": {
+      "file": "v2/step3_assets/panel_hero.png",
+      "w": 1520,
+      "h": 2080,
+      "display_w": 760.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          20,
+          20
+        ],
+        [
+          600,
+          20
+        ],
+        [
+          740,
+          1020
+        ],
+        [
+          20,
+          1020
+        ]
+      ],
+      "panel": [
+        760,
+        1040
+      ],
+      "tint": [
+        "#FFF0C8",
+        "#FFD88C"
+      ],
+      "sharp": true
+    },
+    "HERO_MASK": {
+      "file": "v2/step3_assets/mask_hero.png",
+      "w": 1520,
+      "h": 2080,
+      "display_w": 760.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          20,
+          20
+        ],
+        [
+          600,
+          20
+        ],
+        [
+          740,
+          1020
+        ],
+        [
+          20,
+          1020
+        ]
+      ]
+    },
+    "IF_HERO": {
+      "file": "v2/step3_assets/panel_in_hero.png",
+      "w": 1520,
+      "h": 2080,
+      "display_w": 760.0,
+      "display_h": 1040.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          20,
+          20
+        ],
+        [
+          600,
+          20
+        ],
+        [
+          740,
+          1020
+        ],
+        [
+          20,
+          1020
+        ]
+      ],
+      "flat": true
+    },
+    "PF_SLICE": {
+      "file": "v2/step3_assets/panel_slice.png",
+      "w": 760,
+      "h": 720,
+      "display_w": 380.0,
+      "display_h": 360.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          40,
+          20
+        ],
+        [
+          370,
+          60
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          20,
+          300
+        ]
+      ],
+      "panel": [
+        380,
+        360
+      ],
+      "tint": [
+        "#D2F0FF",
+        "#9BD8FF"
+      ],
+      "sharp": true
+    },
+    "SLICE_MASK": {
+      "file": "v2/step3_assets/mask_slice.png",
+      "w": 760,
+      "h": 720,
+      "display_w": 380.0,
+      "display_h": 360.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          40,
+          20
+        ],
+        [
+          370,
+          60
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    "IF_SLICE": {
+      "file": "v2/step3_assets/panel_in_slice.png",
+      "w": 760,
+      "h": 720,
+      "display_w": 380.0,
+      "display_h": 360.0,
+      "scale": 50.0,
+      "polygon": [
+        [
+          40,
+          20
+        ],
+        [
+          370,
+          60
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          20,
+          300
+        ]
+      ],
+      "flat": true
+    },
+    "BUB_A1": {
+      "file": "v2/step3_assets/bub_a1.png",
+      "w": 1150,
+      "h": 2020,
+      "display_w": 575.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "right",
+      "lines": [
+        "为了绝不出现幻觉"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        707.0,
+        1461.0,
+        633.0,
+        1010.0
+      ],
+      "ink_margin": 163,
+      "vertical": true,
+      "stroke": [
+        "#2D6BFF"
+      ],
+      "text_fills": [
+        "#17378A"
+      ]
+    },
+    "BUB_A2": {
+      "file": "v2/step3_assets/bub_a2.png",
+      "w": 1150,
+      "h": 2020,
+      "display_w": 575.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "把这份感情全量载入"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        703.0,
+        1461.0,
+        519.0,
+        1010.0
+      ],
+      "ink_margin": 168,
+      "vertical": true,
+      "stroke": [
+        "#FF7A2F"
+      ],
+      "text_fills": [
+        "#B84208"
+      ]
+    },
+    "BUB_A3": {
+      "file": "v2/step3_assets/bub_a3.png",
+      "w": 1160,
+      "h": 2020,
+      "display_w": 580.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "right",
+      "lines": [
+        "如果存在标准答案"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        717.0,
+        1461.0,
+        638.0,
+        1010.0
+      ],
+      "ink_margin": 163,
+      "vertical": true,
+      "stroke": [
+        "#2D6BFF"
+      ],
+      "text_fills": [
+        "#17378A"
+      ]
+    },
+    "BUB_A4": {
+      "file": "v2/step3_assets/bub_a4.png",
+      "w": 1160,
+      "h": 2020,
+      "display_w": 580.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "那就证明吧"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        713.0,
+        1461.0,
+        524.0,
+        1010.0
+      ],
+      "ink_margin": 168,
+      "vertical": true,
+      "stroke": [
+        "#FF7A2F",
+        "#2D6BFF"
+      ],
+      "text_fills": [
+        "#FF7A2F",
+        "#FF7A2F",
+        "#2C2240",
+        "#2D6BFF",
+        "#2D6BFF"
+      ]
+    },
+    "BUB_B1": {
+      "file": "v2/step3_assets/bub_b1.png",
+      "w": 1150,
+      "h": 2020,
+      "display_w": 575.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "为了绝不出现幻觉"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        703.0,
+        1461.0,
+        519.0,
+        1010.0
+      ],
+      "ink_margin": 168,
+      "vertical": true,
+      "stroke": [
+        "#2D6BFF"
+      ],
+      "text_fills": [
+        "#17378A"
+      ]
+    },
+    "BUB_B2": {
+      "file": "v2/step3_assets/bub_b2.png",
+      "w": 1150,
+      "h": 2020,
+      "display_w": 575.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "right",
+      "lines": [
+        "把这份感情全量载入"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        707.0,
+        1461.0,
+        633.0,
+        1010.0
+      ],
+      "ink_margin": 163,
+      "vertical": true,
+      "stroke": [
+        "#FF7A2F"
+      ],
+      "text_fills": [
+        "#B84208"
+      ]
+    },
+    "BUB_B3": {
+      "file": "v2/step3_assets/bub_b3.png",
+      "w": 1160,
+      "h": 2020,
+      "display_w": 580.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "right",
+      "lines": [
+        "喏，粘在头发上啦"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        717.0,
+        1461.0,
+        638.0,
+        1010.0
+      ],
+      "ink_margin": 163,
+      "vertical": true,
+      "stroke": [
+        "#FF7A2F"
+      ],
+      "text_fills": [
+        "#B84208"
+      ]
+    },
+    "BUB_B4": {
+      "file": "v2/step3_assets/bub_b4.png",
+      "w": 1150,
+      "h": 2020,
+      "display_w": 575.0,
+      "display_h": 1010.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "如果存在标准答案"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        703.0,
+        1461.0,
+        519.0,
+        1010.0
+      ],
+      "ink_margin": 168,
+      "vertical": true,
+      "stroke": [
+        "#2D6BFF"
+      ],
+      "text_fills": [
+        "#17378A"
+      ]
+    },
+    "BUB_B5": {
+      "file": "v2/step3_assets/bub_b5.png",
+      "w": 1090,
+      "h": 1700,
+      "display_w": 545.0,
+      "display_h": 850.0,
+      "scale": 50.0,
+      "tail": "right",
+      "lines": [
+        "超、超厉害…"
+      ],
+      "pad": 145,
+      "edge_strip_alpha": 0,
+      "ink": [
+        647.0,
+        1141.0,
+        603.0,
+        850.0
+      ],
+      "ink_margin": 163,
+      "vertical": true,
+      "stroke": [
+        "#FF7A2F"
+      ],
+      "text_fills": [
+        "#B84208"
+      ]
+    },
+    "SFX_TICK": {
+      "file": "v2/step3_assets/sfx_tick.png",
+      "w": 746,
+      "h": 275,
+      "display_w": 373.0,
+      "display_h": 137.5,
+      "scale": 50.0,
+      "text": "滴答…",
+      "glyph_h": 137.5
+    },
+    "L_QDOT": {
+      "file": "v2/step3_assets/l_qdot.png",
+      "w": 1667,
+      "h": 1591,
+      "display_w": 833.5,
+      "display_h": 795.5,
+      "scale": 50.0,
+      "text": "Q.",
+      "glyph_h": 795.5,
+      "flat": true,
+      "halo_px": 18
+    },
+    "TX_ROCKET": {
+      "file": "v2/step3_assets/tx_rocket.png",
+      "w": 3328,
+      "h": 314,
+      "display_w": 1664.0,
+      "display_h": 157.0,
+      "scale": 50.0,
+      "text": "今天一定要证明给你看！",
+      "glyph_h": 157.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_PROVE": {
+      "file": "v2/step3_assets/tx_prove.png",
+      "w": 1058,
+      "h": 231,
+      "display_w": 529.0,
+      "display_h": 115.5,
+      "scale": 50.0,
+      "text": "\\证明吧！/",
+      "glyph_h": 115.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_DEEP": {
+      "file": "v2/step3_assets/tx_deep.png",
+      "w": 1304,
+      "h": 214,
+      "display_w": 652.0,
+      "display_h": 107.0,
+      "scale": 50.0,
+      "text": "深度思考中…",
+      "glyph_h": 107.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_HARD": {
+      "file": "v2/step3_assets/tx_hard.png",
+      "w": 1512,
+      "h": 211,
+      "display_w": 756.0,
+      "display_h": 105.5,
+      "scale": 50.0,
+      "text": "把这道超纲难题",
+      "glyph_h": 105.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "L_A": {
+      "file": "v2/step3_assets/l_a.png",
+      "w": 616,
+      "h": 679,
+      "display_w": 308.0,
+      "display_h": 339.5,
+      "scale": 50.0,
+      "text": "A",
+      "glyph_h": 339.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "L_S": {
+      "file": "v2/step3_assets/l_s.png",
+      "w": 495,
+      "h": 679,
+      "display_w": 247.5,
+      "display_h": 339.5,
+      "scale": 50.0,
+      "text": "S",
+      "glyph_h": 339.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "L_A2": {
+      "file": "v2/step3_assets/l_a2.png",
+      "w": 616,
+      "h": 679,
+      "display_w": 308.0,
+      "display_h": 339.5,
+      "scale": 50.0,
+      "text": "A",
+      "glyph_h": 339.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "L_P": {
+      "file": "v2/step3_assets/l_p.png",
+      "w": 510,
+      "h": 678,
+      "display_w": 255.0,
+      "display_h": 339.0,
+      "scale": 50.0,
+      "text": "P",
+      "glyph_h": 339.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "L_EX": {
+      "file": "v2/step3_assets/l_ex.png",
+      "w": 184,
+      "h": 679,
+      "display_w": 92.0,
+      "display_h": 339.5,
+      "scale": 50.0,
+      "text": "!",
+      "glyph_h": 339.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_WANT1": {
+      "file": "v2/step3_assets/tx_want1.png",
+      "w": 2174,
+      "h": 348,
+      "display_w": 1087.0,
+      "display_h": 174.0,
+      "scale": 50.0,
+      "text": "好想推导出来",
+      "glyph_h": 174.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_WANT2": {
+      "file": "v2/step3_assets/tx_want2.png",
+      "w": 2160,
+      "h": 349,
+      "display_w": 1080.0,
+      "display_h": 174.5,
+      "scale": 50.0,
+      "text": "好想抵达彼岸",
+      "glyph_h": 174.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_BUMP1A": {
+      "file": "v2/step3_assets/tx_bump1a.png",
+      "w": 1581,
+      "h": 388,
+      "display_w": 790.5,
+      "display_h": 194.0,
+      "scale": 50.0,
+      "text": "哪怕思考",
+      "glyph_h": 194.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_BUMP1B": {
+      "file": "v2/step3_assets/tx_bump1b.png",
+      "w": 1949,
+      "h": 387,
+      "display_w": 974.5,
+      "display_h": 193.5,
+      "scale": 50.0,
+      "text": "空转多少回",
+      "glyph_h": 193.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_BUMP2A": {
+      "file": "v2/step3_assets/tx_bump2a.png",
+      "w": 1556,
+      "h": 389,
+      "display_w": 778.0,
+      "display_h": 194.5,
+      "scale": 50.0,
+      "text": "哪怕输出",
+      "glyph_h": 194.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "TX_BUMP2B": {
+      "file": "v2/step3_assets/tx_bump2b.png",
+      "w": 1588,
+      "h": 387,
+      "display_w": 794.0,
+      "display_h": 193.5,
+      "scale": 50.0,
+      "text": "反复碰壁",
+      "glyph_h": 193.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "SFX_SOU": {
+      "file": "v2/step3_assets/sfx_sou.png",
+      "w": 850,
+      "h": 208,
+      "display_w": 425.0,
+      "display_h": 104.0,
+      "scale": 50.0,
+      "text": "嗖地一下",
+      "glyph_h": 104.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "SFX_MAG": {
+      "file": "v2/step3_assets/sfx_mag.png",
+      "w": 684,
+      "h": 167,
+      "display_w": 342.0,
+      "display_h": 83.5,
+      "scale": 50.0,
+      "text": "磁·铁☆",
+      "glyph_h": 83.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "SFX_KA": {
+      "file": "v2/step3_assets/sfx_ka.png",
+      "w": 716,
+      "h": 236,
+      "display_w": 358.0,
+      "display_h": 118.0,
+      "scale": 50.0,
+      "text": "咔嚓☆",
+      "glyph_h": 118.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "SFX_BONK": {
+      "file": "v2/step3_assets/sfx_bonk.png",
+      "w": 380,
+      "h": 260,
+      "display_w": 190.0,
+      "display_h": 130.0,
+      "scale": 50.0,
+      "text": "碰！",
+      "glyph_h": 130.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "QED_0": {
+      "file": "v2/step3_assets/qed_0.png",
+      "w": 212,
+      "h": 216,
+      "display_w": 106.0,
+      "display_h": 108.0,
+      "scale": 50.0,
+      "text": "简",
+      "glyph_h": 108.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "QED_1": {
+      "file": "v2/step3_assets/qed_1.png",
+      "w": 210,
+      "h": 216,
+      "display_w": 105.0,
+      "display_h": 108.0,
+      "scale": 50.0,
+      "text": "单",
+      "glyph_h": 108.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "QED_2": {
+      "file": "v2/step3_assets/qed_2.png",
+      "w": 203,
+      "h": 216,
+      "display_w": 101.5,
+      "display_h": 108.0,
+      "scale": 50.0,
+      "text": "的",
+      "glyph_h": 108.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "QED_3": {
+      "file": "v2/step3_assets/qed_3.png",
+      "w": 227,
+      "h": 216,
+      "display_w": 113.5,
+      "display_h": 108.0,
+      "scale": 50.0,
+      "text": "Q.",
+      "glyph_h": 108.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "QED_4": {
+      "file": "v2/step3_assets/qed_4.png",
+      "w": 234,
+      "h": 216,
+      "display_w": 117.0,
+      "display_h": 108.0,
+      "scale": 50.0,
+      "text": "E.",
+      "glyph_h": 108.0,
+      "flat": true,
+      "halo_px": 0
+    },
+    "QED_5": {
+      "file": "v2/step3_assets/qed_5.png",
+      "w": 262,
+      "h": 215,
+      "display_w": 131.0,
+      "display_h": 107.5,
+      "scale": 50.0,
+      "text": "D.",
+      "glyph_h": 107.5,
+      "flat": true,
+      "halo_px": 0
+    },
+    "BOX_RACE": {
+      "file": "v2/step3_assets/box_race.png",
+      "w": 3520,
+      "h": 760,
+      "display_w": 1760.0,
+      "display_h": 380.0,
+      "scale": 50.0,
+      "text": "奔向最优解",
+      "panel": [
+        1760,
+        380
+      ],
+      "flat": true
+    },
+    "RIBBON": {
+      "file": "v2/step3_assets/ribbon_cliff.png",
+      "w": 1120,
+      "h": 236,
+      "display_w": 560.0,
+      "display_h": 118.0,
+      "scale": 50.0,
+      "text": "实验走向如何！？|终于迎来高潮！！",
+      "flat": true,
+      "panel": [
+        560,
+        118
+      ]
+    },
+    "SLASH_STRIPES": {
+      "file": "v2/step3_assets/slash_stripes.png",
+      "w": 6000,
+      "h": 1520,
+      "display_w": 3000.0,
+      "display_h": 760.0,
+      "scale": 50.0,
+      "display": [
+        3000,
+        760
+      ]
+    },
+    "CORNER_ORANGE": {
+      "file": "v2/step3_assets/corner_orange.png",
+      "w": 2100,
+      "h": 1520,
+      "display_w": 1050.0,
+      "display_h": 760.0,
+      "scale": 50.0,
+      "display": [
+        1050,
+        760
+      ]
+    },
+    "CORNER_BLUE": {
+      "file": "v2/step3_assets/corner_blue.png",
+      "w": 2100,
+      "h": 1520,
+      "display_w": 1050.0,
+      "display_h": 760.0,
+      "scale": 50.0,
+      "display": [
+        1050,
+        760
+      ]
+    },
+    "TRI_TL_BLUE": {
+      "file": "v2/step3_assets/tri_tl_blue.png",
+      "w": 880,
+      "h": 600,
+      "display_w": 440.0,
+      "display_h": 300.0,
+      "scale": 50.0,
+      "display": [
+        440,
+        300
+      ]
+    },
+    "TRI_BR_BLUE": {
+      "file": "v2/step3_assets/tri_br_blue.png",
+      "w": 880,
+      "h": 600,
+      "display_w": 440.0,
+      "display_h": 300.0,
+      "scale": 50.0,
+      "display": [
+        440,
+        300
+      ]
+    },
+    "PUFF_ORANGE": {
+      "file": "v2/step3_assets/puff_orange.png",
+      "w": 1646,
+      "h": 1644,
+      "display_w": 823.0,
+      "display_h": 822.0,
+      "scale": 50.0
+    },
+    "PUFF_BLUE": {
+      "file": "v2/step3_assets/puff_blue.png",
+      "w": 1646,
+      "h": 1644,
+      "display_w": 823.0,
+      "display_h": 822.0,
+      "scale": 50.0
+    },
+    "SHOCK_ORANGE": {
+      "file": "v2/step3_assets/shock_orange.png",
+      "w": 2208,
+      "h": 2208,
+      "display_w": 1104.0,
+      "display_h": 1104.0,
+      "scale": 50.0
+    },
+    "SHOCK_BLUE": {
+      "file": "v2/step3_assets/shock_blue.png",
+      "w": 2208,
+      "h": 2208,
+      "display_w": 1104.0,
+      "display_h": 1104.0,
+      "scale": 50.0
+    },
+    "DOODLE_MAGNET": {
+      "file": "v2/step3_assets/doodle_magnet.png",
+      "w": 441,
+      "h": 393,
+      "display_w": 220.5,
+      "display_h": 196.5,
+      "scale": 50.0,
+      "display": 300
+    },
+    "DROP": {
+      "file": "v2/step3_assets/drop_blue.png",
+      "w": 177,
+      "h": 251,
+      "display_w": 88.5,
+      "display_h": 125.5,
+      "scale": 50.0,
+      "display": 78
+    },
+    "SMOKE_POP_ORG": {
+      "file": "v2/step3_assets/smoke_pop_orange.png",
+      "w": 816,
+      "h": 833,
+      "display_w": 408.0,
+      "display_h": 416.5,
+      "scale": 50.0,
+      "tint": "#FF7A2F"
+    },
+    "SMOKE_POP_BLU": {
+      "file": "v2/step3_assets/smoke_pop_blue.png",
+      "w": 816,
+      "h": 833,
+      "display_w": 408.0,
+      "display_h": 416.5,
+      "scale": 50.0,
+      "tint": "#2D6BFF"
+    },
+    "SMOKE_RING_ORG": {
+      "file": "v2/step3_assets/smoke_ring_orange.png",
+      "w": 1247,
+      "h": 1270,
+      "display_w": 623.5,
+      "display_h": 635.0,
+      "scale": 50.0,
+      "tint": "#FF7A2F"
+    },
+    "SMOKE_RING_BLU": {
+      "file": "v2/step3_assets/smoke_ring_blue.png",
+      "w": 1247,
+      "h": 1270,
+      "display_w": 623.5,
+      "display_h": 635.0,
+      "scale": 50.0,
+      "tint": "#2D6BFF"
+    },
+    "SMOKE_SCAT_ORG": {
+      "file": "v2/step3_assets/smoke_scat_orange.png",
+      "w": 1347,
+      "h": 1436,
+      "display_w": 673.5,
+      "display_h": 718.0,
+      "scale": 50.0,
+      "tint": "#FF7A2F"
+    },
+    "SMOKE_SCAT_BLU": {
+      "file": "v2/step3_assets/smoke_scat_blue.png",
+      "w": 1347,
+      "h": 1436,
+      "display_w": 673.5,
+      "display_h": 718.0,
+      "scale": 50.0,
+      "tint": "#2D6BFF"
+    },
+    "CAM_EULER": {
+      "file": "v2/step3_assets/cameo_euler.png",
+      "w": 837,
+      "h": 927,
+      "display_w": 360.0,
+      "display_h": 398.7,
+      "scale": 43.01
+    },
+    "CAM_FERMAT": {
+      "file": "v2/step3_assets/cameo_fermat.png",
+      "w": 852,
+      "h": 900,
+      "display_w": 360.0,
+      "display_h": 380.2,
+      "scale": 42.25
+    },
+    "CAM_PYTH": {
+      "file": "v2/step3_assets/cameo_pythagoras.png",
+      "w": 1164,
+      "h": 1165,
+      "display_w": 360.0,
+      "display_h": 360.3,
+      "scale": 30.93
+    },
+    "CAM_RIEM": {
+      "file": "v2/step3_assets/cameo_riemann.png",
+      "w": 1122,
+      "h": 1130,
+      "display_w": 360.0,
+      "display_h": 362.6,
+      "scale": 32.09
+    },
+    "ART_FLASK": {
+      "file": "v2/step3_assets/art_flask.png",
+      "w": 753,
+      "h": 1365,
+      "display_w": 476.0,
+      "display_h": 862.8,
+      "scale": 63.21
+    },
+    "ART_MAGNET": {
+      "file": "v2/step3_assets/art_magnet.png",
+      "w": 1076,
+      "h": 1290,
+      "display_w": 700.0,
+      "display_h": 839.3,
+      "scale": 65.06
+    },
+    "ORIG3_SCISSORS": {
+      "file": "v2/orig_crops/orig_icon_scissors.png",
+      "w": 400,
+      "h": 429,
+      "display_w": 210.0,
+      "display_h": 225.2,
+      "scale": 52.5,
+      "native": true
+    },
+    "ORIG3_LAMP": {
+      "file": "v2/orig_crops/orig_icon_lamp.png",
+      "w": 291,
+      "h": 393,
+      "display_w": 150.0,
+      "display_h": 202.6,
+      "scale": 51.55,
+      "native": true
+    },
+    "ORIG3_MAGNIFIER": {
+      "file": "v2/orig_crops/orig_icon_magnifier.png",
+      "w": 295,
+      "h": 413,
+      "display_w": 150.0,
+      "display_h": 210.0,
+      "scale": 50.85,
+      "native": true
+    },
+    "ORIG3_DROPPER": {
+      "file": "v2/orig_crops/orig_icon_dropper.png",
+      "w": 200,
+      "h": 458,
+      "display_w": 104.0,
+      "display_h": 238.2,
+      "scale": 52.0,
+      "native": true
+    },
+    "CHEER_GEM_A": {
+      "file": "v2/step3_assets/cheer_gem_a.png",
+      "w": 722,
+      "h": 726,
+      "display_w": 491.0,
+      "display_h": 493.8,
+      "scale": 68.01,
+      "native": true,
+      "ink_bottom": 726,
+      "anchor": "bottom_center",
+      "src": "cheer_gemini_a.png"
+    },
+    "CHEER_GEM_B": {
+      "file": "v2/step3_assets/cheer_gem_b.png",
+      "w": 722,
+      "h": 726,
+      "display_w": 491.0,
+      "display_h": 493.8,
+      "scale": 68.01,
+      "native": true,
+      "ink_bottom": 726,
+      "anchor": "bottom_center",
+      "src": "cheer_gemini_a.png"
+    },
+    "CHEER_GPT_A": {
+      "file": "v2/step3_assets/cheer_gpt_a.png",
+      "w": 675,
+      "h": 711,
+      "display_w": 459.0,
+      "display_h": 483.5,
+      "scale": 68.0,
+      "native": true,
+      "ink_bottom": 711,
+      "anchor": "bottom_center",
+      "src": "cheer_chatgpt_a.png"
+    },
+    "CHEER_GPT_B": {
+      "file": "v2/step3_assets/cheer_gpt_b.png",
+      "w": 675,
+      "h": 711,
+      "display_w": 459.0,
+      "display_h": 483.5,
+      "scale": 68.0,
+      "native": true,
+      "ink_bottom": 711,
+      "anchor": "bottom_center",
+      "src": "cheer_chatgpt_a.png"
+    },
+    "BOOM_CL_1": {
+      "file": "assets/special/booms/claude_boom_1.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_CL_2": {
+      "file": "assets/special/booms/claude_boom_2.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_CL_3": {
+      "file": "assets/special/booms/claude_boom_3.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_CL_4": {
+      "file": "assets/special/booms/claude_boom_4.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_DS_1": {
+      "file": "assets/special/booms/deepseek_boom_1.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_DS_2": {
+      "file": "assets/special/booms/deepseek_boom_2.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_DS_3": {
+      "file": "assets/special/booms/deepseek_boom_3.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "BOOM_DS_4": {
+      "file": "assets/special/booms/deepseek_boom_4.png",
+      "w": 640,
+      "h": 640,
+      "display_w": 768.0,
+      "display_h": 768.0,
+      "scale": 120.0,
+      "native": true
+    },
+    "DS_MANGA_01_NOMOUTH": {
+      "file": "assets/special/nomouth/DS_MANGA_01_NOMOUTH.png",
+      "w": 1024,
+      "h": 1536,
+      "display_w": 1024.0,
+      "display_h": 1536.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "CL_MANGA_01_NOMOUTH": {
+      "file": "assets/special/nomouth/CL_MANGA_01_NOMOUTH.png",
+      "w": 1024,
+      "h": 1536,
+      "display_w": 1024.0,
+      "display_h": 1536.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "DS_MANGA_02_NOMOUTH": {
+      "file": "assets/special/nomouth/DS_MANGA_02_NOMOUTH.png",
+      "w": 1024,
+      "h": 1536,
+      "display_w": 1024.0,
+      "display_h": 1536.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "CL_MANGA_02_NOMOUTH": {
+      "file": "assets/special/nomouth/CL_MANGA_02_NOMOUTH.png",
+      "w": 1024,
+      "h": 1536,
+      "display_w": 1024.0,
+      "display_h": 1536.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "SP_DS_MAGNET_NOMOUTH": {
+      "file": "assets/special/nomouth/SP_DS_MAGNET_NOMOUTH.png",
+      "w": 1024,
+      "h": 1536,
+      "display_w": 1024.0,
+      "display_h": 1536.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "CL_MANGA_SHY": {
+      "file": "assets/special/CL_MANGA_SHY.png",
+      "w": 1024,
+      "h": 1536,
+      "display_w": 1024.0,
+      "display_h": 1536.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_DS_CLOSED": {
+      "file": "assets/special/mouths/ds_CLOSED.png",
+      "w": 124,
+      "h": 46,
+      "display_w": 124.0,
+      "display_h": 46.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_DS_A": {
+      "file": "assets/special/mouths/ds_A.png",
+      "w": 346,
+      "h": 275,
+      "display_w": 346.0,
+      "display_h": 275.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_DS_O": {
+      "file": "assets/special/mouths/ds_O.png",
+      "w": 167,
+      "h": 180,
+      "display_w": 167.0,
+      "display_h": 180.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_DS_E": {
+      "file": "assets/special/mouths/ds_E.png",
+      "w": 369,
+      "h": 155,
+      "display_w": 369.0,
+      "display_h": 155.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_DS_U": {
+      "file": "assets/special/mouths/ds_U.png",
+      "w": 114,
+      "h": 94,
+      "display_w": 114.0,
+      "display_h": 94.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_CL_CLOSED": {
+      "file": "assets/special/mouths/cl_CLOSED.png",
+      "w": 83,
+      "h": 29,
+      "display_w": 83.0,
+      "display_h": 29.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_CL_A": {
+      "file": "assets/special/mouths/cl_A.png",
+      "w": 299,
+      "h": 177,
+      "display_w": 299.0,
+      "display_h": 177.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_CL_O": {
+      "file": "assets/special/mouths/cl_O.png",
+      "w": 172,
+      "h": 191,
+      "display_w": 172.0,
+      "display_h": 191.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_CL_E": {
+      "file": "assets/special/mouths/cl_E.png",
+      "w": 328,
+      "h": 128,
+      "display_w": 328.0,
+      "display_h": 128.0,
+      "scale": 100.0,
+      "native": true
+    },
+    "MOUTH_CL_U": {
+      "file": "assets/special/mouths/cl_U.png",
+      "w": 132,
+      "h": 85,
+      "display_w": 132.0,
+      "display_h": 85.0,
+      "scale": 100.0,
+      "native": true
+    }
+  }
+}

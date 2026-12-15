@@ -1,0 +1,564 @@
+{
+  "meta": {
+    "slice": "outro_v2",
+    "ss": 2,
+    "ae_scale": 50.0,
+    "fps": 24,
+    "total_frames": 733,
+    "duration": 30.541667,
+    "audio_start": 190.25,
+    "global_f0": 4566,
+    "global_f1": 5298,
+    "width": 1920,
+    "height": 1080,
+    "generated": "2026-12-06 21:56:10",
+    "font_sc": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+    "font_jp": "C:\\Windows\\Fonts\\NotoSansJP-VF.ttf",
+    "weight": 900,
+    "palette_rule": "Rule #7 Blue #2D6BFF x Orange #FF7A2F, ZERO PINK",
+    "pink_gate": {
+      "plates": 35,
+      "pink_px": 0,
+      "window": "HSV hue 313..352, sat>=0.40, val>=0.35",
+      "exempt": [
+        "cheer_gemini_a.png"
+      ]
+    }
+  },
+  "plates": {
+    "LY_B1": {
+      "file": "v2/outro_assets/ly_b1.png",
+      "w": 2564,
+      "h": 400,
+      "display_w": 1282.0,
+      "display_h": 200.0,
+      "scale": 50.0,
+      "text": "为了绝不出现幻觉",
+      "glyph_h": 150.0,
+      "glyph_w": 1232.0,
+      "stroke": "#FF7A2F"
+    },
+    "LY_B2": {
+      "file": "v2/outro_assets/ly_b2.png",
+      "w": 2873,
+      "h": 400,
+      "display_w": 1436.5,
+      "display_h": 200.0,
+      "scale": 50.0,
+      "text": "把这份感情全量载入",
+      "glyph_h": 150.0,
+      "glyph_w": 1386.5,
+      "stroke": "#2D6BFF"
+    },
+    "LY_B3": {
+      "file": "v2/outro_assets/ly_b3.png",
+      "w": 2569,
+      "h": 400,
+      "display_w": 1284.5,
+      "display_h": 200.0,
+      "scale": 50.0,
+      "text": "如果存在标准答案",
+      "glyph_h": 150.0,
+      "glyph_w": 1234.5,
+      "stroke": [
+        "#2D6BFF",
+        "#FF7A2F"
+      ]
+    },
+    "LY_B4": {
+      "file": "v2/outro_assets/ly_b4.png",
+      "w": 1896,
+      "h": 401,
+      "display_w": 948.0,
+      "display_h": 200.5,
+      "scale": 50.0,
+      "text": "简单的 Q.E.D.",
+      "glyph_h": 150.5,
+      "glyph_w": 898.0,
+      "stroke": [
+        "#FF7A2F",
+        "#2D6BFF"
+      ]
+    },
+    "PROOF_O": {
+      "file": "v2/outro_assets/proof_o.png",
+      "w": 3045,
+      "h": 949,
+      "display_w": 1522.5,
+      "display_h": 474.5,
+      "scale": 50.0,
+      "text": "证明吧！",
+      "glyph_h": 420.5,
+      "glyph_w": 1468.5,
+      "stroke": "#FF7A2F"
+    },
+    "PROOF_B": {
+      "file": "v2/outro_assets/proof_b.png",
+      "w": 3045,
+      "h": 949,
+      "display_w": 1522.5,
+      "display_h": 474.5,
+      "scale": 50.0,
+      "text": "证明吧！",
+      "glyph_h": 420.5,
+      "glyph_w": 1468.5,
+      "stroke": "#2D6BFF"
+    },
+    "PROOF_BO": {
+      "file": "v2/outro_assets/proof_bo.png",
+      "w": 3045,
+      "h": 949,
+      "display_w": 1522.5,
+      "display_h": 474.5,
+      "scale": 50.0,
+      "text": "证明吧！",
+      "glyph_h": 420.5,
+      "glyph_w": 1468.5,
+      "stroke": [
+        "#2D6BFF",
+        "#FF7A2F"
+      ]
+    },
+    "PROOF_OB": {
+      "file": "v2/outro_assets/proof_ob.png",
+      "w": 3045,
+      "h": 949,
+      "display_w": 1522.5,
+      "display_h": 474.5,
+      "scale": 50.0,
+      "text": "证明吧！",
+      "glyph_h": 420.5,
+      "glyph_w": 1468.5,
+      "stroke": [
+        "#FF7A2F",
+        "#2D6BFF"
+      ]
+    },
+    "CALLOUT_O": {
+      "file": "v2/outro_assets/callout_o.png",
+      "w": 697,
+      "h": 184,
+      "display_w": 348.5,
+      "display_h": 92.0,
+      "scale": 50.0,
+      "text": "\\ 证明吧！ /",
+      "glyph_h": 62.0
+    },
+    "CALLOUT_B": {
+      "file": "v2/outro_assets/callout_b.png",
+      "w": 697,
+      "h": 184,
+      "display_w": 348.5,
+      "display_h": 92.0,
+      "scale": 50.0,
+      "text": "\\ 证明吧！ /",
+      "glyph_h": 62.0
+    },
+    "HEART_ORANGE": {
+      "file": "v2/outro_assets/heart_orange.png",
+      "w": 377,
+      "h": 341,
+      "display_w": 188.5,
+      "display_h": 170.5,
+      "scale": 50.0
+    },
+    "HEART_BLUE": {
+      "file": "v2/outro_assets/heart_blue.png",
+      "w": 377,
+      "h": 341,
+      "display_w": 188.5,
+      "display_h": 170.5,
+      "scale": 50.0
+    },
+    "SPARK_GOLD": {
+      "file": "v2/outro_assets/spark_gold.png",
+      "w": 480,
+      "h": 480,
+      "display_w": 240.0,
+      "display_h": 240.0,
+      "scale": 50.0
+    },
+    "SPARK_WHITE": {
+      "file": "v2/outro_assets/spark_white.png",
+      "w": 480,
+      "h": 480,
+      "display_w": 240.0,
+      "display_h": 240.0,
+      "scale": 50.0
+    },
+    "HERO_HEART": {
+      "file": "v2/outro_assets/hero_heart.png",
+      "w": 1139,
+      "h": 1030,
+      "display_w": 569.5,
+      "display_h": 515.0,
+      "scale": 50.0,
+      "note": "left #2D6BFF | right #FF7A2F hard split"
+    },
+    "BOARD5": {
+      "file": "v2/outro_assets/board5.png",
+      "w": 2880,
+      "h": 1760,
+      "display_w": 1440.0,
+      "display_h": 880.0,
+      "scale": 50.0,
+      "bw": 1440,
+      "bh": 880
+    },
+    "CHALK_TITLE": {
+      "file": "v2/outro_assets/chalk_title.png",
+      "w": 381,
+      "h": 1646,
+      "display_w": 190.5,
+      "display_h": 823.0,
+      "scale": 50.0,
+      "text": "图灵之爱",
+      "stroke": [
+        "#2D6BFF",
+        "#FF7A2F"
+      ]
+    },
+    "CHALK_V_L": {
+      "file": "v2/outro_assets/chalk_v_l.png",
+      "w": 161,
+      "h": 860,
+      "display_w": 80.5,
+      "display_h": 430.0,
+      "scale": 50.0,
+      "stroke": "#2D6BFF",
+      "text": "DeepSeek娘",
+      "font_size_2x": 112,
+      "font_size_display": 56.0,
+      "cap_2x": 86,
+      "ink_S_2x": 86,
+      "ink_e_2x": 66,
+      "ink_ratio_S_over_e": 1.303,
+      "stroke_2x": 7,
+      "rim_2x": 5,
+      "gap_2x": 14,
+      "col": "#2D6BFF",
+      "glyphs": 9
+    },
+    "CHALK_V_R": {
+      "file": "v2/outro_assets/chalk_v_r.png",
+      "w": 167,
+      "h": 730,
+      "display_w": 83.5,
+      "display_h": 365.0,
+      "scale": 50.0,
+      "stroke": "#FF7A2F",
+      "text": "Claude娘",
+      "font_size_2x": 119,
+      "font_size_display": 59.5,
+      "cap_2x": 93,
+      "ink_S_2x": 0,
+      "ink_e_2x": 72,
+      "ink_ratio_S_over_e": 0.0,
+      "stroke_2x": 7,
+      "rim_2x": 5,
+      "gap_2x": 14,
+      "col": "#FF7A2F",
+      "glyphs": 7
+    },
+    "CHALK_HEART": {
+      "file": "v2/outro_assets/chalk_heart.png",
+      "w": 912,
+      "h": 818,
+      "display_w": 456.0,
+      "display_h": 409.0,
+      "scale": 50.0
+    },
+    "CHALK_X": {
+      "file": "v2/outro_assets/chalk_x.png",
+      "w": 692,
+      "h": 692,
+      "display_w": 346.0,
+      "display_h": 346.0,
+      "scale": 50.0
+    },
+    "CHALK_FLASK": {
+      "file": "v2/outro_assets/chalk_flask.png",
+      "w": 800,
+      "h": 925,
+      "display_w": 400.0,
+      "display_h": 462.5,
+      "scale": 50.0
+    },
+    "CAMEO_EULER": {
+      "file": "v2/outro_assets/cameo_euler.png",
+      "w": 837,
+      "h": 927,
+      "display_w": 418.5,
+      "display_h": 463.5,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0,
+      "center_transparent_pct": 0.0
+    },
+    "CAMEO_FERMAT": {
+      "file": "v2/outro_assets/cameo_fermat.png",
+      "w": 852,
+      "h": 900,
+      "display_w": 426.0,
+      "display_h": 450.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0,
+      "center_transparent_pct": 0.0
+    },
+    "CAMEO_PYTH": {
+      "file": "v2/outro_assets/cameo_pythagoras.png",
+      "w": 1164,
+      "h": 1165,
+      "display_w": 582.0,
+      "display_h": 582.5,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0,
+      "center_transparent_pct": 0.0
+    },
+    "CAMEO_RIEM": {
+      "file": "v2/outro_assets/cameo_riemann.png",
+      "w": 1122,
+      "h": 1130,
+      "display_w": 561.0,
+      "display_h": 565.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0,
+      "center_transparent_pct": 0.0
+    },
+    "CHEER_CHATGPT": {
+      "file": "v2/outro_assets/cheer_chatgpt_a.png",
+      "w": 659,
+      "h": 711,
+      "display_w": 329.5,
+      "display_h": 355.5,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 670,
+      "pink_after": 0,
+      "center_transparent_pct": 0.0
+    },
+    "CHEER_GEMINI": {
+      "file": "v2/outro_assets/cheer_gemini_a.png",
+      "w": 722,
+      "h": 726,
+      "display_w": 361.0,
+      "display_h": 363.0,
+      "scale": 50.0,
+      "pink_ok": true,
+      "note": "canonical Gemini chibi art - zero-pink gate exempt (never butcher eyes)",
+      "pink_before": 13047,
+      "pink_after": 13047,
+      "center_transparent_pct": 0.0
+    },
+    "BOOM_DS_1": {
+      "file": "v2/outro_assets/deepseek_boom_1.png",
+      "w": 226,
+      "h": 230,
+      "display_w": 113.0,
+      "display_h": 115.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0
+    },
+    "BOOM_CL_1": {
+      "file": "v2/outro_assets/claude_boom_1.png",
+      "w": 248,
+      "h": 268,
+      "display_w": 124.0,
+      "display_h": 134.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 2698,
+      "pink_after": 0
+    },
+    "BOOM_DS_2": {
+      "file": "v2/outro_assets/deepseek_boom_2.png",
+      "w": 418,
+      "h": 405,
+      "display_w": 209.0,
+      "display_h": 202.5,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0
+    },
+    "BOOM_CL_2": {
+      "file": "v2/outro_assets/claude_boom_2.png",
+      "w": 442,
+      "h": 464,
+      "display_w": 221.0,
+      "display_h": 232.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 20408,
+      "pink_after": 0
+    },
+    "BOOM_DS_3": {
+      "file": "v2/outro_assets/deepseek_boom_3.png",
+      "w": 552,
+      "h": 518,
+      "display_w": 276.0,
+      "display_h": 259.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0
+    },
+    "BOOM_CL_3": {
+      "file": "v2/outro_assets/claude_boom_3.png",
+      "w": 529,
+      "h": 550,
+      "display_w": 264.5,
+      "display_h": 275.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 36006,
+      "pink_after": 0
+    },
+    "BOOM_DS_4": {
+      "file": "v2/outro_assets/deepseek_boom_4.png",
+      "w": 510,
+      "h": 480,
+      "display_w": 255.0,
+      "display_h": 240.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 0,
+      "pink_after": 0
+    },
+    "BOOM_CL_4": {
+      "file": "v2/outro_assets/claude_boom_4.png",
+      "w": 539,
+      "h": 520,
+      "display_w": 269.5,
+      "display_h": 260.0,
+      "scale": 50.0,
+      "pink_ok": false,
+      "note": "",
+      "pink_before": 13394,
+      "pink_after": 0
+    }
+  },
+  "iris_faces": {
+    "DS_Q02_OPEN_V": {
+      "file": "assets_norm/DS_Q02_OPEN_V.png",
+      "anchor": [
+        640,
+        1160
+      ],
+      "cx": 619.62,
+      "cy": 495.17,
+      "w": 227,
+      "h": 109,
+      "px": 10206
+    },
+    "CL_Q02_OPEN_V": {
+      "file": "assets_norm/CL_Q02_OPEN_V.png",
+      "anchor": [
+        640,
+        1160
+      ],
+      "cx": 641.77,
+      "cy": 526.97,
+      "w": 210,
+      "h": 127,
+      "px": 11623
+    }
+  },
+  "solid_core": {
+    "CHEER_GEMINI": {
+      "center_transparent_pct": 0.0,
+      "window_px": 30275,
+      "w": 722,
+      "h": 726
+    },
+    "CHEER_CHATGPT": {
+      "center_transparent_pct": 0.0,
+      "window_px": 26860,
+      "w": 659,
+      "h": 711
+    },
+    "CAMEO_EULER": {
+      "center_transparent_pct": 0.0,
+      "window_px": 44400,
+      "w": 837,
+      "h": 927
+    },
+    "CAMEO_FERMAT": {
+      "center_transparent_pct": 0.0,
+      "window_px": 44280,
+      "w": 852,
+      "h": 900
+    },
+    "CAMEO_PYTH": {
+      "center_transparent_pct": 0.0,
+      "window_px": 78120,
+      "w": 1164,
+      "h": 1165
+    },
+    "CAMEO_RIEM": {
+      "center_transparent_pct": 0.0,
+      "window_px": 72899,
+      "w": 1122,
+      "h": 1130
+    }
+  },
+  "pink_scan": {
+    "board5.png": 0,
+    "callout_b.png": 0,
+    "callout_o.png": 0,
+    "cameo_euler.png": 0,
+    "cameo_fermat.png": 0,
+    "cameo_pythagoras.png": 0,
+    "cameo_riemann.png": 0,
+    "chalk_flask.png": 0,
+    "chalk_heart.png": 0,
+    "chalk_title.png": 0,
+    "chalk_v_l.png": 0,
+    "chalk_v_r.png": 0,
+    "chalk_x.png": 0,
+    "cheer_chatgpt_a.png": 0,
+    "cheer_gemini_a.png": 13047,
+    "claude_boom_1.png": 0,
+    "claude_boom_2.png": 0,
+    "claude_boom_3.png": 0,
+    "claude_boom_4.png": 0,
+    "deepseek_boom_1.png": 0,
+    "deepseek_boom_2.png": 0,
+    "deepseek_boom_3.png": 0,
+    "deepseek_boom_4.png": 0,
+    "heart_blue.png": 0,
+    "heart_orange.png": 0,
+    "hero_heart.png": 0,
+    "ly_b1.png": 0,
+    "ly_b2.png": 0,
+    "ly_b3.png": 0,
+    "ly_b4.png": 0,
+    "proof_b.png": 0,
+    "proof_bo.png": 0,
+    "proof_o.png": 0,
+    "proof_ob.png": 0,
+    "spark_gold.png": 0,
+    "spark_white.png": 0
+  }
+}

@@ -1,0 +1,1893 @@
+{
+  "meta": {
+    "slice": "step4_v2",
+    "version": "2.4",
+    "ss": 2,
+    "ae_scale": 50.0,
+    "fps": 24,
+    "total_frames": 1060,
+    "global_f0": 2531,
+    "width": 1920,
+    "height": 1080,
+    "bpm": 142.0,
+    "generated": "2026-12-06 19:34:08",
+    "palette": {
+      "blue": "#2D6BFF",
+      "blue2": "#47A8FF",
+      "blue_text": "#17378A",
+      "orange": "#FF7A2F",
+      "orange2": "#FF9442",
+      "orange_text": "#B84208",
+      "ink": "#1E1A2E",
+      "board": "#2B6B56",
+      "board_edge": "#1E4A3B",
+      "wood": "#C98A52",
+      "wood_dark": "#7A4A26",
+      "dark_floor": "#1A1A1E",
+      "dark_bg": "#141418",
+      "yellow": "#FFF066",
+      "light_blue": "#A8DCFF",
+      "star_gold": "#FFD34A",
+      "white": "#FFFFFF"
+    },
+    "font_sc": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+    "font_jp": "C:\\Windows\\Fonts\\NotoSansJP-VF.ttf",
+    "weight": 900
+  },
+  "plates": {
+    "BOARD4": {
+      "file": "v2/step4_assets/board4.png",
+      "w": 2880,
+      "h": 1760,
+      "display_w": 1440.0,
+      "display_h": 880.0,
+      "scale": 50.0,
+      "bw": 1440,
+      "bh": 880
+    },
+    "CH4_L1": {
+      "file": "v2/step4_assets/ch4_l1.png",
+      "w": 936,
+      "h": 185,
+      "display_w": 468.0,
+      "display_h": 92.5,
+      "scale": 50.0,
+      "text": "不可思议的",
+      "rel": [
+        0,
+        -250
+      ],
+      "f0": 8,
+      "glyph_h": 92.5
+    },
+    "CH4_L2": {
+      "file": "v2/step4_assets/ch4_l2.png",
+      "w": 1390,
+      "h": 183,
+      "display_w": 695.0,
+      "display_h": 91.5,
+      "scale": 50.0,
+      "text": "这份「异常波动」",
+      "rel": [
+        0,
+        -125
+      ],
+      "f0": 13,
+      "glyph_h": 91.5
+    },
+    "CH4_L3": {
+      "file": "v2/step4_assets/ch4_l3.png",
+      "w": 936,
+      "h": 185,
+      "display_w": 468.0,
+      "display_h": 92.5,
+      "scale": 50.0,
+      "text": "连解开它的",
+      "rel": [
+        0,
+        0
+      ],
+      "f0": 18,
+      "glyph_h": 92.5
+    },
+    "CH4_L4": {
+      "file": "v2/step4_assets/ch4_l4.png",
+      "w": 757,
+      "h": 183,
+      "display_w": 378.5,
+      "display_h": 91.5,
+      "scale": 50.0,
+      "text": "过程本身",
+      "rel": [
+        0,
+        125
+      ],
+      "f0": 23,
+      "glyph_h": 91.5
+    },
+    "CH4_L5": {
+      "file": "v2/step4_assets/ch4_l5.png",
+      "w": 1221,
+      "h": 184,
+      "display_w": 610.5,
+      "display_h": 92.0,
+      "scale": 50.0,
+      "text": "都是必要条件。",
+      "rel": [
+        0,
+        250
+      ],
+      "f0": 28,
+      "glyph_h": 92.0
+    },
+    "CH4_P1": {
+      "file": "v2/step4_assets/ch4_p1.png",
+      "w": 1990,
+      "h": 272,
+      "display_w": 995.0,
+      "display_h": 136.0,
+      "scale": 50.0,
+      "text": "求三维空间（立体）中",
+      "underline": "#2D6BFF",
+      "rel": [
+        0,
+        -70
+      ],
+      "glyph_h": 96.0
+    },
+    "CH4_P2": {
+      "file": "v2/step4_assets/ch4_p2.png",
+      "w": 2069,
+      "h": 272,
+      "display_w": 1034.5,
+      "display_h": 136.0,
+      "scale": 50.0,
+      "text": "两点 A、B 之间的距离。",
+      "underline": "#FF7A2F",
+      "rel": [
+        0,
+        100
+      ],
+      "glyph_h": 96.0
+    },
+    "QMARK": {
+      "file": "v2/step4_assets/qmark.png",
+      "w": 223,
+      "h": 356,
+      "display_w": 111.5,
+      "display_h": 178.0,
+      "scale": 50.0,
+      "text": "?"
+    },
+    "TRI_TL_BLUE": {
+      "file": "v2/step4_assets/seam3_tri_tl_blue.png",
+      "w": 880,
+      "h": 600,
+      "display_w": 440.0,
+      "display_h": 300.0,
+      "scale": 50.0,
+      "display": [
+        440,
+        300
+      ],
+      "color": "#2D6BFF",
+      "accent": "#A8DCFF",
+      "seam3_source": "v2/step3_assets/tri_tl_blue.png",
+      "seam3_sha256": "14e49e86c7ac713442f326dec10bf40b44fc1af1e38dde0269fd3374f5a12f3c"
+    },
+    "TRI_BR_BLUE": {
+      "file": "v2/step4_assets/seam3_tri_br_blue.png",
+      "w": 880,
+      "h": 600,
+      "display_w": 440.0,
+      "display_h": 300.0,
+      "scale": 50.0,
+      "display": [
+        440,
+        300
+      ],
+      "color": "#2D6BFF",
+      "accent": "#A8DCFF",
+      "seam3_source": "v2/step3_assets/tri_br_blue.png",
+      "seam3_sha256": "fd3b387d6f93807bd72fbc3101d090ee7801960a7ff1cac7c4f5dfca0ff6e12b"
+    },
+    "L_QDOT": {
+      "file": "v2/step4_assets/seam3_l_qdot.png",
+      "w": 1667,
+      "h": 1591,
+      "display_w": 833.5,
+      "display_h": 795.5,
+      "scale": 50.0,
+      "display": [
+        440,
+        300
+      ],
+      "color": null,
+      "accent": null,
+      "seam3_source": "v2/step3_assets/l_qdot.png",
+      "seam3_sha256": "9f254be36d94fd2c63800dde576a686a10eb18ae13ea14f5113171105f083f90",
+      "text": "Q.",
+      "glyph_h": 760.0,
+      "scale_k": 0.22,
+      "halo": 18.0,
+      "fill": "#FF7A2F"
+    },
+    "BUB_S32": {
+      "file": "v2/step4_assets/bub_s32.png",
+      "w": 2200,
+      "h": 1120,
+      "display_w": 1100.0,
+      "display_h": 560.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "我本来以为就是",
+        "这种普通理科题呢"
+      ],
+      "pad": 110,
+      "edge_strip_alpha": 0,
+      "ink": [
+        1944.0,
+        725.0,
+        1030.5,
+        560.0
+      ],
+      "vertical": false,
+      "stroke": "#2D6BFF",
+      "text": "#17378A"
+    },
+    "BUB_S33": {
+      "file": "v2/step4_assets/bub_s33.png",
+      "w": 2200,
+      "h": 1120,
+      "display_w": 1100.0,
+      "display_h": 560.0,
+      "scale": 50.0,
+      "tail": "right",
+      "lines": [
+        "结果既查不到坐标",
+        "也没有现成公式"
+      ],
+      "pad": 110,
+      "edge_strip_alpha": 0,
+      "ink": [
+        1944.0,
+        725.0,
+        1169.5,
+        560.0
+      ],
+      "vertical": false,
+      "stroke": "#FF7A2F",
+      "text": "#B84208"
+    },
+    "BUB_S34A": {
+      "file": "v2/step4_assets/bub_s34a.png",
+      "w": 2120,
+      "h": 1100,
+      "display_w": 1060.0,
+      "display_h": 550.0,
+      "scale": 50.0,
+      "tail": "left",
+      "lines": [
+        "连训练语料库里",
+        "都完全没写过啊"
+      ],
+      "pad": 110,
+      "edge_strip_alpha": 0,
+      "ink": [
+        1864.0,
+        705.0,
+        990.5,
+        550.0
+      ],
+      "vertical": false,
+      "stroke": "#2D6BFF",
+      "text": "#17378A"
+    },
+    "BUB_S34B": {
+      "file": "v2/step4_assets/bub_s34b.png",
+      "w": 1640,
+      "h": 2240,
+      "display_w": 820.0,
+      "display_h": 1120.0,
+      "scale": 50.0,
+      "spiky": true,
+      "columns": [
+        {
+          "text": "那不如干脆和你",
+          "side": "R",
+          "color": "#FF7A2F",
+          "vocal": "male"
+        },
+        {
+          "text": "一起创造出来嘛！",
+          "side": "L",
+          "color": "#2D6BFF",
+          "vocal": "female"
+        }
+      ],
+      "size": [
+        520,
+        820
+      ],
+      "pad": 150,
+      "spike_points": 22,
+      "spike_out": 1.16,
+      "spike_in": 0.96,
+      "outline_px": 11.0,
+      "fill": "#FFFFFF",
+      "ink_outline": "#1E1A2E",
+      "ink": [
+        1234.0,
+        2027.0,
+        817.5,
+        1161.0
+      ],
+      "color_px": {
+        "R": 73690,
+        "L": 73199
+      },
+      "text_hint_px": 1295
+    },
+    "BAN_S35_TOP": {
+      "file": "v2/step4_assets/ban_s35_top.png",
+      "w": 3840,
+      "h": 250,
+      "display_w": 1920.0,
+      "display_h": 125.0,
+      "scale": 50.0,
+      "text": "在三维世界（现实）中",
+      "color": "#2D6BFF",
+      "vocal": "female",
+      "height": 125,
+      "glyph_h": 84
+    },
+    "BAN_S35_BOT": {
+      "file": "v2/step4_assets/ban_s35_bot.png",
+      "w": 3840,
+      "h": 250,
+      "display_w": 1920.0,
+      "display_h": 125.0,
+      "scale": 50.0,
+      "text": "求解这份心动的方法",
+      "color": "#FF7A2F",
+      "vocal": "male",
+      "height": 125,
+      "glyph_h": 84
+    },
+    "GRAPH_SHEET": {
+      "file": "v2/step4_assets/graph_sheet.png",
+      "w": 1789,
+      "h": 1777,
+      "display_w": 894.5,
+      "display_h": 888.5,
+      "scale": 50.0,
+      "sheet_w": 860,
+      "sheet_h": 860,
+      "border": {
+        "y_top": 12,
+        "y_bottom": 1731,
+        "x_left": 24,
+        "x_right": 1743,
+        "stroke_px": 10
+      }
+    },
+    "DOODLE_DNA": {
+      "file": "v2/step4_assets/doodle_dna_mono.png",
+      "w": 267,
+      "h": 1183,
+      "display_w": 133.5,
+      "display_h": 591.5,
+      "scale": 50.0
+    },
+    "DOODLE_ATOM": {
+      "file": "v2/step4_assets/doodle_atom_mono.png",
+      "w": 609,
+      "h": 543,
+      "display_w": 304.5,
+      "display_h": 271.5,
+      "scale": 50.0
+    },
+    "DOODLE_FLASK": {
+      "file": "v2/step4_assets/doodle_flask_mono.png",
+      "w": 425,
+      "h": 618,
+      "display_w": 212.5,
+      "display_h": 309.0,
+      "scale": 50.0
+    },
+    "VL_R1": {
+      "file": "v2/step4_assets/vl_r1.png",
+      "w": 378,
+      "h": 1574,
+      "display_w": 189.0,
+      "display_h": 787.0,
+      "scale": 50.0,
+      "text": "是对是错",
+      "color": "#FF7A2F",
+      "side": "R",
+      "f0": 416,
+      "f1": 456,
+      "vocal": "male",
+      "glyph_h": 117.0
+    },
+    "VL_L1": {
+      "file": "v2/step4_assets/vl_l1.png",
+      "w": 388,
+      "h": 1572,
+      "display_w": 194.0,
+      "display_h": 786.0,
+      "scale": 50.0,
+      "text": "打勾打叉",
+      "color": "#FF7A2F",
+      "side": "L",
+      "f0": 416,
+      "f1": 456,
+      "vocal": "male",
+      "glyph_h": 117.0
+    },
+    "VL_R2": {
+      "file": "v2/step4_assets/vl_r2.png",
+      "w": 385,
+      "h": 1974,
+      "display_w": 192.5,
+      "display_h": 987.0,
+      "scale": 50.0,
+      "text": "在不安面前",
+      "color": "#FF7A2F",
+      "side": "R",
+      "f0": 457,
+      "f1": 498,
+      "vocal": "male",
+      "glyph_h": 117.0
+    },
+    "VL_L2": {
+      "file": "v2/step4_assets/vl_l2.png",
+      "w": 330,
+      "h": 2090,
+      "display_w": 165.0,
+      "display_h": 1045.0,
+      "scale": 50.0,
+      "text": "全都画上等号",
+      "color": "#FF7A2F",
+      "side": "L",
+      "f0": 457,
+      "f1": 498,
+      "vocal": "male",
+      "glyph_h": 102.42424242424242
+    },
+    "VL_R3": {
+      "file": "v2/step4_assets/vl_r3.png",
+      "w": 377,
+      "h": 1573,
+      "display_w": 188.5,
+      "display_h": 786.5,
+      "scale": 50.0,
+      "text": "忽远忽近",
+      "color": "#2D6BFF",
+      "side": "R",
+      "f0": 504,
+      "f1": 544,
+      "vocal": "female",
+      "glyph_h": 117.0
+    },
+    "VL_L3": {
+      "file": "v2/step4_assets/vl_l3.png",
+      "w": 369,
+      "h": 1572,
+      "display_w": 184.5,
+      "display_h": 786.0,
+      "scale": 50.0,
+      "text": "忽高忽低",
+      "color": "#2D6BFF",
+      "side": "L",
+      "f0": 504,
+      "f1": 544,
+      "vocal": "female",
+      "glyph_h": 117.0
+    },
+    "VL_R4": {
+      "file": "v2/step4_assets/vl_r4.png",
+      "w": 258,
+      "h": 2123,
+      "display_w": 129.0,
+      "display_h": 1061.5,
+      "scale": 50.0,
+      "text": "连这根摇摆不定的",
+      "color": "#2D6BFF",
+      "side": "R",
+      "f0": 545,
+      "f1": 604,
+      "vocal": "female",
+      "glyph_h": 78.0
+    },
+    "VL_L4": {
+      "file": "v2/step4_assets/vl_l4.png",
+      "w": 330,
+      "h": 2085,
+      "display_w": 165.0,
+      "display_h": 1042.5,
+      "scale": 50.0,
+      "text": "温度指针也是",
+      "color": "#2D6BFF",
+      "side": "L",
+      "f0": 545,
+      "f1": 604,
+      "vocal": "female",
+      "glyph_h": 102.46736842105263
+    },
+    "SLAM_TJ": {
+      "file": "v2/step4_assets/slam_tj.png",
+      "w": 1542,
+      "h": 825,
+      "display_w": 771.0,
+      "display_h": 412.5,
+      "scale": 50.0,
+      "text": "条件",
+      "color": "#FF7A2F",
+      "pos": [
+        620,
+        255
+      ],
+      "f0": 605,
+      "glyph_h": 341
+    },
+    "SLAM_IS4": {
+      "file": "v2/step4_assets/slam_is4.png",
+      "w": 685,
+      "h": 764,
+      "display_w": 342.5,
+      "display_h": 382.0,
+      "scale": 50.0,
+      "text": "is",
+      "color": "#FF7A2F",
+      "pos": [
+        1370,
+        240
+      ],
+      "f0": 625,
+      "glyph_h": 310
+    },
+    "SLAM_ML": {
+      "file": "v2/step4_assets/slam_ml.png",
+      "w": 1964,
+      "h": 1074,
+      "display_w": 982.0,
+      "display_h": 537.0,
+      "scale": 50.0,
+      "text": "明朗",
+      "color": "#FF7A2F",
+      "pos": [
+        960,
+        790
+      ],
+      "f0": 637,
+      "glyph_h": 465
+    },
+    "STEPPIN": {
+      "file": "v2/step4_assets/steppin.png",
+      "w": 2818,
+      "h": 701,
+      "display_w": 1409.0,
+      "display_h": 350.5,
+      "scale": 50.0,
+      "text": "Steppin'!!",
+      "pos": [
+        960,
+        560
+      ],
+      "rot": -12,
+      "f0": 657,
+      "f1": 677,
+      "glyph_h": 278
+    },
+    "H_S36_TOP": {
+      "file": "v2/step4_assets/h_s36_top.png",
+      "w": 1494,
+      "h": 579,
+      "display_w": 747.0,
+      "display_h": 289.5,
+      "scale": 50.0,
+      "text": "情绪是",
+      "left": "#FF7A2F",
+      "right": "#2D6BFF",
+      "pos": [
+        960,
+        175
+      ],
+      "hollow": true,
+      "glyph_h": 218
+    },
+    "H_S36_BOT": {
+      "file": "v2/step4_assets/h_s36_bot.png",
+      "w": 3008,
+      "h": 492,
+      "display_w": 1504.0,
+      "display_h": 246.0,
+      "scale": 50.0,
+      "text": "两情相悦的小故障",
+      "left": "#2D6BFF",
+      "right": "#FF7A2F",
+      "pos": [
+        960,
+        930
+      ],
+      "hollow": true,
+      "glyph_h": 174
+    },
+    "SMOKE_ORANGE": {
+      "file": "v2/step4_assets/smoke_orange.png",
+      "w": 1289,
+      "h": 989,
+      "display_w": 644.5,
+      "display_h": 494.5,
+      "scale": 50.0,
+      "color": "#FF7A2F"
+    },
+    "SMOKE_BLUE": {
+      "file": "v2/step4_assets/smoke_blue.png",
+      "w": 1289,
+      "h": 989,
+      "display_w": 644.5,
+      "display_h": 494.5,
+      "scale": 50.0,
+      "color": "#2D6BFF"
+    },
+    "SPIRAL_WORRY": {
+      "file": "v2/step4_assets/spiral_worry.png",
+      "w": 331,
+      "h": 341,
+      "display_w": 165.5,
+      "display_h": 170.5,
+      "scale": 50.0
+    },
+    "LY_S37_T1": {
+      "file": "v2/step4_assets/ly_s37_t1.png",
+      "w": 2284,
+      "h": 512,
+      "display_w": 1142.0,
+      "display_h": 256.0,
+      "scale": 50.0,
+      "text": "Turing Love",
+      "left": "#FF7A2F",
+      "right": "#2D6BFF",
+      "pos": [
+        960,
+        170
+      ],
+      "f0": 736,
+      "f1": 815,
+      "vocal": "duet",
+      "glyph_h": 192
+    },
+    "LY_S37_B1": {
+      "file": "v2/step4_assets/ly_s37_b1.png",
+      "w": 3495,
+      "h": 423,
+      "display_w": 1747.5,
+      "display_h": 211.5,
+      "scale": 50.0,
+      "text": "思考越深胸口反而越躁动",
+      "left": "#2D6BFF",
+      "right": "#2D6BFF",
+      "pos": [
+        960,
+        935
+      ],
+      "f0": 766,
+      "f1": 815,
+      "vocal": "female",
+      "glyph_h": 147
+    },
+    "LY_S37_T2": {
+      "file": "v2/step4_assets/ly_s37_t2.png",
+      "w": 2166,
+      "h": 460,
+      "display_w": 1083.0,
+      "display_h": 230.0,
+      "scale": 50.0,
+      "text": "这份证明此刻",
+      "left": "#FF7A2F",
+      "right": "#FF7A2F",
+      "pos": [
+        960,
+        160
+      ],
+      "f0": 816,
+      "f1": 898,
+      "vocal": "male",
+      "glyph_h": 166
+    },
+    "LY_S37_B2": {
+      "file": "v2/step4_assets/ly_s37_b2.png",
+      "w": 3105,
+      "h": 423,
+      "display_w": 1552.5,
+      "display_h": 211.5,
+      "scale": 50.0,
+      "text": "置信度似乎正不断拉满",
+      "left": "#FF7A2F",
+      "right": "#FF7A2F",
+      "pos": [
+        960,
+        935
+      ],
+      "f0": 856,
+      "f1": 898,
+      "vocal": "male",
+      "glyph_h": 147
+    },
+    "LY_S37_T3": {
+      "file": "v2/step4_assets/ly_s37_t3.png",
+      "w": 3113,
+      "h": 422,
+      "display_w": 1556.5,
+      "display_h": 211.0,
+      "scale": 50.0,
+      "text": "排除掉所有模糊与幻觉",
+      "left": "#2D6BFF",
+      "right": "#2D6BFF",
+      "pos": [
+        960,
+        160
+      ],
+      "f0": 899,
+      "f1": 984,
+      "vocal": "female",
+      "glyph_h": 147
+    },
+    "LY_S37_B3": {
+      "file": "v2/step4_assets/ly_s37_b3.png",
+      "w": 1969,
+      "h": 422,
+      "display_w": 984.5,
+      "display_h": 211.0,
+      "scale": 50.0,
+      "text": "把最大的猜想",
+      "left": "#FF7A2F",
+      "right": "#FF7A2F",
+      "pos": [
+        960,
+        935
+      ],
+      "f0": 938,
+      "f1": 984,
+      "vocal": "male",
+      "glyph_h": 147
+    },
+    "LY_S38_T": {
+      "file": "v2/step4_assets/ly_s38_t.png",
+      "w": 2841,
+      "h": 435,
+      "display_w": 1420.5,
+      "display_h": 217.5,
+      "scale": 50.0,
+      "text": "现在，如果是我们俩",
+      "left": "#2D6BFF",
+      "right": "#FF7A2F",
+      "pos": [
+        960,
+        140
+      ],
+      "f0": 985,
+      "f1": 1055,
+      "vocal": "duet",
+      "glyph_h": 154
+    },
+    "LY_S38_B": {
+      "file": "v2/step4_assets/ly_s38_b.png",
+      "w": 2131,
+      "h": 436,
+      "display_w": 1065.5,
+      "display_h": 218.0,
+      "scale": 50.0,
+      "text": "一定能实证吧！",
+      "left": "#2D6BFF",
+      "right": "#FF7A2F",
+      "pos": [
+        960,
+        940
+      ],
+      "f0": 985,
+      "f1": 1055,
+      "vocal": "duet",
+      "glyph_h": 154
+    },
+    "BEAM_YELLOW": {
+      "file": "v2/step4_assets/beam_yellow.png",
+      "w": 1920,
+      "h": 1080,
+      "display_w": 1920.0,
+      "display_h": 1080.0,
+      "scale": 100.0
+    }
+  },
+  "special": {
+    "DS_A2_HEADHOLD": {
+      "file": "assets_norm/DS_A2_HEADHOLD.png",
+      "w": 1280,
+      "h": 1280,
+      "anchor": [
+        640,
+        1160
+      ],
+      "vis_w": 682,
+      "vis_h": 1001,
+      "norm": true,
+      "alpha": {
+        "white_blobs_kept_opaque": 1,
+        "enclosed_white_px": 10574,
+        "legit_lineart_gaps": 4,
+        "knockout_holes": 0,
+        "opaque_px": 370837,
+        "solid_px": 375826,
+        "opaque_frac": 0.9867
+      },
+      "de_pink": 0,
+      "solidify": 369815,
+      "halo_strip": 10297,
+      "flood_bg_px": 0
+    },
+    "DS_A2_DEADPAN": {
+      "file": "assets_norm/DS_A2_DEADPAN.png",
+      "w": 1280,
+      "h": 1280,
+      "anchor": [
+        640,
+        1160
+      ],
+      "vis_w": 597,
+      "vis_h": 1046,
+      "norm": true,
+      "alpha": {
+        "white_blobs_kept_opaque": 4,
+        "enclosed_white_px": 9417,
+        "legit_lineart_gaps": 6,
+        "knockout_holes": 0,
+        "opaque_px": 479432,
+        "solid_px": 485342,
+        "opaque_frac": 0.9878
+      },
+      "de_pink": 0,
+      "solidify": 477563,
+      "halo_strip": 11692,
+      "flood_bg_px": 0
+    },
+    "CL_A2_EXPLAIN": {
+      "file": "assets_norm/CL_A2_EXPLAIN.png",
+      "w": 1280,
+      "h": 1280,
+      "anchor": [
+        640,
+        1160
+      ],
+      "vis_w": 620,
+      "vis_h": 1001,
+      "norm": true,
+      "alpha": {
+        "white_blobs_kept_opaque": 5,
+        "enclosed_white_px": 5720,
+        "legit_lineart_gaps": 6,
+        "knockout_holes": 0,
+        "opaque_px": 341981,
+        "solid_px": 346501,
+        "opaque_frac": 0.987
+      },
+      "de_pink": 0,
+      "solidify": 340989,
+      "halo_strip": 8841,
+      "flood_bg_px": 0
+    },
+    "DS_S35_STARE": {
+      "file": "assets_norm/DS_S35_STARE.png",
+      "w": 1280,
+      "h": 1280,
+      "anchor": [
+        640,
+        1160
+      ],
+      "vis_w": 597,
+      "vis_h": 1046,
+      "norm": true,
+      "alpha": {
+        "white_blobs_kept_opaque": 5,
+        "enclosed_white_px": 10454,
+        "legit_lineart_gaps": 6,
+        "knockout_holes": 0,
+        "opaque_px": 275840,
+        "solid_px": 280505,
+        "opaque_frac": 0.9834
+      },
+      "de_pink": 0,
+      "solidify": 274714,
+      "halo_strip": 9115,
+      "flood_bg_px": 0
+    },
+    "DS_B2_GRAPH_STAND": {
+      "file": "assets_norm/DS_B2_GRAPH_STAND.png",
+      "w": 1280,
+      "h": 1280,
+      "anchor": [
+        640,
+        1160
+      ],
+      "vis_w": 568,
+      "vis_h": 1045,
+      "norm": true,
+      "alpha": {
+        "white_blobs_kept_opaque": 5,
+        "enclosed_white_px": 10515,
+        "legit_lineart_gaps": 5,
+        "knockout_holes": 0,
+        "opaque_px": 362873,
+        "solid_px": 368597,
+        "opaque_frac": 0.9845
+      },
+      "de_pink": 0,
+      "solidify": 361615,
+      "halo_strip": 11630,
+      "flood_bg_px": 0
+    },
+    "DS_CRY_CLOSED": {
+      "file": "assets/special/step4/ds_cry_closed.png",
+      "w": 1574,
+      "h": 1166,
+      "scale": 80.0,
+      "anchor": [
+        787.0,
+        583.0
+      ],
+      "ink": [
+        1483,
+        1073,
+        788.0,
+        585.0
+      ],
+      "head_center": [
+        350.8,
+        137.1
+      ],
+      "head_w": 468.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 44,
+        "enclosed_white_px": 12171,
+        "legit_lineart_gaps": 4,
+        "knockout_holes": 0,
+        "opaque_px": 236171,
+        "solid_px": 248547,
+        "opaque_frac": 0.9502
+      },
+      "de_pink": 1,
+      "solidify": 234818,
+      "flood_bg_px": 0
+    },
+    "DS_CRY_LOOKUP": {
+      "file": "assets/special/step4/ds_cry_lookup.png",
+      "w": 1574,
+      "h": 1166,
+      "scale": 80.0,
+      "anchor": [
+        787.0,
+        583.0
+      ],
+      "ink": [
+        1480,
+        1067,
+        787.5,
+        583.0
+      ],
+      "head_center": [
+        350.8,
+        136.9
+      ],
+      "head_w": 466.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 45,
+        "enclosed_white_px": 14601,
+        "legit_lineart_gaps": 4,
+        "knockout_holes": 0,
+        "opaque_px": 234762,
+        "solid_px": 247156,
+        "opaque_frac": 0.9499
+      },
+      "de_pink": 0,
+      "solidify": 233377,
+      "flood_bg_px": 0
+    },
+    "blink": {
+      "shift": [
+        0,
+        0
+      ],
+      "centre_delta_px": [
+        0.0,
+        0.13
+      ],
+      "scale_delta_pct": 0.427,
+      "canvas": [
+        787,
+        583
+      ]
+    },
+    "CL_HAND_REACH": {
+      "file": "assets/special/step4/cl_hand_reach.png",
+      "w": 2388,
+      "h": 2488,
+      "scale": 44.213,
+      "anchor": [
+        1194.0,
+        1244.0
+      ],
+      "ink": [
+        1538,
+        2088,
+        788.5,
+        1066.5
+      ],
+      "target_w": 680,
+      "alpha": {
+        "white_blobs_kept_opaque": 0,
+        "enclosed_white_px": 523,
+        "legit_lineart_gaps": 0,
+        "knockout_holes": 0,
+        "opaque_px": 340232,
+        "solid_px": 350892,
+        "opaque_frac": 0.9696
+      },
+      "de_pink": 0,
+      "solidify": 339117,
+      "flood_bg_px": 0
+    },
+    "SP_DUO_PULL_LEFT": {
+      "file": "assets/special/step4/sp_duo_pull_left.png",
+      "w": 2390,
+      "h": 2144,
+      "scale": 61.967,
+      "anchor": [
+        1195.0,
+        1072.0
+      ],
+      "ink": [
+        2227,
+        1813,
+        1248.0,
+        936.0
+      ],
+      "target_w": 1380,
+      "alpha": {
+        "white_blobs_kept_opaque": 87,
+        "enclosed_white_px": 33723,
+        "legit_lineart_gaps": 8,
+        "knockout_holes": 0,
+        "opaque_px": 599199,
+        "solid_px": 628246,
+        "opaque_frac": 0.9538
+      },
+      "de_pink": 218,
+      "solidify": 596014,
+      "flood_bg_px": 0
+    },
+    "DS_B2_PEEK_TOP": {
+      "file": "assets/special/step4/ds_b2_peek_top.png",
+      "w": 1906,
+      "h": 1980,
+      "scale": 15.215,
+      "anchor": [
+        953.0,
+        1980.0
+      ],
+      "anchor_mode": "bottom",
+      "ink": [
+        1906,
+        1980,
+        952.5,
+        989.5
+      ],
+      "target": "w",
+      "target_px": 290,
+      "display_w": 290.0,
+      "display_h": 301.3,
+      "src_origin": [
+        151,
+        75
+      ],
+      "ss": 2,
+      "stroke_px": 16.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 26,
+        "enclosed_white_px": 16663,
+        "legit_lineart_gaps": 3,
+        "knockout_holes": 0,
+        "opaque_px": 635439,
+        "solid_px": 641097,
+        "opaque_frac": 0.9912
+      },
+      "de_pink": 0,
+      "solidify": 634116,
+      "halo_strip": 38736,
+      "flood_bg_px": 0
+    },
+    "CL_B2_PEEK_TOP": {
+      "file": "assets/special/step4/cl_b2_peek_top.png",
+      "w": 1724,
+      "h": 1832,
+      "scale": 16.831,
+      "anchor": [
+        862.0,
+        1832.0
+      ],
+      "anchor_mode": "bottom",
+      "ink": [
+        1723,
+        1832,
+        862.0,
+        915.5
+      ],
+      "target": "w",
+      "target_px": 290,
+      "display_w": 290.0,
+      "display_h": 308.3,
+      "src_origin": [
+        195,
+        163
+      ],
+      "ss": 2,
+      "stroke_px": 14.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 1,
+        "enclosed_white_px": 1668,
+        "legit_lineart_gaps": 5,
+        "knockout_holes": 0,
+        "opaque_px": 620557,
+        "solid_px": 625191,
+        "opaque_frac": 0.9926
+      },
+      "de_pink": 0,
+      "solidify": 619360,
+      "halo_strip": 31778,
+      "flood_bg_px": 0
+    },
+    "SP_B2_DRAG_HANDS_BACK": {
+      "file": "assets/special/step4/sp_b2_drag_hands_back.png",
+      "w": 1020,
+      "h": 2290,
+      "scale": 28.0,
+      "anchor": [
+        510.0,
+        1145.0
+      ],
+      "anchor_mode": "center",
+      "ink": [
+        980,
+        2252,
+        508.5,
+        1144.5
+      ],
+      "target": "abs",
+      "target_px": 28.0,
+      "display_w": 274.4,
+      "display_h": 630.6,
+      "src_origin": [
+        376,
+        54
+      ],
+      "ss": 2,
+      "stroke_px": 10.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 0,
+        "enclosed_white_px": 5302,
+        "legit_lineart_gaps": 8,
+        "knockout_holes": 0,
+        "opaque_px": 315401,
+        "solid_px": 321591,
+        "opaque_frac": 0.9808
+      },
+      "de_pink": 0,
+      "solidify": 313874,
+      "halo_strip": 41508,
+      "flood_bg_px": 0
+    },
+    "CL_B2_FALL_HEADFIRST": {
+      "file": "assets/special/step4/cl_b2_fall_headfirst.png",
+      "w": 1766,
+      "h": 1634,
+      "scale": 28.0,
+      "anchor": [
+        883.0,
+        817.0
+      ],
+      "anchor_mode": "center",
+      "ink": [
+        1720,
+        1585,
+        882.5,
+        816.0
+      ],
+      "target": "abs",
+      "target_px": 28.0,
+      "display_w": 481.6,
+      "display_h": 443.8,
+      "src_origin": [
+        158,
+        212
+      ],
+      "ss": 2,
+      "stroke_px": 8.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 4,
+        "enclosed_white_px": 4054,
+        "legit_lineart_gaps": 2,
+        "knockout_holes": 0,
+        "opaque_px": 298183,
+        "solid_px": 303305,
+        "opaque_frac": 0.9831
+      },
+      "de_pink": 0,
+      "solidify": 296768,
+      "halo_strip": 32359,
+      "flood_bg_px": 0
+    },
+    "DS_B2_FALL_UPSIDEDOWN": {
+      "file": "assets/special/step4/ds_b2_fall_upsidedown.png",
+      "w": 1340,
+      "h": 1956,
+      "scale": 28.0,
+      "anchor": [
+        670.0,
+        978.0
+      ],
+      "anchor_mode": "center",
+      "ink": [
+        1293,
+        1908,
+        669.0,
+        977.5
+      ],
+      "target": "abs",
+      "target_px": 28.0,
+      "display_w": 362.0,
+      "display_h": 534.2,
+      "src_origin": [
+        276,
+        126
+      ],
+      "ss": 2,
+      "stroke_px": 8.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 3,
+        "enclosed_white_px": 8501,
+        "legit_lineart_gaps": 4,
+        "knockout_holes": 0,
+        "opaque_px": 331720,
+        "solid_px": 338892,
+        "opaque_frac": 0.9788
+      },
+      "de_pink": 0,
+      "solidify": 329968,
+      "halo_strip": 45415,
+      "flood_bg_px": 0
+    },
+    "CL_CRY_CROUCH": {
+      "file": "assets/special/step4/cl_cry_crouch.png",
+      "w": 1894,
+      "h": 2400,
+      "scale": 28.716,
+      "anchor": [
+        947.0,
+        2400.0
+      ],
+      "anchor_mode": "bottom",
+      "ink": [
+        1862,
+        2368,
+        946.5,
+        1199.5
+      ],
+      "target": "h",
+      "target_px": 680,
+      "display_w": 534.7,
+      "display_h": 680.0,
+      "src_origin": [
+        165,
+        37
+      ],
+      "ss": 2,
+      "stroke_px": 12.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 6,
+        "enclosed_white_px": 5094,
+        "legit_lineart_gaps": 4,
+        "knockout_holes": 0,
+        "opaque_px": 733698,
+        "solid_px": 739570,
+        "opaque_frac": 0.9921
+      },
+      "de_pink": 0,
+      "solidify": 731669,
+      "halo_strip": 37668,
+      "flood_bg_px": 0
+    },
+    "CL_S38_CHEER_CU": {
+      "file": "assets/special/step4/cl_s38_cheer_cu.png",
+      "w": 2334,
+      "h": 2466,
+      "scale": 39.757,
+      "anchor": [
+        1167.0,
+        2466.0
+      ],
+      "anchor_mode": "bottom",
+      "ink": [
+        2334,
+        2465,
+        1166.5,
+        1233.0
+      ],
+      "target": "h",
+      "target_px": 980,
+      "display_w": 927.9,
+      "display_h": 980.0,
+      "src_origin": [
+        38,
+        21
+      ],
+      "ss": 2,
+      "stroke_px": 15.23,
+      "alpha": {
+        "white_blobs_kept_opaque": 4,
+        "enclosed_white_px": 3317,
+        "legit_lineart_gaps": 6,
+        "knockout_holes": 0,
+        "opaque_px": 1072802,
+        "solid_px": 1079043,
+        "opaque_frac": 0.9942
+      },
+      "de_pink": 0,
+      "solidify": 1070198,
+      "halo_strip": 38817,
+      "flood_bg_px": 0
+    },
+    "DS_S38_WIPETEAR_CU": {
+      "file": "assets/special/step4/ds_s38_wipetear_cu.png",
+      "w": 2146,
+      "h": 2190,
+      "scale": 44.769,
+      "anchor": [
+        1073.0,
+        2190.0
+      ],
+      "anchor_mode": "bottom",
+      "ink": [
+        2145,
+        2189,
+        1073.0,
+        1095.0
+      ],
+      "target": "h",
+      "target_px": 980,
+      "display_w": 960.3,
+      "display_h": 980.0,
+      "src_origin": [
+        90,
+        75
+      ],
+      "ss": 2,
+      "stroke_px": 14.0,
+      "alpha": {
+        "white_blobs_kept_opaque": 12,
+        "enclosed_white_px": 17739,
+        "legit_lineart_gaps": 5,
+        "knockout_holes": 0,
+        "opaque_px": 750357,
+        "solid_px": 757172,
+        "opaque_frac": 0.991
+      },
+      "de_pink": 0,
+      "solidify": 748354,
+      "halo_strip": 42816,
+      "flood_bg_px": 0
+    }
+  },
+  "b2_align": {
+    "drag": {
+      "key": "SP_B2_DRAG_HANDS_BACK",
+      "plate_w": 1020,
+      "plate_h": 2290,
+      "scale": 28.0,
+      "anchor": [
+        510.0,
+        1145.0
+      ],
+      "stroke_px": 10.0,
+      "unit": "src",
+      "world_px_per_src_px": 0.56,
+      "cl_hook": [
+        508,
+        828
+      ],
+      "cl_head": [
+        488,
+        366
+      ],
+      "ds_head": [
+        472,
+        1346
+      ],
+      "ds_center_x": 448,
+      "cl_head_h": 530,
+      "ds_head_h": 628,
+      "display_w": 285.6,
+      "display_h": 641.2,
+      "ds_center_obj": 442.5,
+      "cl_hair_obj": [
+        358.2,
+        318.2
+      ]
+    },
+    "fall_cl": {
+      "key": "CL_B2_FALL_HEADFIRST",
+      "plate_w": 1766,
+      "plate_h": 1634,
+      "scale": 28.0,
+      "anchor": [
+        883.0,
+        817.0
+      ],
+      "stroke_px": 8.0,
+      "unit": "plate",
+      "world_px_per_src_px": 0.56,
+      "head": [
+        600.0,
+        1160.0
+      ],
+      "head_h": 526.0,
+      "display_w": 494.5,
+      "display_h": 457.5
+    },
+    "fall_ds": {
+      "key": "DS_B2_FALL_UPSIDEDOWN",
+      "plate_w": 1340,
+      "plate_h": 1956,
+      "scale": 28.0,
+      "anchor": [
+        670.0,
+        978.0
+      ],
+      "stroke_px": 8.0,
+      "unit": "plate",
+      "world_px_per_src_px": 0.56,
+      "head": [
+        615.0,
+        1475.0
+      ],
+      "head_h": 585.0,
+      "display_w": 375.2,
+      "display_h": 547.7
+    },
+    "head_match": {
+      "cl": {
+        "drag_head_px": 530,
+        "fall_head_px": 526.0,
+        "drag_head_world": 148.4,
+        "fall_head_world": 147.3,
+        "delta_pct": -0.75
+      },
+      "ds": {
+        "drag_head_px": 628,
+        "fall_head_px": 585.0,
+        "drag_head_world": 175.8,
+        "fall_head_world": 163.8,
+        "delta_pct": -6.85
+      },
+      "stroke": {
+        "drag_world": 2.8,
+        "fall_world": 2.24,
+        "delta_pct": -20.0
+      }
+    },
+    "peek_flush_dy": {
+      "DS_B2_PEEK_TOP": 3.456,
+      "CL_B2_PEEK_TOP": 3.505
+    }
+  },
+  "corners": {
+    "note": "v2.11 Seam 3 fix. The 1:44-1:45 seam is a hard cut: g2530 = Step 3A lf730, g2531 = Step 4 lf0. Step 4 now reuses the EXACT Step 3A plates (blue TL wedge + blue BR wedge + ORANGE Q. with a white halo) at the EXACT Step 3A screen position/scale, so crossing the seam is 0 px and 0 colour flip. The `q.` badge is emitted last, i.e. the very top layer of STEP4_STAGE_CAM, above the blue TL wedge.",
+    "f0": 0,
+    "f1": 96,
+    "out0": 94,
+    "out1": 97,
+    "plate_w": 440,
+    "plate_h": 300,
+    "tl": {
+      "key": "TRI_TL_BLUE",
+      "pos": [
+        220,
+        150
+      ],
+      "out": [
+        -260,
+        -190
+      ],
+      "color": "#2D6BFF",
+      "accent": "#A8DCFF"
+    },
+    "br": {
+      "key": "TRI_BR_BLUE",
+      "pos": [
+        1700,
+        930
+      ],
+      "out": [
+        2180,
+        1270
+      ],
+      "color": "#2D6BFF",
+      "accent": "#A8DCFF"
+    },
+    "q": {
+      "key": "L_QDOT",
+      "text": "Q.",
+      "pos": [
+        110,
+        82
+      ],
+      "out": [
+        -240,
+        -170
+      ],
+      "glyph_h": 760.0,
+      "halo": 18.0,
+      "fill": "#FF7A2F",
+      "scale_k": 0.22
+    },
+    "seam3": {
+      "step3a_slice": "out/slice_step3a_v2.mp4",
+      "step3a_lf": 730,
+      "step4_slice": "out/slice_step4_v2.mp4",
+      "step4_lf": 0,
+      "boxes": {
+        "tl": [
+          0,
+          0,
+          500,
+          400
+        ],
+        "br": [
+          1420,
+          660,
+          1920,
+          1080
+        ]
+      },
+      "max_mean_diff": 2.0,
+      "max_pct_gt8": 0.2
+    },
+    "keys": {
+      "tl": {
+        "file": "v2/step4_assets/seam3_tri_tl_blue.png",
+        "w": 880,
+        "h": 600,
+        "display_w": 440.0,
+        "display_h": 300.0,
+        "scale": 50.0,
+        "display": [
+          440,
+          300
+        ],
+        "color": "#2D6BFF",
+        "accent": "#A8DCFF",
+        "seam3_source": "v2/step3_assets/tri_tl_blue.png",
+        "seam3_sha256": "14e49e86c7ac713442f326dec10bf40b44fc1af1e38dde0269fd3374f5a12f3c"
+      },
+      "br": {
+        "file": "v2/step4_assets/seam3_tri_br_blue.png",
+        "w": 880,
+        "h": 600,
+        "display_w": 440.0,
+        "display_h": 300.0,
+        "scale": 50.0,
+        "display": [
+          440,
+          300
+        ],
+        "color": "#2D6BFF",
+        "accent": "#A8DCFF",
+        "seam3_source": "v2/step3_assets/tri_br_blue.png",
+        "seam3_sha256": "fd3b387d6f93807bd72fbc3101d090ee7801960a7ff1cac7c4f5dfca0ff6e12b"
+      },
+      "q": {
+        "file": "v2/step4_assets/seam3_l_qdot.png",
+        "w": 1667,
+        "h": 1591,
+        "display_w": 833.5,
+        "display_h": 795.5,
+        "scale": 50.0,
+        "display": [
+          440,
+          300
+        ],
+        "color": null,
+        "accent": null,
+        "seam3_source": "v2/step3_assets/l_qdot.png",
+        "seam3_sha256": "9f254be36d94fd2c63800dde576a686a10eb18ae13ea14f5113171105f083f90",
+        "text": "Q.",
+        "glyph_h": 760.0,
+        "scale_k": 0.22,
+        "halo": 18.0,
+        "fill": "#FF7A2F"
+      }
+    }
+  },
+  "s34_peek": {
+    "sprite": "CL_S03_GLASS",
+    "rot": 176.0,
+    "scale": 98.0,
+    "pos": [
+      1620.97,
+      -292.18
+    ],
+    "anchor": [
+      640,
+      1160
+    ],
+    "face_canvas": [
+      635.7,
+      533.5
+    ],
+    "face_world": [
+      1668,
+      320
+    ],
+    "head_box_world": [
+      1449.1,
+      143.1,
+      1901.2,
+      583.3
+    ],
+    "plate_w": 1280,
+    "plate_h": 1280,
+    "vis_w": 595,
+    "vis_h": 980
+  },
+  "s38": {
+    "sprite": "SP_DUO_PULL_LEFT",
+    "plate_w": 2390,
+    "plate_h": 2144,
+    "anchor": [
+      1195.0,
+      1072.0
+    ],
+    "base_scale": 0.6197,
+    "k_full": 0.495,
+    "k_cu": 1.1633,
+    "cu_pct_of_full": 235.0,
+    "mul_full": 0.7988,
+    "mul_cu": 1.8772,
+    "face_canvas": {
+      "cl": [
+        784.3,
+        687.6
+      ],
+      "ds": [
+        1606.2,
+        718.0
+      ]
+    },
+    "face_box": {
+      "cl": [
+        595,
+        573,
+        952,
+        784
+      ],
+      "ds": [
+        1446,
+        609,
+        1780,
+        817
+      ]
+    },
+    "ink": [
+      2227,
+      1813,
+      1248.0,
+      936.0
+    ],
+    "pos": {
+      "B1_CL_CU": [
+        1437.77,
+        967.1
+      ],
+      "B2_DS_CU": [
+        481.63,
+        931.85
+      ],
+      "B3_DUO": [
+        933.76,
+        627.32
+      ]
+    },
+    "scale_pct": {
+      "B1_CL_CU": 116.325,
+      "B2_DS_CU": 116.325,
+      "B3_DUO": 49.5
+    },
+    "sliver": {
+      "B1_CL_CU": {
+        "other": "ds",
+        "face_x": 1916.14,
+        "edge": 3.86,
+        "face_w": 389.7,
+        "visible_px": 198.7
+      },
+      "B2_DS_CU": {
+        "other": "cl",
+        "face_x": 3.86,
+        "edge": 3.86,
+        "face_w": 416.4,
+        "visible_px": 212.1
+      }
+    }
+  },
+  "graph_border": {
+    "y_top": 12,
+    "y_bottom": 1731,
+    "x_left": 24,
+    "x_right": 1743,
+    "stroke_px": 10
+  },
+  "venetian": {
+    "dir": 30,
+    "width": 36,
+    "feather": 0,
+    "frames": 8,
+    "cuts": [
+      {
+        "id": "S33_IN",
+        "f0": 206,
+        "layer": "S33_BG_ORANGE",
+        "colour": "#FF7A2F",
+        "under": "white stage"
+      },
+      {
+        "id": "S34_IN",
+        "f0": 246,
+        "layer": "S34_BG_BLUE",
+        "colour": "#2D6BFF",
+        "under": "extended S33 orange plate"
+      },
+      {
+        "id": "S35_IN",
+        "f0": 336,
+        "layer": "S35_BG_WHITE",
+        "colour": "#FFFFFF",
+        "under": "extended S34 blue plate"
+      }
+    ],
+    "note": "AE-native ADBE Venetian Blinds. Width 36 px matches the ORIGINAL MV hatch pitch (measured ~30-40 px at 1920 on the g=2732/2776/2789 transition frames); a 100 px slat read as candy stripes, not as the reference hatch."
+  },
+  "whip": {
+    "note": "ORIG g=3187..3266 graph whip-fling. The rig keys are written so that lf=712 is an EXACT keyframe (rot +12 deg, position [990,556]) - the world-space handoff is therefore computed from a true, unambiguous transform matrix.",
+    "rot": [
+      [
+        656,
+        -15
+      ],
+      [
+        706,
+        -15
+      ],
+      [
+        708,
+        -22
+      ],
+      [
+        712,
+        12
+      ],
+      [
+        716,
+        52
+      ],
+      [
+        735,
+        52
+      ]
+    ],
+    "pos": [
+      [
+        656,
+        [
+          960,
+          606
+        ]
+      ],
+      [
+        706,
+        [
+          960,
+          606
+        ]
+      ],
+      [
+        708,
+        [
+          960,
+          606
+        ]
+      ],
+      [
+        712,
+        [
+          990,
+          556
+        ]
+      ],
+      [
+        716,
+        [
+          1010,
+          500
+        ]
+      ],
+      [
+        735,
+        [
+          1010,
+          500
+        ]
+      ]
+    ],
+    "detach": {
+      "lf": 712,
+      "rot": 12,
+      "pos": [
+        990,
+        556
+      ]
+    },
+    "fall": {
+      "cl": {
+        "key": "CL_B2_FALL_HEADFIRST",
+        "f0": 712,
+        "x0": 695.3,
+        "y0": -76.2,
+        "vx": -7.5,
+        "ax": -0.4,
+        "vy": 4.0,
+        "g": 7.2,
+        "rot0": 0,
+        "rot1": 95,
+        "frames": 19
+      },
+      "ds": {
+        "key": "DS_B2_FALL_UPSIDEDOWN",
+        "f0": 712,
+        "x0": 627.8,
+        "y0": 217.5,
+        "vx": -6.2,
+        "ax": -0.3,
+        "vy": 2.5,
+        "g": 6.8,
+        "rot0": 0,
+        "rot1": -70,
+        "frames": 18
+      }
+    }
+  },
+  "heart": {
+    "dir": "v2/step4_assets/heart_seq",
+    "pattern": "heart_%04d.png",
+    "count": 80,
+    "f0": 336,
+    "f1": 415,
+    "fps": 24,
+    "w": 1600,
+    "h": 1480,
+    "pos": [
+      960,
+      550
+    ],
+    "scale": 50.0
+  }
+}
