@@ -6,6 +6,9 @@
   <img src="showcase/turing_love_v2_cover_1080p.jpg" alt="图灵之恋 Claude娘 x DeepSeek娘 官方风格 16:9 封面" width="760" />
 </p>
 
+- **B 站 2P 合集（P1 流程拆解 + P2 3 分 41 秒完整 1080p 成片）**：[BV15PUKzyE5d](https://www.bilibili.com/video/BV15PUKzyE5d)
+- **GitHub Releases 一键包**：[v1.0.0 (`turing-love-mv-workflow-v1.0.0.zip`)](https://github.com/youxin484/turing-love-mv-workflow/releases/latest)
+
 本仓库完整开源 **《图灵之恋（Turing Love）· Claude 娘 × DeepSeek 娘》**（`1920×1080 / 24fps CFR / 5299 帧 / 03:41 / CRF 12 / 7 切片无缝拼接 / 0 帧漂移 / 0 样本音频滞后`）的完整生产工程、6 份 After Effects 2022 `.aep` 切片模板与 `.jsx` 自动构建脚本、Pillow 2× 超采样资产锻造与双版封面生成器、自动化 QA 门禁以及全局复用的 `2d-fan-mv-studio` Skill。
 
 <p align="center">
